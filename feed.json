@@ -1,9 +1,51 @@
 {
-  "updated_at": "2026-11-28T21:15:00+08:00",
+  "updated_at": "2026-11-29T08:15:00+08:00",
   "source": "hermes-ai-reporter",
   "article_count": 60,
-  "tldr": "Google DeepMind put 18 top AI models through a repeat test and found they can solve a task once but still slip when asked to be right sixteen times in a row. A US tenant was evicted after a landlord's AI assistant told her she could delay the rent, a plain case of who pays when a bot gives bad advice. A robotics startup called Embo raised 110 million dollars in seed money to teach robots how the world works from ordinary video. Anthropic found a cheap way to read what single neurons do inside open models, enough to spot harmful behaviour without extra training. OpenAI says its general GPT-6 models can design new proteins on their own, and lab tests backed it up.",
+  "tldr": "UK politicians want the full Anthropic safety report they say was stripped of evidence before release. A new UK study finds AI safety monitors can miss nearly a quarter of harmful actions when attackers adapt. Terence Tao says AI will bring huge team maths, but calls lab proofs toxic waste. Donald Knuth has stopped taking error reports for his books because AI-assisted readers send them faster than he can check. Qwen4-Max is live at a low price, and Heretic, a popular tool for uncensoring models, has been archived.",
   "articles": [
+    {
+      "title": "UK Parliament orders Anthropic to hand over unredacted METR report by 4 December",
+      "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+      "category": "policy",
+      "published": "2026-11-28",
+      "summary": "Committee chair Liam Byrne demands the full acceleration-safety report after METR said Anthropic cut its most informative evidence before publication."
+    },
+    {
+      "title": "UK AI Security Institute finds agent monitor tests can hide a 23 percent miss rate",
+      "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+      "category": "ai_research",
+      "published": "2026-11-28",
+      "summary": "A former OpenAI monitor on GPT-5.4 missed 0.2 to 0.5 percent of harmful actions under standard attacks, but nearly 23 percent against adapted ones."
+    },
+    {
+      "title": "Terence Tao: AI is bringing 'Big Math', but lab proofs are toxic waste",
+      "url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
+      "category": "ai_research",
+      "published": "2026-11-28",
+      "summary": "He wants human-AI teams mapping thousands of problems at once. Proofs from big labs solve problems but cannot explain their results, he says."
+    },
+    {
+      "title": "Donald Knuth stops taking book error reports as AI-assisted readers flood him",
+      "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+      "category": "industry",
+      "published": "2026-11-28",
+      "summary": "LLMs made his readers far more productive, he says, so reports now arrive faster than he can verify them, mostly repeats of issues already filed."
+    },
+    {
+      "title": "Heretic, the open-source model-uncensoring tool, archived by its maintainer",
+      "url": "https://github.com/p-e-w/heretic/issues/601",
+      "category": "policy",
+      "published": "2026-11-28",
+      "summary": "p-e-w ends the abliteration project and names no successor, saying control of the models you use is becoming an issue beyond free speech."
+    },
+    {
+      "title": "Hermes will warn whether a session's prompt cache is still warm",
+      "url": "https://x.com/Teknium/status/2126799586220241308",
+      "category": "hermes_nous",
+      "published": "2026-11-28",
+      "summary": "Teknium says the next release shows cache warmth before you revive a long session, in both CLI and Desktop, avoiding the cold-revive token spike."
+    },
     {
       "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
       "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
@@ -171,6 +213,13 @@
       "category": "moonshot_ai",
       "published": "2026-11-27",
       "summary": "Selected research teams get up to $20,000 in Kimi API credits, early model access and Kimi support. First round closes 8 Dec."
+    },
+    {
+      "title": "Qwen4-Max ships at $1.50/$4.50 per million tokens",
+      "url": "https://x.com/herald_labs/status/2125808088527872254",
+      "category": "chinese_ai",
+      "published": "2026-11-26",
+      "summary": "The first Qwen4 model scores 75.7 on vendor DeepSWE 1.1 and 42.9 on Artificial Analysis, within reach of Kimi and DeepSeek at a lower price."
     },
     {
       "title": "An Introduction to Uncertainty in Machine Learning",
@@ -374,55 +423,6 @@
       "category": "industry",
       "published": "2026-11-25",
       "summary": "Anthropic studied nearly 300 AI rollouts across 58 US companies. About one in five still delivered no business value."
-    },
-    {
-      "title": "Where scientists draw the line on AI agents",
-      "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-      "category": "ai_research",
-      "published": "2026-11-25",
-      "summary": "Ai2 interviewed 17 scientists on where agents belong in research. They want to check methods and keep ideas human."
-    },
-    {
-      "title": "A coding agent took Inkling 2 Mini to 190 tokens per second on one GPU",
-      "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-      "category": "ai_models",
-      "published": "2026-11-25",
-      "summary": "A coding agent used Hugging Face's optimisation skill to take Inkling 2 Mini from 136 to 190 tokens per second on one GPU."
-    },
-    {
-      "title": "US chip curbs and anti-distillation rules are reportedly slowing Chinese AI labs",
-      "url": "https://the-decoder.com/us-chip-access-curbs-and-anti-distillation-measures-are-reportedly-already-slowing-chinese-ai-labs/",
-      "category": "policy",
-      "published": "2026-11-25",
-      "summary": "Chip curbs and anti-distillation rules are said to be slowing DeepSeek, Moonshot and Alibaba, with DeepSeek up to nine months behind."
-    },
-    {
-      "title": "Dario Amodei says letting AI govern society would be \"a bad idea\"",
-      "url": "https://the-decoder.com/anthropic-ceo-dario-amodei-says-letting-ai-govern-society-would-be-a-bad-idea/",
-      "category": "anthropic",
-      "published": "2026-11-25",
-      "summary": "Dario Amodei pushes back on reports that Anthropic staff expect AI to run things, calling handing over governance a bad idea."
-    },
-    {
-      "title": "OpenAI tests Private Inference so companies can use its models on sensitive data",
-      "url": "https://the-decoder.com/openai-wants-companies-to-trust-it-with-sensitive-work-by-promising-not-to-look-at-their-data/",
-      "category": "platforms_integration",
-      "published": "2026-11-25",
-      "summary": "OpenAI is testing Private Inference, so companies can query its strongest models without OpenAI being able to read the data."
-    },
-    {
-      "title": "Amazon and Meta in talks to bring AI shopping agent Muse back to Amazon",
-      "url": "https://the-decoder.com/amazon-and-meta-are-in-talks-to-end-the-block-on-metas-ai-shopping-agent-muse-in-amazons-online-store/",
-      "category": "industry",
-      "published": "2026-11-25",
-      "summary": "Amazon and Meta are talking about bringing Meta's AI shopping agent Muse back, still split on ad revenue and search control."
-    },
-    {
-      "title": "Anthropic moved its Messages API from Python to Rust, verified by Claude agents",
-      "url": "https://x.com/AnthropicAI/status/2125627317263466739",
-      "category": "anthropic",
-      "published": "2026-11-25",
-      "summary": "Anthropic moved its Messages API from Python to Rust and had teams of Claude agents hunt the behaviour differences."
     }
   ],
   "tldrs": {
@@ -477,27 +477,27 @@
       ]
     },
     "morning": {
-      "at": "2026-11-28T08:15:00+08:00",
+      "at": "2026-11-29T08:15:00+08:00",
       "points": [
         {
-          "text": "OpenAI countersued Apple, accusing it of stealing trade secrets.",
-          "url": "https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/"
+          "text": "UK politicians want the full Anthropic safety report they say was stripped of evidence before release.",
+          "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/"
         },
         {
-          "text": "Three new studies back Yann LeCun's bet that world models beat language models alone.",
-          "url": "https://the-decoder.com/three-studies-from-meta-and-ami-labs-back-yann-lecuns-bet-on-jepa-world-models-over-large-language-models/"
+          "text": "A new UK study finds AI safety monitors can miss nearly a quarter of harmful actions when attackers adapt.",
+          "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/"
         },
         {
-          "text": "OpenAI is building a data layer called Athena so its agents stop guessing at business numbers.",
-          "url": "https://the-decoder.com/openai-is-building-athena-data-platform-to-cut-down-on-ai-agent-guesswork/"
+          "text": "Terence Tao says AI will bring huge team maths, but calls lab proofs toxic waste.",
+          "url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/"
         },
         {
-          "text": "Google will push its own agents onto MCP servers, but its Gmail server still cannot send mail.",
-          "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/"
+          "text": "Donald Knuth has stopped taking error reports for his books because AI-assisted readers send them faster than he can check.",
+          "url": "https://cs.stanford.edu/~knuth/moratorium.html"
         },
         {
-          "text": "Banned Nvidia Blackwell chips showed up in a Shanghai data centre.",
-          "url": "https://the-decoder.com/banned-nvidia-blackwell-chips-turn-up-in-a-shanghai-data-center-linked-to-alice-huang-bloomberg-reports/"
+          "text": "Qwen4-Max is live at a low price, and Heretic, a popular tool for uncensoring models, has been archived.",
+          "url": "https://github.com/p-e-w/heretic/issues/601"
         }
       ]
     }
