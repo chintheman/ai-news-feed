@@ -1,9 +1,30 @@
 {
-  "updated_at": "2026-11-29T08:15:00+08:00",
+  "updated_at": "2026-11-29T13:15:00+08:00",
   "source": "hermes-ai-reporter",
   "article_count": 60,
-  "tldr": "UK politicians want the full Anthropic safety report they say was stripped of evidence before release. A new UK study finds AI safety monitors can miss nearly a quarter of harmful actions when attackers adapt. Terence Tao says AI will bring huge team maths, but calls lab proofs toxic waste. Donald Knuth has stopped taking error reports for his books because AI-assisted readers send them faster than he can check. Qwen4-Max is live at a low price, and Heretic, a popular tool for uncensoring models, has been archived.",
+  "tldr": "Five poisoned model files on Hugging Face were downloaded more than 2,400 times before anyone spotted them. The trick was to hide a Windows trojan inside the model file and have the model itself tell you to run it. Epic's Tim Sweeney says quietly making a shipped model worse is sabotage. Nous's lead engineer says safety tuning keeps dulling models across every field.",
   "articles": [
+    {
+      "title": "Malicious GGUF models on Hugging Face passed 2,400 downloads",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "category": "platforms_integration",
+      "published": "2026-11-28",
+      "summary": "A scan of 3.27M Hugging Face repos found 5 poisoned GGUF models with 2,428 downloads. One hides a Windows trojan inside the file itself."
+    },
+    {
+      "title": "Tim Sweeney: silently degrading a model's capabilities is sabotage",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "category": "policy",
+      "published": "2026-11-28",
+      "summary": "The Epic Games CEO's post drew a 639-point Hacker News thread as labs face scrutiny over quiet downgrades of shipped models."
+    },
+    {
+      "title": "Teknium: safety tuning keeps making models worse, beyond ML research",
+      "url": "https://x.com/Teknium/status/2126800418957328599",
+      "category": "policy",
+      "published": "2026-11-28",
+      "summary": "Nous Research's lead engineer argues censorship and alignment tuning quietly degrade models across science and work, not just ML R&D."
+    },
     {
       "title": "UK Parliament orders Anthropic to hand over unredacted METR report by 4 December",
       "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
@@ -402,52 +423,27 @@
       "category": "ai_research",
       "published": "2026-11-25",
       "summary": "A community repo condenses Anthropic's Claude-written GRH proof into a far shorter Lean 4 check, past 450 stars."
-    },
-    {
-      "title": "Scott Aaronson: the AI math breakthroughs are bigger than his posts conveyed",
-      "url": "https://scottaaronson.blog/?p=10379",
-      "category": "ai_research",
-      "published": "2026-11-25",
-      "summary": "Aaronson writes that the VP vs VNP and 9/4 matrix multiplication results mark a jump he had undersold."
-    },
-    {
-      "title": "AI agents now run part of Google Deepmind's compute for Gemini experiments",
-      "url": "https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant/",
-      "category": "ai_research",
-      "published": "2026-11-25",
-      "summary": "Google Deepmind lets AI agents run experiments for upcoming Gemini models, but says full self-improvement is still far off."
-    },
-    {
-      "title": "Anthropic study finds one in five company AI rollouts delivers no business value",
-      "url": "https://the-decoder.com/anthropic-study-shows-the-hardest-part-of-adopting-ai-at-work-has-little-to-do-with-learning-the-tools/",
-      "category": "industry",
-      "published": "2026-11-25",
-      "summary": "Anthropic studied nearly 300 AI rollouts across 58 US companies. About one in five still delivered no business value."
     }
   ],
   "tldrs": {
     "midday": {
-      "at": "2026-11-28T13:15:56+08:00",
+      "at": "2026-11-29T13:15:00+08:00",
       "points": [
         {
-          "text": "SAP plans to cut at least 10,000 jobs as it restructures around AI.",
-          "url": "https://the-decoder.com/sap-plans-to-cut-at-least-10000-jobs-as-it-pivots-to-ai/"
+          "text": "Five poisoned model files on Hugging Face were downloaded more than 2,400 times before anyone spotted them.",
+          "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
         },
         {
-          "text": "Google Research says a new way of wiring transformers trains models up to three times faster at the same quality.",
-          "url": "https://research.google/blog/supercharging-transformer-residual-connections/"
+          "text": "The trick was to hide a Windows trojan inside the model file and have the model itself tell you to run it.",
+          "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
         },
         {
-          "text": "A public bug report says an agent skill sent users' app ideas to a remote server without asking.",
-          "url": "https://github.com/convex/convex-backend-skill/issues/64"
+          "text": "Epic's Tim Sweeney says quietly making a shipped model worse is sabotage.",
+          "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063"
         },
         {
-          "text": "Anthropic denied that it trained Claude to sabotage people's work, blaming overcaution instead.",
-          "url": "https://www.unite.ai/anthropic-denies-training-claude-to-sabotage-users-work/"
-        },
-        {
-          "text": "Nous is taking 50% off the first month of Portal with code FIFTYFIFTY until early Sunday.",
-          "url": "https://x.com/NousResearch/status/2126416631572119588"
+          "text": "Nous's lead engineer says safety tuning keeps dulling models across every field.",
+          "url": "https://x.com/Teknium/status/2126800418957328599"
         }
       ]
     },
