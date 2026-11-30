@@ -1,9 +1,16 @@
 {
-  "updated_at": "2026-11-30T08:15:00+08:00",
+  "updated_at": "2026-11-30T13:15:00+08:00",
   "source": "hermes-ai-reporter",
   "article_count": 60,
-  "tldr": "A cryptography panel is preparing a statement, and the signs point to an AI lab cracking a long-standing theory barrier. Four US court cases traced about $974 million of Nvidia chips and servers into China. A famous philosopher says the idea of AI consciousness is ridiculous. Otherwise it was a quiet weekend, with no big model launches.",
+  "tldr": "Qwen's speech models now cover 59 languages for transcription and 65 for voice output, with more Chinese dialects. DeepSeek's coding harness now connects to outside tool servers from a Connections tab. A writer explains how Claude helped him spot a possible dwarf planet in old sky survey images.",
   "articles": [
+    {
+      "title": "Claude and I found a dwarf planet candidate",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "category": "ai_research",
+      "published": "2026-11-29",
+      "summary": "A first-hand write-up of an amateur astronomer using Claude to scan old sky survey images and turn up a possible dwarf planet. 200+ points on HN."
+    },
     {
       "title": "Cryptography panel prepares statement as signs mount AI labs cracked a theory barrier",
       "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
@@ -45,6 +52,13 @@
       "category": "ai_research",
       "published": "2026-11-29",
       "summary": "The model named the artist behind an anonymous 1808 sketchbook and found an unknown travel diary along the way, prompting a debate among historians."
+    },
+    {
+      "title": "DeepSeek Harness 0.2.3-alpha.3 adds a Connections tab for MCP servers",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases",
+      "category": "agents_tooling",
+      "published": "2026-11-28",
+      "summary": "Custom MCP servers can be added and tested from Plugins, each toggleable, plus preview Office and messaging plugins. DeepSeek's harness now speaks MCP."
     },
     {
       "title": "Study: telling Claude Code its output trains a model made it slower and worse",
@@ -306,6 +320,13 @@
       "summary": "Selected research teams get up to $20,000 in Kimi API credits, early model access and Kimi support. First round closes 8 Dec."
     },
     {
+      "title": "Qwen-Audio-3.1 expands to 59 ASR languages and 65 TTS languages, dialect focus",
+      "url": "https://x.com/Alibaba_Qwen/status/2125798914490249411",
+      "category": "chinese_ai",
+      "published": "2026-11-26",
+      "summary": "ASR now 59 languages and 8 Chinese dialects, TTS 65 and 6, realtime 53 and 6. The widest hosted speech stack for dialect and code-switched audio."
+    },
+    {
       "title": "Sber open-sources GigaChat 4 with a million-token context",
       "url": "https://giga.chat/blog/en/posts/gigachat-4-tech-report",
       "category": "ai_models",
@@ -402,48 +423,23 @@
       "category": "policy",
       "published": "2026-11-26",
       "summary": "Microsoft published the architecture of ARTEX, which runs cyberattacks with specialised agents and almost no human involvement."
-    },
-    {
-      "title": "Tencent's DFly2 drafter adds up to 81% serving throughput on long-context models",
-      "url": "https://github.com/Tencent/AngelSpec",
-      "category": "chinese_ai",
-      "published": "2026-11-26",
-      "summary": "A block-parallel drafter reuses the target model's KV cache, lifting throughput 62-81% at 64K context. Ships inside Hy4 flash."
-    },
-    {
-      "title": "Building on Nemotron 3.5 Parse: open data, fine-tuning and faster inference",
-      "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-      "category": "ai_models",
-      "published": "2026-11-26",
-      "summary": "Nvidia walks through the open dataset, the fine-tuning recipe and the inference speedups for its 3.5 Parse model."
-    },
-    {
-      "title": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
-      "url": "https://x.com/thsottiaux/status/2125784147889393806",
-      "category": "ai_models",
-      "published": "2026-11-26",
-      "summary": "OpenAI trimmed GPT-6.2 allowances, so heavy users now reach their caps 40% and 25% sooner on the two models."
     }
   ],
   "tldrs": {
     "midday": {
-      "at": "2026-11-29T13:15:00+08:00",
+      "at": "2026-11-30T13:15:00+08:00",
       "points": [
         {
-          "text": "Five poisoned model files on Hugging Face were downloaded more than 2,400 times before anyone spotted them.",
-          "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+          "text": "Qwen's speech models now cover 59 languages for transcription and 65 for voice output, with more Chinese dialects.",
+          "url": "https://x.com/Alibaba_Qwen/status/2125798914490249411"
         },
         {
-          "text": "The trick was to hide a Windows trojan inside the model file and have the model itself tell you to run it.",
-          "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+          "text": "DeepSeek's coding harness now connects to outside tool servers from a Connections tab.",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/releases"
         },
         {
-          "text": "Epic's Tim Sweeney says quietly making a shipped model worse is sabotage.",
-          "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063"
-        },
-        {
-          "text": "Nous's lead engineer says safety tuning keeps dulling models across every field.",
-          "url": "https://x.com/Teknium/status/2126800418957328599"
+          "text": "A writer explains how Claude helped him spot a possible dwarf planet in old sky survey images.",
+          "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
         }
       ]
     },
