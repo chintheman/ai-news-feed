@@ -1,9 +1,30 @@
 {
-  "updated_at": "2026-11-29T21:15:00+08:00",
+  "updated_at": "2026-11-30T08:15:00+08:00",
   "source": "hermes-ai-reporter",
   "article_count": 60,
-  "tldr": "Black Friday was the busiest day yet for AI shopping agents, and some people let theirs spend more than $10,000. Hermes Agent shipped v0.23.5 as a stable release, rolling up 338 pull requests. Sber released GigaChat 4, a 708B open-weights model with a million-token context. A new study says telling Claude Code its output trains a model made it slower and worse. Liquid AI released a decision model that now tops the Artificial Analysis ranking.",
+  "tldr": "A cryptography panel is preparing a statement, and the signs point to an AI lab cracking a long-standing theory barrier. Four US court cases traced about $974 million of Nvidia chips and servers into China. A famous philosopher says the idea of AI consciousness is ridiculous. Otherwise it was a quiet weekend, with no big model launches.",
   "articles": [
+    {
+      "title": "Cryptography panel prepares statement as signs mount AI labs cracked a theory barrier",
+      "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
+      "category": "ai_research",
+      "published": "2026-11-29",
+      "summary": "A 21-member incident review group lists a forthcoming statement, unpublished so far. Scott Aaronson says a big theoretical crypto result is close."
+    },
+    {
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "category": "policy",
+      "published": "2026-11-29",
+      "summary": "US prosecutions map how banned Nvidia hardware reached China through third-party routes, the enforcement side of the export controls."
+    },
+    {
+      "title": "Philosopher Thomas Nagel calls the idea of AI consciousness 'just ridiculous'",
+      "url": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/",
+      "category": "ai_research",
+      "published": "2026-11-29",
+      "summary": "The 89-year-old author of 'What Is It Like to Be a Bat?' calls Anthropic's concern for Claude's well-being 'completely idiotic'."
+    },
     {
       "title": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets",
       "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
@@ -402,27 +423,6 @@
       "category": "ai_models",
       "published": "2026-11-26",
       "summary": "OpenAI trimmed GPT-6.2 allowances, so heavy users now reach their caps 40% and 25% sooner on the two models."
-    },
-    {
-      "title": "llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "category": "ai_models",
-      "published": "2026-11-26",
-      "summary": "ggml published local-inference benchmarks across AMD CPUs and GPUs, so you can check speed before buying hardware."
-    },
-    {
-      "title": "Qwen-Audio-3.1 adds 59 ASR languages and 8 Chinese dialects",
-      "url": "https://x.com/Alibaba_Qwen/status/2125798914490249411",
-      "category": "chinese_ai",
-      "published": "2026-11-26",
-      "summary": "Qwen-Audio-3.1 ASR, TTS and Realtime now cover 59, 65 and 53 languages plus six to eight Chinese dialects."
-    },
-    {
-      "title": "Motion Mamba 2.0: long-horizon humanoid control without resets",
-      "url": "https://x.com/_akhaliq/status/2125453071446843442",
-      "category": "ai_research",
-      "published": "2026-11-25",
-      "summary": "Autoregressive diffusion Mamba keeps humanoids stable over long horizons, a missing piece for continuous embodied agents."
     }
   ],
   "tldrs": {
@@ -473,27 +473,23 @@
       ]
     },
     "morning": {
-      "at": "2026-11-29T08:15:00+08:00",
+      "at": "2026-11-30T08:15:00+08:00",
       "points": [
         {
-          "text": "UK politicians want the full Anthropic safety report they say was stripped of evidence before release.",
-          "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/"
+          "text": "A cryptography panel is preparing a statement, and the signs point to an AI lab cracking a long-standing theory barrier.",
+          "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/"
         },
         {
-          "text": "A new UK study finds AI safety monitors can miss nearly a quarter of harmful actions when attackers adapt.",
-          "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/"
+          "text": "Four US court cases traced about $974 million of Nvidia chips and servers into China.",
+          "url": "https://ailately.com/articles/chip-smuggling-route-to-china"
         },
         {
-          "text": "Terence Tao says AI will bring huge team maths, but calls lab proofs toxic waste.",
-          "url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/"
+          "text": "A famous philosopher says the idea of AI consciousness is ridiculous.",
+          "url": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/"
         },
         {
-          "text": "Donald Knuth has stopped taking error reports for his books because AI-assisted readers send them faster than he can check.",
-          "url": "https://cs.stanford.edu/~knuth/moratorium.html"
-        },
-        {
-          "text": "Qwen4-Max is live at a low price, and Heretic, a popular tool for uncensoring models, has been archived.",
-          "url": "https://github.com/p-e-w/heretic/issues/601"
+          "text": "Otherwise it was a quiet weekend, with no big model launches.",
+          "url": null
         }
       ]
     }
