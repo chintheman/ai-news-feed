@@ -1,9 +1,23 @@
 {
-  "updated_at": "2026-12-01T08:16:04+08:00",
+  "updated_at": "2026-12-01T13:15:00+08:00",
   "source": "hermes-ai-reporter",
   "article_count": 60,
-  "tldr": "Anthropic published four papers on the maths behind post-quantum encryption, but the result changes nothing for today's systems. Its CEO also set out five rules for AI laws and confirmed the next Claude model is six weeks late on purpose. OpenAI wants a ceiling on how smart AI gets compared with people, and the open-source side has already said no. Mistral, Ai2 and IBM all shipped small models for search, documents and cheap hardware. NVIDIA showed a Hermes agent designing a building on one workstation, and Cursor's name is gone after the xAI deal.",
+  "tldr": "A cryptography review group published its first public assessment of Anthropic's lattice findings. The paper behind the story is now on GitHub for anyone who wants the maths. No other new AI stories landed since this morning's update.",
   "articles": [
+    {
+      "title": "Cryptography review group publishes first assessment of Anthropic's lattice findings",
+      "url": "https://cirg.org/statements/1/",
+      "category": "ai_research",
+      "published": "2026-12-01",
+      "summary": "The 21-member incident review group's first public statement on Anthropic's post-quantum papers is out. 300 points on Hacker News."
+    },
+    {
+      "title": "The Anthropic lattice paper itself, now on GitHub",
+      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+      "category": "anthropic",
+      "published": "2026-12-01",
+      "summary": "Quasi-polynomial quantum algorithms for integral and module lattices: faster than known methods only at key sizes far beyond real use."
+    },
     {
       "title": "Anthropic's four lattice cryptography papers, found using unreleased Claude models",
       "url": "https://x.com/AnthropicAI/status/2127538548119339339",
@@ -409,37 +423,23 @@
       "category": "policy",
       "published": "2026-11-27",
       "summary": "Virginia and other state attorneys general sue xAI's parent company over Grok image generation."
-    },
-    {
-      "title": "Michael Nielsen Took Down His Book on Neural Networks",
-      "url": "https://neuralnetworksanddeeplearning.com/",
-      "category": "ai_research",
-      "published": "2026-11-27",
-      "summary": "The classic free deep learning textbook is gone from its site, prompting a big Hacker News thread."
-    },
-    {
-      "title": "OpenAI Is Building 'Athena' Data Platform to Cut Agent Guesswork",
-      "url": "https://the-decoder.com/openai-is-building-athena-data-platform-to-cut-down-on-ai-agent-guesswork/",
-      "category": "agents_tooling",
-      "published": "2026-11-27",
-      "summary": "OpenAI builds a semantic layer giving agents standard definitions for business metrics, a challenge to Snowflake and Databricks."
     }
   ],
   "tldrs": {
     "midday": {
-      "at": "2026-11-30T13:15:00+08:00",
+      "at": "2026-12-01T13:15:00+08:00",
       "points": [
         {
-          "text": "Qwen's speech models now cover 59 languages for transcription and 65 for voice output, with more Chinese dialects.",
-          "url": "https://x.com/Alibaba_Qwen/status/2125798914490249411"
+          "text": "A cryptography review group published its first public assessment of Anthropic's lattice findings.",
+          "url": "https://cirg.org/statements/1/"
         },
         {
-          "text": "DeepSeek's coding harness now connects to outside tool servers from a Connections tab.",
-          "url": "https://github.com/deepseek-ai/deepseek-harness/releases"
+          "text": "The paper behind the story is now on GitHub for anyone who wants the maths.",
+          "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf"
         },
         {
-          "text": "A writer explains how Claude helped him spot a possible dwarf planet in old sky survey images.",
-          "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
+          "text": "No other new AI stories landed since this morning's update.",
+          "url": null
         }
       ]
     },
