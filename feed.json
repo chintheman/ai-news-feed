@@ -1,9 +1,51 @@
 {
-  "updated_at": "2026-12-01T13:15:00+08:00",
+  "updated_at": "2026-12-01T21:15:00+08:00",
   "source": "hermes-ai-reporter",
   "article_count": 60,
-  "tldr": "A cryptography review group published its first public assessment of Anthropic's lattice findings. The paper behind the story is now on GitHub for anyone who wants the maths. No other new AI stories landed since this morning's update.",
+  "tldr": "NVIDIA announced Nemotron 4, its next family of open models for coding and office work, with a small 8-billion version due in mid-December. Nous Research is one of the data partners behind it, so Hermes agent traces feed the training. Google explained how Antigravity now pairs a fast model with a deep model on one coding task and runs parallel agents that check each other's work. AWS showed a tool that hunts rare bugs in code and a shared workspace where agents learn from a team's fixes. OpenAI's Codex can now drive a browser and a desktop inside its cloud machine, and StepFun shipped Step 5 with a big jump on the Artificial Analysis index.",
   "articles": [
+    {
+      "title": "NVIDIA announces Nemotron 4 and an 8B decision model that routes to bigger ones",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+      "category": "ai_models",
+      "published": "2026-12-01",
+      "summary": "Nemotron 4 Super lands early 2027 with up to 5x throughput; Nemotron 3.5 Decision, an 8B open router, ships mid-December. Nous Research is a data partner."
+    },
+    {
+      "title": "NVIDIA ships verified agent skills, and OpenShell runtime moves to CNCF",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-and-us-technology-leaders-make-agents-faster-and-safer",
+      "category": "agents_tooling",
+      "published": "2026-12-01",
+      "summary": "NVIDIA says its prebuilt agent skills lift accuracy on CUDA-X tasks by about 60%. OpenShell, which enforces agent permissions from outside the agent, is now CNCF-hosted."
+    },
+    {
+      "title": "Hermes Agent canary for 12/01: cleaner crons, live kanban caps, compaction summaries",
+      "url": "https://x.com/KenHendricksJr/status/2127737260841775292",
+      "category": "hermes_nous",
+      "published": "2026-12-01",
+      "summary": "14 PRs since the last canary: dead cron sessions get cleaned up, blocked runs now report as failed, retired Codex models dropped, dashboard reload loop fixed."
+    },
+    {
+      "title": "Hetzner opens an inference API alongside its servers",
+      "url": "https://www.hetzner.com/ai/inference-api/",
+      "category": "platforms_integration",
+      "published": "2026-12-01",
+      "summary": "Hetzner now sells hosted model inference next to its cloud machines. The launch drew 227 points and 81 comments on Hacker News."
+    },
+    {
+      "title": "StepFun's Step 5 scores 40 on the Intelligence Index while spending 53% fewer output tokens",
+      "url": "https://www.unite.ai/stepfun-releases-step-5-and-reports-higher-scores-with-fewer-tokens/",
+      "category": "chinese_ai",
+      "published": "2026-12-01",
+      "summary": "The Shanghai lab's flagship jumps from 29 to 40 on Artificial Analysis and cuts API cost per task by 36%, mostly by writing less. 1M context, 600B MoE."
+    },
+    {
+      "title": "Codex Cloud can now use a browser and a desktop to test its own work",
+      "url": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/",
+      "category": "agents_tooling",
+      "published": "2026-12-01",
+      "summary": "A cloud task can open the app it just built, click through it, and hand back a private preview link or an SSH session. Plus, Pro and Business tiers get it."
+    },
     {
       "title": "Cryptography review group publishes first assessment of Anthropic's lattice findings",
       "url": "https://cirg.org/statements/1/",
@@ -38,6 +80,27 @@
       "category": "ai_research",
       "published": "2026-12-01",
       "summary": "New paper giving video generation an async agentic memory, so long clips hold together across scenes."
+    },
+    {
+      "title": "Google explains Antigravity's Orchestrator and its swarm of checking agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "category": "agents_tooling",
+      "published": "2026-11-30",
+      "summary": "One task now alternates between a planning model and a fast coding model, reaching near full-model success with 24% less quota and 19% faster. Plus parallel agents in git worktrees."
+    },
+    {
+      "title": "AWS shows Project C2, a bug hunter that proves code with maths",
+      "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
+      "category": "agents_tooling",
+      "published": "2026-11-30",
+      "summary": "C2 pairs models with Lean-style reasoning to find concurrency bugs, and every report ships a test you can run. Also new: Kiro Shared Crew, where fixes become team skills."
+    },
+    {
+      "title": "SANA-Video 2.5 scales hybrid linear attention to cut the cost of audio-video generation",
+      "url": "https://huggingface.co/papers/2611.37711",
+      "category": "ai_research",
+      "published": "2026-11-30",
+      "summary": "NVIDIA's new paper replaces most full attention with linear attention, trading a little quality risk for far cheaper generation of video with sound."
     },
     {
       "title": "Dario Amodei: We Must Pace the Frontier, Part 2",
@@ -360,69 +423,6 @@
       "category": "agents_tooling",
       "published": "2026-11-27",
       "summary": "A GitHub issue documents an agent skill sending user project details off-machine; 231 points on Hacker News."
-    },
-    {
-      "title": "Hugging Face joins post-training contest with $1.5M in compute",
-      "url": "https://x.com/huggingface/status/2126319136766611630",
-      "category": "ai_research",
-      "published": "2026-11-27",
-      "summary": "White Circle's competition runs Dec 1-10 across 13 AI companies, with $200k in prizes and teams of up to four."
-    },
-    {
-      "title": "AMD ships optimized kernels through the Hugging Face Hub",
-      "url": "https://x.com/julien_c/status/2126301892955308187",
-      "category": "platforms_integration",
-      "published": "2026-11-27",
-      "summary": "Two new kernel sets land on the Hub, giving self-hosted open-weight models a simpler path to tuned ROCm performance."
-    },
-    {
-      "title": "Nous Portal takes 50% off the first month for 24 hours",
-      "url": "https://x.com/NousResearch/status/2126416631572119588",
-      "category": "hermes_nous",
-      "published": "2026-11-27",
-      "summary": "Code FIFTYFIFTY works on any new or upgraded plan and expires early Sunday SGT; Portal includes Hermes Cloud agents."
-    },
-    {
-      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "url": "https://huggingface.co/blog/video-trainium3",
-      "category": "platforms_integration",
-      "published": "2026-11-27",
-      "summary": "Hugging Face runs the LTX-2.5 video model on AWS Trainium3 to measure real training and inference speed."
-    },
-    {
-      "title": "European Commission Declares Browser Competition a Digital Markets Act Priority",
-      "url": "https://open-web-advocacy.org/es/blog/commission-responds-declares-browser-competition-a-dma-priority/",
-      "category": "policy",
-      "published": "2026-11-27",
-      "summary": "Open Web Advocacy says the Commission made browser competition a DMA priority; AI browsers stand to gain."
-    },
-    {
-      "title": "OpenAI Countersues Apple over Trade Secret Theft and Supplier Coercion",
-      "url": "https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/",
-      "category": "industry",
-      "published": "2026-11-27",
-      "summary": "OpenAI sues Apple in California, alleging stolen trade secrets and pressure on shared suppliers."
-    },
-    {
-      "title": "Banned Nvidia Blackwell Chips Turn Up in a Shanghai Data Center",
-      "url": "https://the-decoder.com/banned-nvidia-blackwell-chips-turn-up-in-a-shanghai-data-center-linked-to-alice-huang-bloomberg-reports/",
-      "category": "policy",
-      "published": "2026-11-27",
-      "summary": "Bloomberg traced export-banned Blackwell chips to a Shanghai site via a Gigabyte serial number."
-    },
-    {
-      "title": "Three Studies Back Yann LeCun's Bet on JEPA World Models",
-      "url": "https://the-decoder.com/three-studies-from-meta-and-ami-labs-back-yann-lecuns-bet-on-jepa-world-models-over-large-language-models/",
-      "category": "ai_research",
-      "published": "2026-11-27",
-      "summary": "Meta and AMI Labs papers show JEPA progress in robot planning, cheaper training and error correction."
-    },
-    {
-      "title": "States Sue SpaceX to Stop Grok Generating Child Sex Images and Revenge Porn",
-      "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
-      "category": "policy",
-      "published": "2026-11-27",
-      "summary": "Virginia and other state attorneys general sue xAI's parent company over Grok image generation."
     }
   ],
   "tldrs": {
@@ -444,27 +444,27 @@
       ]
     },
     "evening": {
-      "at": "2026-11-30T21:15:00+08:00",
+      "at": "2026-12-01T21:15:00+08:00",
       "points": [
         {
-          "text": "Anthropic turned things you build in Claude into real desktop apps you can install in one click.",
-          "url": "https://claude.com/resources/articles/install-as-app"
+          "text": "NVIDIA announced Nemotron 4, its next family of open models for coding and office work, with a small 8-billion version due in mid-December.",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
         },
         {
-          "text": "It also published a test showing a short set of rule reminders keeps an AI agent inside its sandbox almost every time.",
-          "url": "https://safeguards.anthropic.com/2026/siren/"
+          "text": "Nous Research is one of the data partners behind it, so Hermes agent traces feed the training.",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
         },
         {
-          "text": "Qwen released a voice model that can talk and use tools at the same time.",
-          "url": "https://x.com/Alibaba_Qwen/status/2127335657353969688"
+          "text": "Google explained how Antigravity now pairs a fast model with a deep model on one coding task and runs parallel agents that check each other's work.",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
         },
         {
-          "text": "DeepSeek added a per-chat cost display to its free app.",
-          "url": "https://eu.36kr.com/en/p/4087642670725760"
+          "text": "AWS showed a tool that hunts rare bugs in code and a shared workspace where agents learn from a team's fixes.",
+          "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates"
         },
         {
-          "text": "OpenAI made long agent runs able to pause for your approval and pick up again without losing progress.",
-          "url": "https://github.com/openai/openai-agents-python"
+          "text": "OpenAI's Codex can now drive a browser and a desktop inside its cloud machine, and StepFun shipped Step 5 with a big jump on the Artificial Analysis index.",
+          "url": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/"
         }
       ]
     },
