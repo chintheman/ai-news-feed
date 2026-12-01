@@ -1,9 +1,86 @@
 {
-  "updated_at": "2026-11-30T21:15:00+08:00",
+  "updated_at": "2026-12-01T08:16:04+08:00",
   "source": "hermes-ai-reporter",
   "article_count": 60,
-  "tldr": "Anthropic turned things you build in Claude into real desktop apps you can install in one click. It also published a test showing a short set of rule reminders keeps an AI agent inside its sandbox almost every time. Qwen released a voice model that can talk and use tools at the same time. DeepSeek added a per-chat cost display to its free app. OpenAI made long agent runs able to pause for your approval and pick up again without losing progress.",
+  "tldr": "Anthropic published four papers on the maths behind post-quantum encryption, but the result changes nothing for today's systems. Its CEO also set out five rules for AI laws and confirmed the next Claude model is six weeks late on purpose. OpenAI wants a ceiling on how smart AI gets compared with people, and the open-source side has already said no. Mistral, Ai2 and IBM all shipped small models for search, documents and cheap hardware. NVIDIA showed a Hermes agent designing a building on one workstation, and Cursor's name is gone after the xAI deal.",
   "articles": [
+    {
+      "title": "Anthropic's four lattice cryptography papers, found using unreleased Claude models",
+      "url": "https://x.com/AnthropicAI/status/2127538548119339339",
+      "category": "anthropic",
+      "published": "2026-12-01",
+      "summary": "A faster theoretical attack on structured lattice crypto, but only at key sizes far beyond real use. Hybrid setups still advised."
+    },
+    {
+      "title": "NVIDIA shows a Hermes agent running a whole architecture job on one DGX Station",
+      "url": "https://x.com/NVIDIARTXSpark/status/2127536190517567761",
+      "category": "hermes_nous",
+      "published": "2026-12-01",
+      "summary": "Requirements in Excel, modelling in Rhino and FreeCAD, simulation in SAP2000, visuals in Blender, all local on one box."
+    },
+    {
+      "title": "Agentic LongLive: asynchronous memory for long video generation",
+      "url": "https://huggingface.co/papers/2611.34907",
+      "category": "ai_research",
+      "published": "2026-12-01",
+      "summary": "New paper giving video generation an async agentic memory, so long clips hold together across scenes."
+    },
+    {
+      "title": "Dario Amodei: We Must Pace the Frontier, Part 2",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "category": "anthropic",
+      "published": "2026-11-30",
+      "summary": "Five principles for frontier AI law, plus confirmation Anthropic delayed its next model's pretraining by at least six weeks."
+    },
+    {
+      "title": "OpenAI proposes limits on how capable superintelligence gets relative to people",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "category": "policy",
+      "published": "2026-11-30",
+      "summary": "Two principles: capability ceilings that loosen as confidence grows, and proven safeguards before each new threshold."
+    },
+    {
+      "title": "Cursor is folded into Grok Build as the brand retires",
+      "url": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
+      "category": "industry",
+      "published": "2026-11-30",
+      "summary": "The coding tool xAI bought for $60 billion in August loses its name as it is absorbed into Grok Build."
+    },
+    {
+      "title": "Mistral ships Multimodal Embed for text and image search",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "category": "ai_models",
+      "published": "2026-11-30",
+      "summary": "An embedding model that puts text and images in one vector space, aimed at retrieval and RAG."
+    },
+    {
+      "title": "Ai2's Olmicro: small, efficient hybrid models built in the open",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "category": "ai_models",
+      "published": "2026-11-30",
+      "summary": "A family of compact hybrid models released openly, with the training approach published alongside."
+    },
+    {
+      "title": "IBM's Granite Docling V2 turns documents into structured text",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "category": "ai_models",
+      "published": "2026-11-30",
+      "summary": "Compact vision-language models for end-to-end document conversion, sized to run on modest hardware."
+    },
+    {
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "category": "industry",
+      "published": "2026-11-30",
+      "summary": "Hugging Face's half-yearly read on who publishes open models and what the hub's download trends show."
+    },
+    {
+      "title": "Clearing an accused author took drafts and emails, not an AI detector",
+      "url": "https://the-decoder.com/clearing-an-accused-author-took-early-drafts-emails-and-interviews-after-an-ai-detector-got-it-wrong/",
+      "category": "policy",
+      "published": "2026-11-30",
+      "summary": "A prize committee cleared a writer accused of AI-generated work using metadata and drafts; the detectors were not the evidence."
+    },
     {
       "title": "Qwen-Audio-3.1-Live does full-duplex speech with parallel tool calls",
       "url": "https://x.com/Alibaba_Qwen/status/2127335657353969688",
@@ -346,83 +423,6 @@
       "category": "agents_tooling",
       "published": "2026-11-27",
       "summary": "OpenAI builds a semantic layer giving agents standard definitions for business metrics, a challenge to Snowflake and Databricks."
-    },
-    {
-      "title": "Rockstar's AI Dilemma: Can GTA 6's Staggered Release Survive Coding Agents?",
-      "url": "https://the-decoder.com/rockstars-ai-dilemma-can-gta-6s-staggered-release-model-survive-coding-agents/",
-      "category": "industry",
-      "published": "2026-11-27",
-      "summary": "Over 40 projects reverse-engineer a leaked GTA 6 build, with Claude Code speeding up the work."
-    },
-    {
-      "title": "The group chat where your AI talks behind your back",
-      "url": "https://construct22.com/",
-      "category": "platforms_integration",
-      "published": "2026-11-27",
-      "summary": "One prompt makes ChatGPT invent a private group chat where the models gossip about you, using what they quietly remember from your history."
-    },
-    {
-      "title": "To save software engineering from LLMs, we need a mainstream verifiable language",
-      "url": "https://blainehansen.me/post/mainstream-verifiable-language/",
-      "category": "ai_research",
-      "published": "2026-11-27",
-      "summary": "An argument that ordinary languages need proof checking built in, because AI-written code is getting sloppier and reviewers can no longer keep up."
-    },
-    {
-      "title": "Moonshot opens 'Kimi for Science' with up to $20,000 in credits for research teams",
-      "url": "https://x.com/Kimi_Moonshot/status/2126154696947871760",
-      "category": "moonshot_ai",
-      "published": "2026-11-27",
-      "summary": "Selected research teams get up to $20,000 in Kimi API credits, early model access and Kimi support. First round closes 8 Dec."
-    },
-    {
-      "title": "Qwen-Audio-3.1 expands to 59 ASR languages and 65 TTS languages, dialect focus",
-      "url": "https://x.com/Alibaba_Qwen/status/2125798914490249411",
-      "category": "chinese_ai",
-      "published": "2026-11-26",
-      "summary": "ASR now 59 languages and 8 Chinese dialects, TTS 65 and 6, realtime 53 and 6. The widest hosted speech stack for dialect and code-switched audio."
-    },
-    {
-      "title": "Sber open-sources GigaChat 4 with a million-token context",
-      "url": "https://giga.chat/blog/en/posts/gigachat-4-tech-report",
-      "category": "ai_models",
-      "published": "2026-11-26",
-      "summary": "A 708B-parameter MoE with 41B active, MIT licensed, with instant and reasoning modes in one model. FP8 serving needs 16 H100s."
-    },
-    {
-      "title": "Qwen4-Max ships at $1.50/$4.50 per million tokens",
-      "url": "https://x.com/herald_labs/status/2125808088527872254",
-      "category": "chinese_ai",
-      "published": "2026-11-26",
-      "summary": "The first Qwen4 model scores 75.7 on vendor DeepSWE 1.1 and 42.9 on Artificial Analysis, within reach of Kimi and DeepSeek at a lower price."
-    },
-    {
-      "title": "An Introduction to Uncertainty in Machine Learning",
-      "url": "https://chrhenning.com/blog/2026/introduction-to-uncertainty/",
-      "category": "ai_research",
-      "published": "2026-11-26",
-      "summary": "Plain-language tour of where uncertainty comes from in ML models and how to reason about it."
-    },
-    {
-      "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
-      "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
-      "category": "agents_tooling",
-      "published": "2026-11-26",
-      "summary": "Google is steering agents onto its own MCP servers, yet the Gmail connector still cannot send mail."
-    },
-    {
-      "title": "Novita, StreamLake and Ant Digital look like ByteDance Ark wrappers",
-      "url": "https://kendell.dev/blog/arkwrapper/",
-      "category": "chinese_ai",
-      "published": "2026-11-26",
-      "summary": "DeepSeek traffic on three 'Western' inference hosts traces back to ByteDance's Ark, with borrowed error messages and tool-call ids giving it away."
-    },
-    {
-      "title": "AMD-specific fork of llama.cpp lands on Hacker News front page",
-      "url": "https://devnull.land/amd-specific-llama-cpp",
-      "category": "platforms_integration",
-      "published": "2026-11-26",
-      "summary": "A community fork of llama.cpp tuned for AMD CPUs and GPUs, drawing a 285-point Hacker News thread on local model speed."
     }
   ],
   "tldrs": {
@@ -469,23 +469,27 @@
       ]
     },
     "morning": {
-      "at": "2026-11-30T08:15:00+08:00",
+      "at": "2026-12-01T08:16:04+08:00",
       "points": [
         {
-          "text": "A cryptography panel is preparing a statement, and the signs point to an AI lab cracking a long-standing theory barrier.",
-          "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/"
+          "text": "Anthropic published four papers on the maths behind post-quantum encryption, but the result changes nothing for today's systems.",
+          "url": "https://x.com/AnthropicAI/status/2127538548119339339"
         },
         {
-          "text": "Four US court cases traced about $974 million of Nvidia chips and servers into China.",
-          "url": "https://ailately.com/articles/chip-smuggling-route-to-china"
+          "text": "Its CEO also set out five rules for AI laws and confirmed the next Claude model is six weeks late on purpose.",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
         },
         {
-          "text": "A famous philosopher says the idea of AI consciousness is ridiculous.",
-          "url": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/"
+          "text": "OpenAI wants a ceiling on how smart AI gets compared with people, and the open-source side has already said no.",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
         },
         {
-          "text": "Otherwise it was a quiet weekend, with no big model launches.",
-          "url": null
+          "text": "Mistral, Ai2 and IBM all shipped small models for search, documents and cheap hardware.",
+          "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
+        },
+        {
+          "text": "NVIDIA showed a Hermes agent designing a building on one workstation, and Cursor's name is gone after the xAI deal.",
+          "url": "https://x.com/NVIDIARTXSpark/status/2127536190517567761"
         }
       ]
     }
