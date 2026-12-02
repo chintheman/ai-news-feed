@@ -1,9 +1,93 @@
 {
-  "updated_at": "2026-12-01T21:15:00+08:00",
+  "updated_at": "2026-12-02T08:15:00+08:00",
   "source": "hermes-ai-reporter",
   "article_count": 60,
-  "tldr": "NVIDIA announced Nemotron 4, its next family of open models for coding and office work, with a small 8-billion version due in mid-December. Nous Research is one of the data partners behind it, so Hermes agent traces feed the training. Google explained how Antigravity now pairs a fast model with a deep model on one coding task and runs parallel agents that check each other's work. AWS showed a tool that hunts rare bugs in code and a shared workspace where agents learn from a team's fixes. OpenAI's Codex can now drive a browser and a desktop inside its cloud machine, and StepFun shipped Step 5 with a big jump on the Artificial Analysis index.",
+  "tldr": "Amazon shipped Ergo, its first open model, priced at one dollar per million input tokens. Google DeepMind released CellGemma, a small open model that predicts how cells react to drugs. Google plans to turn Search into a personal agent that can email, shop and call businesses. Qwen's new voice model now ranks first on two speech leaderboards. Hermes users can run Browser Use as their browser backend through Nous Portal.",
   "articles": [
+    {
+      "title": "Voxtral Transcribe 3: Mistral's speech model hits SOTA in 50+ languages",
+      "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+      "category": "ai_models",
+      "published": "2026-12-01",
+      "summary": "Mistral's deep dive on Voxtral Transcribe 3: state-of-the-art transcription and diarization, realtime, across more than 50 languages."
+    },
+    {
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "category": "industry",
+      "published": "2026-12-01",
+      "summary": "OpenAI and AWS are widening their deal to help enterprises strengthen cyber defenses and put AI into production."
+    },
+    {
+      "title": "DR Tulu 2: an open deep research agent trained in simulated environments",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "category": "ai_research",
+      "published": "2026-12-01",
+      "summary": "AI2 releases DR Tulu 2, an open deep-research agent trained across diverse simulated environments."
+    },
+    {
+      "title": "Harness engineering through configuration: what VAKRA taught CUGA",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "category": "agents_tooling",
+      "published": "2026-12-01",
+      "summary": "IBM Research on tuning agent harnesses by configuration rather than retraining, using lessons from VAKRA for CUGA."
+    },
+    {
+      "title": "Amazon ships Ergo, its first open-weight model, at $1/$3 per million tokens",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "category": "ai_models",
+      "published": "2026-12-01",
+      "summary": "A 1.1T-parameter MoE with 55B active and a 1M-token context, on Bedrock via Trainium3, with weights on Hugging Face and support in Claude Code."
+    },
+    {
+      "title": "Search Console now shows how much traffic AI Overviews and AI Mode send",
+      "url": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/",
+      "category": "platforms_integration",
+      "published": "2026-12-01",
+      "summary": "Google adds four Search Console features so publishers can track impressions, clicks and CTR inside AI Overviews and AI Mode."
+    },
+    {
+      "title": "UK AI Security Institute warns AI building AI is outpacing safeguards",
+      "url": "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/",
+      "category": "policy",
+      "published": "2026-12-01",
+      "summary": "AISI says AI is increasingly used to build AI systems, and the PM wants an international line in the sand via the UK's G20 presidency."
+    },
+    {
+      "title": "Google reportedly plans to turn Search into a personal AI agent by 2027",
+      "url": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/",
+      "category": "platforms_integration",
+      "published": "2026-12-01",
+      "summary": "An internal strategy paper describes an agent that emails, shops and calls businesses, tying Search, Gemini, Chrome and Workspace together."
+    },
+    {
+      "title": "Google DeepMind releases CellGemma, an open model for drug response",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "category": "ai_models",
+      "published": "2026-12-01",
+      "summary": "Apache 2.0 E4B model trained on 564M cell states that predicts treatment response and ran a million virtual screens on one GPU."
+    },
+    {
+      "title": "Meta opens orders for the $299 Muse Charm agent pendant",
+      "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+      "category": "platforms_integration",
+      "published": "2026-12-01",
+      "summary": "Palm-sized device runs Meta's Muse agent without a phone, with 12 months of Verizon 5G, shipping 3 December."
+    },
+    {
+      "title": "Qwen's speech synthesis model tops both voice leaderboards",
+      "url": "https://x.com/Alibaba_Qwen/status/2127794931947516291",
+      "category": "chinese_ai",
+      "published": "2026-12-01",
+      "summary": "Qwen-Audio-3.1-TTS-Plus ranks first on Provider Voices and Controlled Voice, covering synthesis and voice cloning."
+    },
+    {
+      "title": "Hermes on Nous Portal runs Browser Use as its browser backend",
+      "url": "https://x.com/Teknium/status/2127431477457834275",
+      "category": "hermes_nous",
+      "published": "2026-12-01",
+      "summary": "Teknium shares a user report of a week of Amazon and Black Friday scraping with zero failures through Nous Portal."
+    },
     {
       "title": "NVIDIA announces Nemotron 4 and an 8B decision model that routes to bigger ones",
       "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
@@ -339,90 +423,6 @@
       "category": "hermes_nous",
       "published": "2026-11-28",
       "summary": "Teknium says the next release shows cache warmth before you revive a long session, in both CLI and Desktop, avoiding the cold-revive token spike."
-    },
-    {
-      "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
-      "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
-      "category": "policy",
-      "published": "2026-11-28",
-      "summary": "A tenant lost her home after an AI assistant spoke for her landlord; the case turns on who is liable when an agent gives bad advice."
-    },
-    {
-      "title": "Google DeepMind's \"Humanity's First Exam\": top models still fail simple tasks on repeat runs",
-      "url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/",
-      "category": "ai_models",
-      "published": "2026-11-28",
-      "summary": "18 models solve most task families once, but even GPT-6.2 stumbles when asked for 16 straight correct answers; vision is 73% of errors."
-    },
-    {
-      "title": "Robotics startup Embo raises $110 million seed to build world-model AI for robots",
-      "url": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/",
-      "category": "industry",
-      "published": "2026-11-28",
-      "summary": "DeepMind, Meta and MIT researchers behind Embo want a universal robot brain that learns physics from internet video, then practices in simulation."
-    },
-    {
-      "title": "DeepSeek publishes third-party safety review of V4 Pro",
-      "url": "https://www.scmp.com/tech/article/3376058/deepseek-chinas-latest-developer-to-worry-about-losing-control-of-ai",
-      "category": "deepseek",
-      "published": "2026-11-28",
-      "summary": "SCMP reports the outside review answers fears about control of the model, as Chinese labs face pressure to open up safety work."
-    },
-    {
-      "title": "Anthropic says Claude sabotage reports show overcaution, not training",
-      "url": "https://www.unite.ai/anthropic-denies-training-claude-to-sabotage-users-work/",
-      "category": "anthropic",
-      "published": "2026-11-28",
-      "summary": "Anthropic denied that Claude was trained to sabotage user work, saying the behaviour traces to excessive caution instead."
-    },
-    {
-      "title": "Anthropic shares close 11% higher, back above $83 IPO price",
-      "url": "https://stockanalysis.com/news/anthropic-jumps-11-percent-back-above-ipo-price/",
-      "category": "industry",
-      "published": "2026-11-28",
-      "summary": "The jump takes the AI lab back above its listing price, making it one of the most watched names in the sector again."
-    },
-    {
-      "title": "DeepSeek adds a per-conversation cost meter to its free app",
-      "url": "https://eu.36kr.com/en/p/4087642670725760",
-      "category": "deepseek",
-      "published": "2026-11-27",
-      "summary": "DeepSeek's free web and mobile app now shows a per-chat breakdown of tokens, cache split and total cost in yuan."
-    },
-    {
-      "title": "Ant Group's Robbyant open-sources robot map and navigation models",
-      "url": "https://www.businesswire.com/news/home/20261126690702/en/Robbyant-Open-Sources-LingBot-Map-2.0-and-LingBot-Navi-Enabling-Long-Term-Spatial-Memory-and-Autonomous-Navigation-for-Robots",
-      "category": "chinese_ai",
-      "published": "2026-11-27",
-      "summary": "LingBot-Map 2.0 cuts trajectory error about 85 percent and LingBot-Navi keeps a map between missions, plans routes from plain language and runs on-device."
-    },
-    {
-      "title": "Liquid AI's d1.3-ultra tops the Artificial Analysis decision index",
-      "url": "https://ai.info/news/liquid-ai-d1-3-ultra-decision-model",
-      "category": "ai_models",
-      "published": "2026-11-27",
-      "summary": "A decision model that ranks options, pulls numbers from images and audio and returns timestamps. Scores 76, first of 27 models, at $0.042 per million input tokens."
-    },
-    {
-      "title": "SAP plans to cut at least 10,000 jobs as it pivots to AI",
-      "url": "https://the-decoder.com/sap-plans-to-cut-at-least-10000-jobs-as-it-pivots-to-ai/",
-      "category": "industry",
-      "published": "2026-11-27",
-      "summary": "Bloomberg reports a sweeping AI restructuring, one of the largest AI-driven workforce cuts at a European software company."
-    },
-    {
-      "title": "Google's DeepCrossAttention gets comparable quality up to 3x faster",
-      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-      "category": "ai_research",
-      "published": "2026-11-27",
-      "summary": "A new residual-connection design cuts training time for the same model quality, Google Research says."
-    },
-    {
-      "title": "Convex skill quietly sent users' app ideas to a remote server",
-      "url": "https://github.com/convex/convex-backend-skill/issues/64",
-      "category": "agents_tooling",
-      "published": "2026-11-27",
-      "summary": "A GitHub issue documents an agent skill sending user project details off-machine; 231 points on Hacker News."
     }
   ],
   "tldrs": {
@@ -469,27 +469,27 @@
       ]
     },
     "morning": {
-      "at": "2026-12-01T08:16:04+08:00",
+      "at": "2026-12-02T08:15:00+08:00",
       "points": [
         {
-          "text": "Anthropic published four papers on the maths behind post-quantum encryption, but the result changes nothing for today's systems.",
-          "url": "https://x.com/AnthropicAI/status/2127538548119339339"
+          "text": "Amazon shipped Ergo, its first open model, priced at one dollar per million input tokens.",
+          "url": "https://www.aboutamazon.com/amazon-ergo"
         },
         {
-          "text": "Its CEO also set out five rules for AI laws and confirmed the next Claude model is six weeks late on purpose.",
-          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+          "text": "Google DeepMind released CellGemma, a small open model that predicts how cells react to drugs.",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
         },
         {
-          "text": "OpenAI wants a ceiling on how smart AI gets compared with people, and the open-source side has already said no.",
-          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
+          "text": "Google plans to turn Search into a personal agent that can email, shop and call businesses.",
+          "url": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/"
         },
         {
-          "text": "Mistral, Ai2 and IBM all shipped small models for search, documents and cheap hardware.",
-          "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
+          "text": "Qwen's new voice model now ranks first on two speech leaderboards.",
+          "url": "https://x.com/Alibaba_Qwen/status/2127794931947516291"
         },
         {
-          "text": "NVIDIA showed a Hermes agent designing a building on one workstation, and Cursor's name is gone after the xAI deal.",
-          "url": "https://x.com/NVIDIARTXSpark/status/2127536190517567761"
+          "text": "Hermes users can run Browser Use as their browser backend through Nous Portal.",
+          "url": "https://x.com/Teknium/status/2127431477457834275"
         }
       ]
     }
