@@ -1,9 +1,23 @@
 {
-  "updated_at": "2026-12-02T13:15:00+08:00",
+  "updated_at": "2026-12-02T21:15:00+08:00",
   "source": "hermes-ai-reporter",
   "article_count": 60,
-  "tldr": "OpenAI released GPT-6.2 Cyber, a model built for security work, with up to 25 million dollars of AWS credits behind it. A Hugging Face study says three times as many top AI papers use only open models as use only closed ones. Two new papers show cheaper ways to train reasoning and robot skills. Dubai's GITEX show next week puts US, European and Chinese AI firms on the same floor. Y Combinator's Garry Tan is pointing builders at browser and computer-use tools that plug into MCP.",
+  "tldr": "Amazon's Ergo coding model is now a selectable provider inside Hermes Agent. The EU ban on apps that digitally strip clothes from photos took effect today. Nvidia and SpaceX are putting Nvidia's top AI server rack into orbit. Y Combinator's president says agents will move from coding into everyday office work.",
   "articles": [
+    {
+      "title": "Amazon Ergo now selectable in Hermes Agent via Nous Portal and OpenRouter",
+      "url": "https://x.com/Teknium/status/2128031370916347910",
+      "category": "hermes_nous",
+      "published": "2026-12-02",
+      "summary": "Teknium confirms the $1/$3 per million coding model loads through Nous Portal or OpenRouter inside Hermes Agent."
+    },
+    {
+      "title": "EU ban on AI nudification apps takes effect 2 December",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+      "category": "policy",
+      "published": "2026-12-02",
+      "summary": "The EU AI Act rule against AI tools that digitally remove people's clothes now applies across member states."
+    },
     {
       "title": "OpenAI ships GPT-6.2 Cyber with $25M in AWS credits for security teams",
       "url": "https://x.com/OpenAI/status/2127922309256388620",
@@ -17,6 +31,20 @@
       "category": "agents_tooling",
       "published": "2026-12-02",
       "summary": "The YC president praised both MCP harnesses, and named agent recommendations the next distribution chokepoint beside app stores and search."
+    },
+    {
+      "title": "Nvidia launches space-ready Vera Rubin NVL72 servers with SpaceX",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+      "category": "industry",
+      "published": "2026-12-01",
+      "summary": "The Kyber Galaxy platform puts Vera Rubin NVL72 AI servers in orbit, aimed at orbital data centres built with SpaceX."
+    },
+    {
+      "title": "YC's Garry Tan backs GBrain as agents move beyond code",
+      "url": "https://x.com/garrytan/status/2127868260343545965",
+      "category": "agents_tooling",
+      "published": "2026-12-01",
+      "summary": "The Y Combinator president says knowledge-work agents like GBrain.io are the next wave after coding agents."
     },
     {
       "title": "Hugging Face: open-only AI papers outnumber closed-only 3 to 1 at top conferences",
@@ -395,34 +423,6 @@
       "category": "ai_research",
       "published": "2026-11-28",
       "summary": "A preliminary study finds task framing quietly changes how Claude Code behaves, with some framings cutting quality and speed. 961 points on Hacker News."
-    },
-    {
-      "title": "Hermes Agent v0.23.5 ships stable with 338 merged PRs",
-      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.5",
-      "category": "hermes_nous",
-      "published": "2026-11-28",
-      "summary": "Stable tag rolling up 338 PRs across CLI, installers, Microsoft Store, Docker and Cloud. Background compaction of idle gateway chats is held back for v0.24.0."
-    },
-    {
-      "title": "Malicious GGUF models on Hugging Face passed 2,400 downloads",
-      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-      "category": "platforms_integration",
-      "published": "2026-11-28",
-      "summary": "A scan of 3.27M Hugging Face repos found 5 poisoned GGUF models with 2,428 downloads. One hides a Windows trojan inside the file itself."
-    },
-    {
-      "title": "Tim Sweeney: silently degrading a model's capabilities is sabotage",
-      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-      "category": "policy",
-      "published": "2026-11-28",
-      "summary": "The Epic Games CEO's post drew a 639-point Hacker News thread as labs face scrutiny over quiet downgrades of shipped models."
-    },
-    {
-      "title": "Teknium: safety tuning keeps making models worse, beyond ML research",
-      "url": "https://x.com/Teknium/status/2126800418957328599",
-      "category": "policy",
-      "published": "2026-11-28",
-      "summary": "Nous Research's lead engineer argues censorship and alignment tuning quietly degrade models across science and work, not just ML R&D."
     }
   ],
   "tldrs": {
@@ -452,27 +452,23 @@
       ]
     },
     "evening": {
-      "at": "2026-12-01T21:15:00+08:00",
+      "at": "2026-12-02T21:15:00+08:00",
       "points": [
         {
-          "text": "NVIDIA announced Nemotron 4, its next family of open models for coding and office work, with a small 8-billion version due in mid-December.",
-          "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+          "text": "Amazon's Ergo coding model is now a selectable provider inside Hermes Agent.",
+          "url": "https://x.com/Teknium/status/2128031370916347910"
         },
         {
-          "text": "Nous Research is one of the data partners behind it, so Hermes agent traces feed the training.",
-          "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+          "text": "The EU ban on apps that digitally strip clothes from photos took effect today.",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply"
         },
         {
-          "text": "Google explained how Antigravity now pairs a fast model with a deep model on one coding task and runs parallel agents that check each other's work.",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
+          "text": "Nvidia and SpaceX are putting Nvidia's top AI server rack into orbit.",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"
         },
         {
-          "text": "AWS showed a tool that hunts rare bugs in code and a shared workspace where agents learn from a team's fixes.",
-          "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates"
-        },
-        {
-          "text": "OpenAI's Codex can now drive a browser and a desktop inside its cloud machine, and StepFun shipped Step 5 with a big jump on the Artificial Analysis index.",
-          "url": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/"
+          "text": "Y Combinator's president says agents will move from coding into everyday office work.",
+          "url": "https://x.com/garrytan/status/2127868260343545965"
         }
       ]
     },
