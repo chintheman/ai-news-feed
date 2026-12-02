@@ -1,9 +1,51 @@
 {
-  "updated_at": "2026-12-02T08:15:00+08:00",
+  "updated_at": "2026-12-02T13:15:00+08:00",
   "source": "hermes-ai-reporter",
   "article_count": 60,
-  "tldr": "Amazon shipped Ergo, its first open model, priced at one dollar per million input tokens. Google DeepMind released CellGemma, a small open model that predicts how cells react to drugs. Google plans to turn Search into a personal agent that can email, shop and call businesses. Qwen's new voice model now ranks first on two speech leaderboards. Hermes users can run Browser Use as their browser backend through Nous Portal.",
+  "tldr": "OpenAI released GPT-6.2 Cyber, a model built for security work, with up to 25 million dollars of AWS credits behind it. A Hugging Face study says three times as many top AI papers use only open models as use only closed ones. Two new papers show cheaper ways to train reasoning and robot skills. Dubai's GITEX show next week puts US, European and Chinese AI firms on the same floor. Y Combinator's Garry Tan is pointing builders at browser and computer-use tools that plug into MCP.",
   "articles": [
+    {
+      "title": "OpenAI ships GPT-6.2 Cyber with $25M in AWS credits for security teams",
+      "url": "https://x.com/OpenAI/status/2127922309256388620",
+      "category": "ai_models",
+      "published": "2026-12-02",
+      "summary": "A cyber-focused frontier model with early access on the API, Codex and Bedrock, plus up to $25M in AWS credits for essential-services teams."
+    },
+    {
+      "title": "Garry Tan: Aside Browser and capydotai are the computer-use tools to watch",
+      "url": "https://x.com/garrytan/status/2127922971054571670",
+      "category": "agents_tooling",
+      "published": "2026-12-02",
+      "summary": "The YC president praised both MCP harnesses, and named agent recommendations the next distribution chokepoint beside app stores and search."
+    },
+    {
+      "title": "Hugging Face: open-only AI papers outnumber closed-only 3 to 1 at top conferences",
+      "url": "https://x.com/julien_c/status/2127823110258688085",
+      "category": "industry",
+      "published": "2026-12-01",
+      "summary": "The open-source report also finds one in seven new repos come from agent tools, and robot datasets grew 15x in a year."
+    },
+    {
+      "title": "GITEX GLOBAL to put US, European and Chinese AI rivals on one Dubai floor",
+      "url": "https://the-decoder.com/gitex-global-turns-dubai-into-a-rare-venue-where-us-tech-giants-european-providers-and-chinese-rivals-still-overlap/",
+      "category": "industry",
+      "published": "2026-12-01",
+      "summary": "The Dubai show runs 7 to 11 December with 6,000 exhibitors, from Microsoft and Nvidia to Huawei and Chinese robotics firms."
+    },
+    {
+      "title": "Real2Worlds2Real: a self-improving real-to-sim loop for robot manipulation",
+      "url": "https://huggingface.co/papers/2611.31098",
+      "category": "ai_research",
+      "published": "2026-12-01",
+      "summary": "Scaling agentic real2sim2real training so robot policies keep improving without a matching rise in physical data collection."
+    },
+    {
+      "title": "Sampler Replay: train the sampler, not the trainer, for cheaper RL",
+      "url": "https://huggingface.co/papers/2611.41862",
+      "category": "ai_research",
+      "published": "2026-12-01",
+      "summary": "A cheaper recipe for reinforcement learning with verifiable rewards that tunes the sampler instead of the policy."
+    },
     {
       "title": "Voxtral Transcribe 3: Mistral's speech model hits SOTA in 50+ languages",
       "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
@@ -381,65 +423,31 @@
       "category": "policy",
       "published": "2026-11-28",
       "summary": "Nous Research's lead engineer argues censorship and alignment tuning quietly degrade models across science and work, not just ML R&D."
-    },
-    {
-      "title": "UK Parliament orders Anthropic to hand over unredacted METR report by 4 December",
-      "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
-      "category": "policy",
-      "published": "2026-11-28",
-      "summary": "Committee chair Liam Byrne demands the full acceleration-safety report after METR said Anthropic cut its most informative evidence before publication."
-    },
-    {
-      "title": "UK AI Security Institute finds agent monitor tests can hide a 23 percent miss rate",
-      "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
-      "category": "ai_research",
-      "published": "2026-11-28",
-      "summary": "A former OpenAI monitor on GPT-5.4 missed 0.2 to 0.5 percent of harmful actions under standard attacks, but nearly 23 percent against adapted ones."
-    },
-    {
-      "title": "Terence Tao: AI is bringing 'Big Math', but lab proofs are toxic waste",
-      "url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
-      "category": "ai_research",
-      "published": "2026-11-28",
-      "summary": "He wants human-AI teams mapping thousands of problems at once. Proofs from big labs solve problems but cannot explain their results, he says."
-    },
-    {
-      "title": "Donald Knuth stops taking book error reports as AI-assisted readers flood him",
-      "url": "https://cs.stanford.edu/~knuth/moratorium.html",
-      "category": "industry",
-      "published": "2026-11-28",
-      "summary": "LLMs made his readers far more productive, he says, so reports now arrive faster than he can verify them, mostly repeats of issues already filed."
-    },
-    {
-      "title": "Heretic, the open-source model-uncensoring tool, archived by its maintainer",
-      "url": "https://github.com/p-e-w/heretic/issues/601",
-      "category": "policy",
-      "published": "2026-11-28",
-      "summary": "p-e-w ends the abliteration project and names no successor, saying control of the models you use is becoming an issue beyond free speech."
-    },
-    {
-      "title": "Hermes will warn whether a session's prompt cache is still warm",
-      "url": "https://x.com/Teknium/status/2126799586220241308",
-      "category": "hermes_nous",
-      "published": "2026-11-28",
-      "summary": "Teknium says the next release shows cache warmth before you revive a long session, in both CLI and Desktop, avoiding the cold-revive token spike."
     }
   ],
   "tldrs": {
     "midday": {
-      "at": "2026-12-01T13:15:00+08:00",
+      "at": "2026-12-02T13:15:00+08:00",
       "points": [
         {
-          "text": "A cryptography review group published its first public assessment of Anthropic's lattice findings.",
-          "url": "https://cirg.org/statements/1/"
+          "text": "OpenAI released GPT-6.2 Cyber, a model built for security work, with up to 25 million dollars of AWS credits behind it.",
+          "url": "https://x.com/OpenAI/status/2127922309256388620"
         },
         {
-          "text": "The paper behind the story is now on GitHub for anyone who wants the maths.",
-          "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf"
+          "text": "A Hugging Face study says three times as many top AI papers use only open models as use only closed ones.",
+          "url": "https://x.com/julien_c/status/2127823110258688085"
         },
         {
-          "text": "No other new AI stories landed since this morning's update.",
-          "url": null
+          "text": "Two new papers show cheaper ways to train reasoning and robot skills.",
+          "url": "https://huggingface.co/papers/2611.41862"
+        },
+        {
+          "text": "Dubai's GITEX show next week puts US, European and Chinese AI firms on the same floor.",
+          "url": "https://the-decoder.com/gitex-global-turns-dubai-into-a-rare-venue-where-us-tech-giants-european-providers-and-chinese-rivals-still-overlap/"
+        },
+        {
+          "text": "Y Combinator's Garry Tan is pointing builders at browser and computer-use tools that plug into MCP.",
+          "url": "https://x.com/garrytan/status/2127922971054571670"
         }
       ]
     },
