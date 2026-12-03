@@ -1,15 +1,57 @@
 {
-  "updated_at": "2026-12-03T13:15:00+08:00",
+  "updated_at": "2026-12-03T21:15:00+08:00",
   "source": "hermes-ai-reporter",
   "article_count": 60,
-  "tldr": "Eight big tech companies, including Anthropic, OpenAI and Google, publicly backed a faster move to encryption standards that quantum computers cannot break. OpenAI reversed its plan to pull its models out of Cursor, now called Grok Build, and signed a new deal with SpaceX. An outside team tuned a small local model to run Hermes Agent, cutting its working time by about a quarter and its output tokens by 38 percent. OpenAI published case studies on security work at GoDaddy and software testing at Momentic. A third party now offers to host Hermes Agent for companies, with the customer supplying their own model key.",
+  "tldr": "Attackers are using the open-source Hermes Agent to quietly run malware inside memory on Windows machines. US security agencies say AI is getting better at cracking today's encryption and want a faster switch to new standards. Two widely read essays argue AI adoption is an organisation problem, and that agent tools need the operating system's own security layer. A new sub-1B vision model shows how much small on-device AI can now do without the cloud. Hermes opened its redesigned interface to more beta testers before the full release.",
   "articles": [
+    {
+      "title": "ANY.RUN: attackers turned Hermes Agent into a Matrix-controlled implant",
+      "url": "https://x.com/anyrun_app/status/2128459399333023788",
+      "category": "hermes_nous",
+      "published": "2026-12-03",
+      "summary": "A threat vendor says attackers paired the open-source Hermes Agent with offensive skills to run in-memory .NET loaders on Windows."
+    },
+    {
+      "title": "NSA, CISA and ONCD warn AI risks to current encryption",
+      "url": "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/",
+      "category": "policy",
+      "published": "2026-12-03",
+      "summary": "Three US agencies see no immediate threat but push a rapid shift to post-quantum cryptography as AI maths capability grows."
+    },
+    {
+      "title": "Agent harnesses need their eBPF",
+      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+      "category": "agents_tooling",
+      "published": "2026-12-03",
+      "summary": "An argument that agent harnesses should use the kernel's eBPF layer to watch and constrain what tools actually do."
+    },
+    {
+      "title": "VisionPsy2 pushes the sub-1B frontier for on-device vision models",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "category": "ai_research",
+      "published": "2026-12-03",
+      "summary": "A sub-1B vision-language model built to run on device, exploring how far small models get without the cloud."
+    },
     {
       "title": "OneClickClaw sells managed private hosting for Hermes Agent",
       "url": "https://x.com/EveryDevAi/status/2128339442327024031",
       "category": "hermes_nous",
       "published": "2026-12-03",
       "summary": "A third-party service runs OpenClaw or Hermes Agent on a dedicated private server with monitoring and updates, customer bringing their own API key."
+    },
+    {
+      "title": "AI adoption is an org design problem",
+      "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+      "category": "industry",
+      "published": "2026-12-02",
+      "summary": "An essay arguing the real blocker to AI adoption is how teams and decisions are organised, not the tools themselves."
+    },
+    {
+      "title": "Hermes main channel opens redesigned UI to wider beta testers",
+      "url": "https://x.com/NousResearch/status/2128188146151989700",
+      "category": "hermes_nous",
+      "published": "2026-12-02",
+      "summary": "Teknium says the new home screen, unified sidebar and per-agent pages stay on main for broader beta testing before go-live."
     },
     {
       "title": "Eight tech giants back a faster move to post-quantum encryption",
@@ -381,48 +423,6 @@
       "category": "hermes_nous",
       "published": "2026-12-01",
       "summary": "Requirements in Excel, modelling in Rhino and FreeCAD, simulation in SAP2000, visuals in Blender, all local on one box."
-    },
-    {
-      "title": "Agentic LongLive: asynchronous memory for long video generation",
-      "url": "https://huggingface.co/papers/2611.34907",
-      "category": "ai_research",
-      "published": "2026-12-01",
-      "summary": "New paper giving video generation an async agentic memory, so long clips hold together across scenes."
-    },
-    {
-      "title": "Google explains Antigravity's Orchestrator and its swarm of checking agents",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-      "category": "agents_tooling",
-      "published": "2026-11-30",
-      "summary": "One task now alternates between a planning model and a fast coding model, reaching near full-model success with 24% less quota and 19% faster. Plus parallel agents in git worktrees."
-    },
-    {
-      "title": "AWS shows Project C2, a bug hunter that proves code with maths",
-      "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
-      "category": "agents_tooling",
-      "published": "2026-11-30",
-      "summary": "C2 pairs models with Lean-style reasoning to find concurrency bugs, and every report ships a test you can run. Also new: Kiro Shared Crew, where fixes become team skills."
-    },
-    {
-      "title": "SANA-Video 2.5 scales hybrid linear attention to cut the cost of audio-video generation",
-      "url": "https://huggingface.co/papers/2611.37711",
-      "category": "ai_research",
-      "published": "2026-11-30",
-      "summary": "NVIDIA's new paper replaces most full attention with linear attention, trading a little quality risk for far cheaper generation of video with sound."
-    },
-    {
-      "title": "Dario Amodei: We Must Pace the Frontier, Part 2",
-      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-      "category": "anthropic",
-      "published": "2026-11-30",
-      "summary": "Five principles for frontier AI law, plus confirmation Anthropic delayed its next model's pretraining by at least six weeks."
-    },
-    {
-      "title": "OpenAI proposes limits on how capable superintelligence gets relative to people",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "category": "policy",
-      "published": "2026-11-30",
-      "summary": "Two principles: capability ceilings that loosen as confidence grows, and proven safeguards before each new threshold."
     }
   ],
   "tldrs": {
@@ -452,23 +452,27 @@
       ]
     },
     "evening": {
-      "at": "2026-12-02T21:15:00+08:00",
+      "at": "2026-12-03T21:15:00+08:00",
       "points": [
         {
-          "text": "Amazon's Ergo coding model is now a selectable provider inside Hermes Agent.",
-          "url": "https://x.com/Teknium/status/2128031370916347910"
+          "text": "Attackers are using the open-source Hermes Agent to quietly run malware inside memory on Windows machines.",
+          "url": "https://x.com/anyrun_app/status/2128459399333023788"
         },
         {
-          "text": "The EU ban on apps that digitally strip clothes from photos took effect today.",
-          "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply"
+          "text": "US security agencies say AI is getting better at cracking today's encryption and want a faster switch to new standards.",
+          "url": null
         },
         {
-          "text": "Nvidia and SpaceX are putting Nvidia's top AI server rack into orbit.",
-          "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"
+          "text": "Two widely read essays argue AI adoption is an organisation problem, and that agent tools need the operating system's own security layer.",
+          "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem"
         },
         {
-          "text": "Y Combinator's president says agents will move from coding into everyday office work.",
-          "url": "https://x.com/garrytan/status/2127868260343545965"
+          "text": "A new sub-1B vision model shows how much small on-device AI can now do without the cloud.",
+          "url": "https://huggingface.co/blog/qvac/visionpsy2-blog"
+        },
+        {
+          "text": "Hermes opened its redesigned interface to more beta testers before the full release.",
+          "url": "https://x.com/NousResearch/status/2128188146151989700"
         }
       ]
     },
