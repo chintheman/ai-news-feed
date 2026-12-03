@@ -1,9 +1,51 @@
 {
-  "updated_at": "2026-12-03T08:16:11+08:00",
+  "updated_at": "2026-12-03T13:15:00+08:00",
   "source": "hermes-ai-reporter",
   "article_count": 60,
-  "tldr": "Google shipped real-time audio models, Gemini 4 Live and Live Translate, that reply in under half a second. OpenAI brought its proactive dots assistants to every paid ChatGPT plan worldwide, including Europe. Anthropic studied about 2,000 Claude users and found how people use AI matters for wellbeing more than how much they use it. Meta showed a small 2.5B on-device model that beats much bigger ones on coding-agent tests. Amazon unveiled new Trainium3 chips while still planning to add two million Nvidia processors by 2028.",
+  "tldr": "Eight big tech companies, including Anthropic, OpenAI and Google, publicly backed a faster move to encryption standards that quantum computers cannot break. OpenAI reversed its plan to pull its models out of Cursor, now called Grok Build, and signed a new deal with SpaceX. An outside team tuned a small local model to run Hermes Agent, cutting its working time by about a quarter and its output tokens by 38 percent. OpenAI published case studies on security work at GoDaddy and software testing at Momentic. A third party now offers to host Hermes Agent for companies, with the customer supplying their own model key.",
   "articles": [
+    {
+      "title": "OneClickClaw sells managed private hosting for Hermes Agent",
+      "url": "https://x.com/EveryDevAi/status/2128339442327024031",
+      "category": "hermes_nous",
+      "published": "2026-12-03",
+      "summary": "A third-party service runs OpenClaw or Hermes Agent on a dedicated private server with monitoring and updates, customer bringing their own API key."
+    },
+    {
+      "title": "Eight tech giants back a faster move to post-quantum encryption",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "category": "policy",
+      "published": "2026-12-02",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle back US guidance urging fast migration to the NIST post-quantum standards."
+    },
+    {
+      "title": "OpenAI reverses Cursor cutoff, GPT-6 stays in SpaceX Grok Build",
+      "url": "https://www.unite.ai/openai-reaches-spacex-agreement-to-keep-models-in-grok-build/",
+      "category": "industry",
+      "published": "2026-12-02",
+      "summary": "A new agreement keeps the GPT-6 family, including Astra and Sol 6.2, available in Grok Build, undoing the August decision to wind the contract down."
+    },
+    {
+      "title": "Hermes-tuned Inkling 2 Mini runs 38 percent leaner on agent tasks",
+      "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Hermes-Agent-LoRA",
+      "category": "hermes_nous",
+      "published": "2026-12-02",
+      "summary": "Atomic Chat post-trained the model for Hermes Agent: SWE-bench task time fell from 33 to 25 minutes and output tokens by 38 percent. 9 GB GGUF."
+    },
+    {
+      "title": "GoDaddy puts OpenAI Daybreak into everyday security work",
+      "url": "https://openai.com/business/customer-stories/godaddy",
+      "category": "platforms_integration",
+      "published": "2026-12-02",
+      "summary": "GoDaddy uses Daybreak for code review, vulnerability triage and red teaming, with security testing folded into product development."
+    },
+    {
+      "title": "Momentic builds software tests that adapt as products change",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "category": "platforms_integration",
+      "published": "2026-12-02",
+      "summary": "Its agents, built on GPT-6.2 Sol and GPT-6 Luna, test workflows, bug-bash apps and diagnose failures so engineers can spend time building."
+    },
     {
       "title": "Google launches Gemini 4 Live and Live Translate audio models",
       "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
@@ -381,73 +423,31 @@
       "category": "policy",
       "published": "2026-11-30",
       "summary": "Two principles: capability ceilings that loosen as confidence grows, and proven safeguards before each new threshold."
-    },
-    {
-      "title": "Cursor is folded into Grok Build as the brand retires",
-      "url": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
-      "category": "industry",
-      "published": "2026-11-30",
-      "summary": "The coding tool xAI bought for $60 billion in August loses its name as it is absorbed into Grok Build."
-    },
-    {
-      "title": "Mistral ships Multimodal Embed for text and image search",
-      "url": "https://mistral.ai/news/mistral-multimodal-embed/",
-      "category": "ai_models",
-      "published": "2026-11-30",
-      "summary": "An embedding model that puts text and images in one vector space, aimed at retrieval and RAG."
-    },
-    {
-      "title": "Ai2's Olmicro: small, efficient hybrid models built in the open",
-      "url": "https://huggingface.co/blog/allenai/olmicro",
-      "category": "ai_models",
-      "published": "2026-11-30",
-      "summary": "A family of compact hybrid models released openly, with the training approach published alongside."
-    },
-    {
-      "title": "IBM's Granite Docling V2 turns documents into structured text",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-      "category": "ai_models",
-      "published": "2026-11-30",
-      "summary": "Compact vision-language models for end-to-end document conversion, sized to run on modest hardware."
-    },
-    {
-      "title": "State of Open Source on Hugging Face: Fall 2026",
-      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-      "category": "industry",
-      "published": "2026-11-30",
-      "summary": "Hugging Face's half-yearly read on who publishes open models and what the hub's download trends show."
-    },
-    {
-      "title": "Clearing an accused author took drafts and emails, not an AI detector",
-      "url": "https://the-decoder.com/clearing-an-accused-author-took-early-drafts-emails-and-interviews-after-an-ai-detector-got-it-wrong/",
-      "category": "policy",
-      "published": "2026-11-30",
-      "summary": "A prize committee cleared a writer accused of AI-generated work using metadata and drafts; the detectors were not the evidence."
     }
   ],
   "tldrs": {
     "midday": {
-      "at": "2026-12-02T13:15:00+08:00",
+      "at": "2026-12-03T13:15:00+08:00",
       "points": [
         {
-          "text": "OpenAI released GPT-6.2 Cyber, a model built for security work, with up to 25 million dollars of AWS credits behind it.",
-          "url": "https://x.com/OpenAI/status/2127922309256388620"
+          "text": "Eight big tech companies, including Anthropic, OpenAI and Google, publicly backed a faster move to encryption standards that quantum computers cannot break.",
+          "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
         },
         {
-          "text": "A Hugging Face study says three times as many top AI papers use only open models as use only closed ones.",
-          "url": "https://x.com/julien_c/status/2127823110258688085"
+          "text": "OpenAI reversed its plan to pull its models out of Cursor, now called Grok Build, and signed a new deal with SpaceX.",
+          "url": "https://www.unite.ai/openai-reaches-spacex-agreement-to-keep-models-in-grok-build/"
         },
         {
-          "text": "Two new papers show cheaper ways to train reasoning and robot skills.",
-          "url": "https://huggingface.co/papers/2611.41862"
+          "text": "An outside team tuned a small local model to run Hermes Agent, cutting its working time by about a quarter and its output tokens by 38 percent.",
+          "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Hermes-Agent-LoRA"
         },
         {
-          "text": "Dubai's GITEX show next week puts US, European and Chinese AI firms on the same floor.",
-          "url": "https://the-decoder.com/gitex-global-turns-dubai-into-a-rare-venue-where-us-tech-giants-european-providers-and-chinese-rivals-still-overlap/"
+          "text": "OpenAI published case studies on security work at GoDaddy and software testing at Momentic.",
+          "url": "https://openai.com/business/customer-stories/godaddy"
         },
         {
-          "text": "Y Combinator's Garry Tan is pointing builders at browser and computer-use tools that plug into MCP.",
-          "url": "https://x.com/garrytan/status/2127922971054571670"
+          "text": "A third party now offers to host Hermes Agent for companies, with the customer supplying their own model key.",
+          "url": "https://x.com/EveryDevAi/status/2128339442327024031"
         }
       ]
     },
