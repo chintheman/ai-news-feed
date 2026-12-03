@@ -1,9 +1,121 @@
 {
-  "updated_at": "2026-12-02T21:15:00+08:00",
+  "updated_at": "2026-12-03T08:16:11+08:00",
   "source": "hermes-ai-reporter",
   "article_count": 60,
-  "tldr": "Amazon's Ergo coding model is now a selectable provider inside Hermes Agent. The EU ban on apps that digitally strip clothes from photos took effect today. Nvidia and SpaceX are putting Nvidia's top AI server rack into orbit. Y Combinator's president says agents will move from coding into everyday office work.",
+  "tldr": "Google shipped real-time audio models, Gemini 4 Live and Live Translate, that reply in under half a second. OpenAI brought its proactive dots assistants to every paid ChatGPT plan worldwide, including Europe. Anthropic studied about 2,000 Claude users and found how people use AI matters for wellbeing more than how much they use it. Meta showed a small 2.5B on-device model that beats much bigger ones on coding-agent tests. Amazon unveiled new Trainium3 chips while still planning to add two million Nvidia processors by 2028.",
   "articles": [
+    {
+      "title": "Google launches Gemini 4 Live and Live Translate audio models",
+      "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
+      "category": "ai_models",
+      "published": "2026-12-02",
+      "summary": "The real-time audio models respond in 0.39 seconds, over three times faster than before, and can speak up unprompted when the camera view changes."
+    },
+    {
+      "title": "Clay Institute unsure who wins $1M Riemann prize after a Claude-assisted proof",
+      "url": "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/",
+      "category": "anthropic",
+      "published": "2026-12-02",
+      "summary": "Pre-AI contest rules leave the institute reviewing whether a proof built by Levent Alpoge with heavy Claude involvement even qualifies for the million-dollar prize."
+    },
+    {
+      "title": "AWS pairs Trainium3 with an SRAM chip to hit 2,200 tokens a second",
+      "url": "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/",
+      "category": "industry",
+      "published": "2026-12-02",
+      "summary": "Amazon unveils the Trainium3SR inference system at re:Invent while still planning to add two million Nvidia processors by late 2028."
+    },
+    {
+      "title": "Meta's MobileLLM-R2: a 2.5B on-device agent that beats 7.3B models on SWE-Bench",
+      "url": "https://x.com/_akhaliq/status/2128233841693503762",
+      "category": "ai_research",
+      "published": "2026-12-02",
+      "summary": "The paper says agentic ability is set in pre-training; its 2.5B model beats models up to 7.3B by 15 points on SWE-Bench Verified."
+    },
+    {
+      "title": "Anthropic study: how people use AI tracks with wellbeing more than how much",
+      "url": "https://x.com/AnthropicAI/status/2128191064435802542",
+      "category": "anthropic",
+      "published": "2026-12-02",
+      "summary": "An observational study of about 2,000 Claude users found intentional use linked to higher wellbeing, with a small dip in felt capability over six months."
+    },
+    {
+      "title": "OpenAI and Salesforce expand partnership to run sales workflows in ChatGPT and dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "category": "platforms_integration",
+      "published": "2026-12-02",
+      "summary": "A first-party plugin lets ChatGPT and dots act on Salesforce data inside existing permissions, and Salesforce will give its developers ChatGPT and Codex."
+    },
+    {
+      "title": "OpenAI models now run in customer data centers via AWS AI Factories",
+      "url": "https://x.com/OpenAI/status/2128193948124619259",
+      "category": "platforms_integration",
+      "published": "2026-12-02",
+      "summary": "AWS builds and operates dedicated infrastructure through Amazon Bedrock, so inference stays inside the customer's own security perimeter."
+    },
+    {
+      "title": "OpenAI brings dots to every ChatGPT paid plan worldwide, EU included",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "category": "industry",
+      "published": "2026-12-02",
+      "summary": "The proactive assistants now ship in Plus, Pro, Business and Enterprise plans, though the ChatGPT Wallet payment feature stays US-only for now."
+    },
+    {
+      "title": "George Hotz says AI now writes better code than he does",
+      "url": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/",
+      "category": "industry",
+      "published": "2026-12-02",
+      "summary": "Six months after calling coding agents a costly mistake, the famed hacker says current models write better code and are easy to hire."
+    },
+    {
+      "title": "GLM-5.4 lands on Mistral Cloud on day zero with a 1M-token context",
+      "url": "https://mistral.ai/news/glm-5-4/",
+      "category": "chinese_ai",
+      "published": "2026-12-02",
+      "summary": "Mistral Cloud now serves the Chinese model with advanced reasoning, image input and a 1M-token context window from launch day."
+    },
+    {
+      "title": "Mistral debuts Keyrings and TextOrca, a distortion-free text watermark",
+      "url": "https://mistral.ai/news/keyrings-textorca-watermark/",
+      "category": "ai_research",
+      "published": "2026-12-02",
+      "summary": "The research adds a diversity-preserving watermark and a stronger detector, served under speculative decoding without hurting output quality."
+    },
+    {
+      "title": "Ai2's MolmoWeb 2 advances open visual web agents with reinforcement learning",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "category": "agents_tooling",
+      "published": "2026-12-02",
+      "summary": "The open release pairs weights, data and training code for agents that operate web pages from screenshots, using RL to improve navigation."
+    },
+    {
+      "title": "OpenAI Economic Research: how firms actually use frontier reasoning models",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "category": "ai_research",
+      "published": "2026-12-02",
+      "summary": "A new report tracks growing business use of frontier models and shows demand varying sharply across roles and capabilities."
+    },
+    {
+      "title": "Dwarkesh: Anthropic and OpenAI should release their secret internal models",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "category": "ai_research",
+      "published": "2026-12-02",
+      "summary": "The essay argues the gap between labs' internal and public models hurts oversight and competition, and should be closed by releasing them."
+    },
+    {
+      "title": "Y Combinator's Garry Tan backs AgentRun, an open-source model and harness router",
+      "url": "https://x.com/garrytan/status/2128227771197632727",
+      "category": "agents_tooling",
+      "published": "2026-12-02",
+      "summary": "He argues the open-source router, spanning top harnesses, models and sandboxes, is how teams avoid lock-in and cut agent cost."
+    },
+    {
+      "title": "EVA-Bench goes multilingual: what English scores miss",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "category": "ai_research",
+      "published": "2026-12-02",
+      "summary": "ServiceNow's benchmark shows agentic voice-assistant scores in English do not carry over, with big gaps opening in other languages."
+    },
     {
       "title": "Amazon Ergo now selectable in Hermes Agent via Nous Portal and OpenRouter",
       "url": "https://x.com/Teknium/status/2128031370916347910",
@@ -311,118 +423,6 @@
       "category": "policy",
       "published": "2026-11-30",
       "summary": "A prize committee cleared a writer accused of AI-generated work using metadata and drafts; the detectors were not the evidence."
-    },
-    {
-      "title": "Qwen-Audio-3.1-Live does full-duplex speech with parallel tool calls",
-      "url": "https://x.com/Alibaba_Qwen/status/2127335657353969688",
-      "category": "chinese_ai",
-      "published": "2026-11-30",
-      "summary": "Full-duplex speech model that holds a live conversation and calls tools or backend models at the same time, now on QwenCloud."
-    },
-    {
-      "title": "Hermes canary 29-30 Nov: MCP servers reconnect, off toolsets stay off",
-      "url": "https://x.com/KenHendricksJr/status/2127375126161461578",
-      "category": "hermes_nous",
-      "published": "2026-11-30",
-      "summary": "Hermes canary 29-30 Nov: several Claude logins, MCP servers reconnect on reload, turned-off toolsets stay off, faster long-chat loads."
-    },
-    {
-      "title": "Nvidia's SANA-Video 2.5 scales linear attention for cheap audio-video",
-      "url": "https://x.com/_akhaliq/status/2127325016010400189",
-      "category": "ai_research",
-      "published": "2026-11-30",
-      "summary": "SANA-Video 2.5 applies hybrid linear attention to efficient audio-video generation, posted to Hugging Face papers."
-    },
-    {
-      "title": "Nvidia reportedly cuts gaming GPU supply another 20 to 30 percent",
-      "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
-      "category": "industry",
-      "published": "2026-11-30",
-      "summary": "Nvidia reportedly trimmed gaming GPU supply another 20 to 30 percent for Q4, tightening consumer cards as AI demand grows."
-    },
-    {
-      "title": "Anthropic moves the Claude Messages API from Python to Rust",
-      "url": "https://trending.llmnet.nl/en/briefing/2026-11-29",
-      "category": "platforms_integration",
-      "published": "2026-11-29",
-      "summary": "The Messages API now runs in Rust: about 70% less compute and first token around 20% sooner, with no change for callers."
-    },
-    {
-      "title": "OpenAI Agents SDK lets paused agent runs resume on another worker",
-      "url": "https://github.com/openai/openai-agents-python",
-      "category": "agents_tooling",
-      "published": "2026-11-29",
-      "summary": "An Agents SDK alpha embeds Codex Core and lets a conversation and its pending human approvals resume on another worker."
-    },
-    {
-      "title": "OpenAI and Cisco release Shirudo, an agent runtime with self-written shields",
-      "url": "https://panicai.xyz/news/2127068194506703153",
-      "category": "agents_tooling",
-      "published": "2026-11-29",
-      "summary": "Shirudo is an open-source Linux runtime where agents write temporary eBPF shields that block exploits on live systems without restarts."
-    },
-    {
-      "title": "Claude and I found a dwarf planet candidate",
-      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-      "category": "ai_research",
-      "published": "2026-11-29",
-      "summary": "A first-hand write-up of an amateur astronomer using Claude to scan old sky survey images and turn up a possible dwarf planet. 200+ points on HN."
-    },
-    {
-      "title": "Cryptography panel prepares statement as signs mount AI labs cracked a theory barrier",
-      "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
-      "category": "ai_research",
-      "published": "2026-11-29",
-      "summary": "A 21-member incident review group lists a forthcoming statement, unpublished so far. Scott Aaronson says a big theoretical crypto result is close."
-    },
-    {
-      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
-      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
-      "category": "policy",
-      "published": "2026-11-29",
-      "summary": "US prosecutions map how banned Nvidia hardware reached China through third-party routes, the enforcement side of the export controls."
-    },
-    {
-      "title": "Philosopher Thomas Nagel calls the idea of AI consciousness 'just ridiculous'",
-      "url": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/",
-      "category": "ai_research",
-      "published": "2026-11-29",
-      "summary": "The 89-year-old author of 'What Is It Like to Be a Bat?' calls Anthropic's concern for Claude's well-being 'completely idiotic'."
-    },
-    {
-      "title": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets",
-      "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
-      "category": "ai_research",
-      "published": "2026-11-29",
-      "summary": "Two amateurs ran Codex over old NASA telescope data. An expert confirmed two finds, though it is still unclear if planets are really there."
-    },
-    {
-      "title": "Stripe: Black Friday was the busiest day yet for AI shopping agents",
-      "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
-      "category": "industry",
-      "published": "2026-11-29",
-      "summary": "Agent-driven transaction volume rose 36 percent from the last record and some shoppers let agents spend past $10,000. A third of users tried an agent for the first time."
-    },
-    {
-      "title": "GPT-6.2 Astra solved a historian's puzzle in 22 minutes",
-      "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
-      "category": "ai_research",
-      "published": "2026-11-29",
-      "summary": "The model named the artist behind an anonymous 1808 sketchbook and found an unknown travel diary along the way, prompting a debate among historians."
-    },
-    {
-      "title": "DeepSeek Harness 0.2.3-alpha.3 adds a Connections tab for MCP servers",
-      "url": "https://github.com/deepseek-ai/deepseek-harness/releases",
-      "category": "agents_tooling",
-      "published": "2026-11-28",
-      "summary": "Custom MCP servers can be added and tested from Plugins, each toggleable, plus preview Office and messaging plugins. DeepSeek's harness now speaks MCP."
-    },
-    {
-      "title": "Study: telling Claude Code its output trains a model made it slower and worse",
-      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "category": "ai_research",
-      "published": "2026-11-28",
-      "summary": "A preliminary study finds task framing quietly changes how Claude Code behaves, with some framings cutting quality and speed. 961 points on Hacker News."
     }
   ],
   "tldrs": {
@@ -473,27 +473,27 @@
       ]
     },
     "morning": {
-      "at": "2026-12-02T08:15:00+08:00",
+      "at": "2026-12-03T08:16:11+08:00",
       "points": [
         {
-          "text": "Amazon shipped Ergo, its first open model, priced at one dollar per million input tokens.",
-          "url": "https://www.aboutamazon.com/amazon-ergo"
+          "text": "Google shipped real-time audio models, Gemini 4 Live and Live Translate, that reply in under half a second.",
+          "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/"
         },
         {
-          "text": "Google DeepMind released CellGemma, a small open model that predicts how cells react to drugs.",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+          "text": "OpenAI brought its proactive dots assistants to every paid ChatGPT plan worldwide, including Europe.",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
         },
         {
-          "text": "Google plans to turn Search into a personal agent that can email, shop and call businesses.",
-          "url": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/"
+          "text": "Anthropic studied about 2,000 Claude users and found how people use AI matters for wellbeing more than how much they use it.",
+          "url": "https://x.com/AnthropicAI/status/2128191064435802542"
         },
         {
-          "text": "Qwen's new voice model now ranks first on two speech leaderboards.",
-          "url": "https://x.com/Alibaba_Qwen/status/2127794931947516291"
+          "text": "Meta showed a small 2.5B on-device model that beats much bigger ones on coding-agent tests.",
+          "url": "https://x.com/_akhaliq/status/2128233841693503762"
         },
         {
-          "text": "Hermes users can run Browser Use as their browser backend through Nous Portal.",
-          "url": "https://x.com/Teknium/status/2127431477457834275"
+          "text": "Amazon unveiled new Trainium3 chips while still planning to add two million Nvidia processors by 2028.",
+          "url": "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/"
         }
       ]
     }
