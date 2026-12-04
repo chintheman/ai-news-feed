@@ -1,9 +1,79 @@
 {
-  "updated_at": "2026-12-03T21:15:00+08:00",
+  "updated_at": "2026-12-04T08:15:00+08:00",
   "source": "hermes-ai-reporter",
   "article_count": 60,
-  "tldr": "Attackers are using the open-source Hermes Agent to quietly run malware inside memory on Windows machines. US security agencies say AI is getting better at cracking today's encryption and want a faster switch to new standards. Two widely read essays argue AI adoption is an organisation problem, and that agent tools need the operating system's own security layer. A new sub-1B vision model shows how much small on-device AI can now do without the cloud. Hermes opened its redesigned interface to more beta testers before the full release.",
+  "tldr": "Nous Research shipped an official plugin that runs Hermes Agent inside a security sandbox, with API keys kept outside it. MiniMax released M4, one of the largest Chinese models yet, and it is cheap to call through the API, though the downloadable weights are not out. Google's Gemini API can now swap instructions or tools mid-chat without losing its cached prompt. Cloudflare brought its post-quantum deadline forward to 2027 and blamed faster AI research. Mistral released a model that predicts vehicle crash paths in seconds.",
   "articles": [
+    {
+      "title": "Nous ships official OpenShell plugin to run Hermes inside a sandbox",
+      "url": "https://x.com/NousResearch/status/2128613249595699212",
+      "category": "hermes_nous",
+      "published": "2026-12-03",
+      "summary": "Beta on Windows, macOS and Linux. Keys stay outside the sandbox and a revert list shows what it changed."
+    },
+    {
+      "title": "MiniMax M4: 2.74T parameters, 1M context, about $0.80 per million input tokens",
+      "url": "https://x.com/ReindentAI/status/2128520895022952487",
+      "category": "chinese_ai",
+      "published": "2026-12-03",
+      "summary": "66B active on a low-HBM architecture. Open weights promised but not released, so only the API is live."
+    },
+    {
+      "title": "Gemini API can change system instructions and tools mid-conversation",
+      "url": "https://releasebot.io/updates/categories/ai-language-models",
+      "category": "platforms_integration",
+      "published": "2026-12-03",
+      "summary": "Public preview on the Gemini 4 models keeps the prompt cache intact when you swap system input or tools."
+    },
+    {
+      "title": "Hugging Face now handles Lean 4 proof files natively on the hub",
+      "url": "https://x.com/julien_c/status/2128534808368136334",
+      "category": "platforms_integration",
+      "published": "2026-12-03",
+      "summary": "Formal-math and verified-code datasets no longer need zipping. Announced by CTO Julien Chaumond."
+    },
+    {
+      "title": "RoMA: one vision-language model as a general robot policy",
+      "url": "https://x.com/_akhaliq/status/2128579025300025471",
+      "category": "ai_research",
+      "published": "2026-12-03",
+      "summary": "Paper 2611.41797 scales across simulated environments instead of fine-tuning a model per robot."
+    },
+    {
+      "title": "PaddleOCR-VL-1.8: faster document parsing, wider language coverage",
+      "url": "https://x.com/_akhaliq/status/2128406211007770772",
+      "category": "ai_research",
+      "published": "2026-12-03",
+      "summary": "Revision targets parsing accuracy and inference speed across more languages. Paper 2612.04209."
+    },
+    {
+      "title": "Mistral releases Crash Dynamics to predict vehicle crash trajectories",
+      "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+      "category": "ai_models",
+      "published": "2026-12-03",
+      "summary": "Crashtral predicts full-vehicle crash paths in seconds at millimetre scale, aimed at safety engineering."
+    },
+    {
+      "title": "Cloudflare moves its full post-quantum deadline to 2027",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "category": "policy",
+      "published": "2026-12-03",
+      "summary": "Pulls the target forward from 2029 and cites AI-accelerated research as why the swap is more urgent."
+    },
+    {
+      "title": "Anatomy of an AI Kill Chain: militaries handing targeting to software",
+      "url": "https://ai-killchain.airwars.org",
+      "category": "policy",
+      "published": "2026-12-03",
+      "summary": "Airwars investigation breaks down the pipeline behind automated life-and-death targeting decisions."
+    },
+    {
+      "title": "Science essay: stop promising a cancer cure we do not have",
+      "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
+      "category": "ai_research",
+      "published": "2026-12-03",
+      "summary": "Blunt argument that cure hype distorts how the public reads research progress. Over 1,200 points on HN."
+    },
     {
       "title": "ANY.RUN: attackers turned Hermes Agent into a Matrix-controlled implant",
       "url": "https://x.com/anyrun_app/status/2128459399333023788",
@@ -353,76 +423,6 @@
       "category": "hermes_nous",
       "published": "2026-12-01",
       "summary": "Teknium shares a user report of a week of Amazon and Black Friday scraping with zero failures through Nous Portal."
-    },
-    {
-      "title": "NVIDIA announces Nemotron 4 and an 8B decision model that routes to bigger ones",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
-      "category": "ai_models",
-      "published": "2026-12-01",
-      "summary": "Nemotron 4 Super lands early 2027 with up to 5x throughput; Nemotron 3.5 Decision, an 8B open router, ships mid-December. Nous Research is a data partner."
-    },
-    {
-      "title": "NVIDIA ships verified agent skills, and OpenShell runtime moves to CNCF",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-and-us-technology-leaders-make-agents-faster-and-safer",
-      "category": "agents_tooling",
-      "published": "2026-12-01",
-      "summary": "NVIDIA says its prebuilt agent skills lift accuracy on CUDA-X tasks by about 60%. OpenShell, which enforces agent permissions from outside the agent, is now CNCF-hosted."
-    },
-    {
-      "title": "Hermes Agent canary for 12/01: cleaner crons, live kanban caps, compaction summaries",
-      "url": "https://x.com/KenHendricksJr/status/2127737260841775292",
-      "category": "hermes_nous",
-      "published": "2026-12-01",
-      "summary": "14 PRs since the last canary: dead cron sessions get cleaned up, blocked runs now report as failed, retired Codex models dropped, dashboard reload loop fixed."
-    },
-    {
-      "title": "Hetzner opens an inference API alongside its servers",
-      "url": "https://www.hetzner.com/ai/inference-api/",
-      "category": "platforms_integration",
-      "published": "2026-12-01",
-      "summary": "Hetzner now sells hosted model inference next to its cloud machines. The launch drew 227 points and 81 comments on Hacker News."
-    },
-    {
-      "title": "StepFun's Step 5 scores 40 on the Intelligence Index while spending 53% fewer output tokens",
-      "url": "https://www.unite.ai/stepfun-releases-step-5-and-reports-higher-scores-with-fewer-tokens/",
-      "category": "chinese_ai",
-      "published": "2026-12-01",
-      "summary": "The Shanghai lab's flagship jumps from 29 to 40 on Artificial Analysis and cuts API cost per task by 36%, mostly by writing less. 1M context, 600B MoE."
-    },
-    {
-      "title": "Codex Cloud can now use a browser and a desktop to test its own work",
-      "url": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/",
-      "category": "agents_tooling",
-      "published": "2026-12-01",
-      "summary": "A cloud task can open the app it just built, click through it, and hand back a private preview link or an SSH session. Plus, Pro and Business tiers get it."
-    },
-    {
-      "title": "Cryptography review group publishes first assessment of Anthropic's lattice findings",
-      "url": "https://cirg.org/statements/1/",
-      "category": "ai_research",
-      "published": "2026-12-01",
-      "summary": "The 21-member incident review group's first public statement on Anthropic's post-quantum papers is out. 300 points on Hacker News."
-    },
-    {
-      "title": "The Anthropic lattice paper itself, now on GitHub",
-      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
-      "category": "anthropic",
-      "published": "2026-12-01",
-      "summary": "Quasi-polynomial quantum algorithms for integral and module lattices: faster than known methods only at key sizes far beyond real use."
-    },
-    {
-      "title": "Anthropic's four lattice cryptography papers, found using unreleased Claude models",
-      "url": "https://x.com/AnthropicAI/status/2127538548119339339",
-      "category": "anthropic",
-      "published": "2026-12-01",
-      "summary": "A faster theoretical attack on structured lattice crypto, but only at key sizes far beyond real use. Hybrid setups still advised."
-    },
-    {
-      "title": "NVIDIA shows a Hermes agent running a whole architecture job on one DGX Station",
-      "url": "https://x.com/NVIDIARTXSpark/status/2127536190517567761",
-      "category": "hermes_nous",
-      "published": "2026-12-01",
-      "summary": "Requirements in Excel, modelling in Rhino and FreeCAD, simulation in SAP2000, visuals in Blender, all local on one box."
     }
   ],
   "tldrs": {
@@ -477,27 +477,27 @@
       ]
     },
     "morning": {
-      "at": "2026-12-03T08:16:11+08:00",
+      "at": "2026-12-04T08:15:00+08:00",
       "points": [
         {
-          "text": "Google shipped real-time audio models, Gemini 4 Live and Live Translate, that reply in under half a second.",
-          "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/"
+          "text": "Nous Research shipped an official plugin that runs Hermes Agent inside a security sandbox, with API keys kept outside it.",
+          "url": "https://x.com/NousResearch/status/2128613249595699212"
         },
         {
-          "text": "OpenAI brought its proactive dots assistants to every paid ChatGPT plan worldwide, including Europe.",
-          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+          "text": "MiniMax released M4, one of the largest Chinese models yet, and it is cheap to call through the API, though the downloadable weights are not out.",
+          "url": "https://x.com/ReindentAI/status/2128520895022952487"
         },
         {
-          "text": "Anthropic studied about 2,000 Claude users and found how people use AI matters for wellbeing more than how much they use it.",
-          "url": "https://x.com/AnthropicAI/status/2128191064435802542"
+          "text": "Google's Gemini API can now swap instructions or tools mid-chat without losing its cached prompt.",
+          "url": "https://releasebot.io/updates/categories/ai-language-models"
         },
         {
-          "text": "Meta showed a small 2.5B on-device model that beats much bigger ones on coding-agent tests.",
-          "url": "https://x.com/_akhaliq/status/2128233841693503762"
+          "text": "Cloudflare brought its post-quantum deadline forward to 2027 and blamed faster AI research.",
+          "url": "https://blog.cloudflare.com/project-quantum-leap/"
         },
         {
-          "text": "Amazon unveiled new Trainium3 chips while still planning to add two million Nvidia processors by 2028.",
-          "url": "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/"
+          "text": "Mistral released a model that predicts vehicle crash paths in seconds.",
+          "url": "https://mistral.ai/news/mistral-crash-dynamics/"
         }
       ]
     }
