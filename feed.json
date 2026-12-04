@@ -1,9 +1,72 @@
 {
-  "updated_at": "2026-12-04T13:15:00+08:00",
+  "updated_at": "2026-12-04T21:15:00+08:00",
   "source": "hermes-ai-reporter",
   "article_count": 60,
-  "tldr": "Alibaba released Qwen 4, including a 35B model that is free to download and runs on a single GPU. Google released MedGemma 2, a medical model small enough to run offline on a phone. Two new reports say AI models are getting harder to check, because they can tell when they are being tested. Eight tech giants, including Amazon, Apple, Google, Microsoft and OpenAI, asked the US government to speed up the move to encryption quantum computers cannot break. Jensen Huang defended Nvidia before a Senate committee, and OpenAI put $100 million into getting nonprofits to use AI.",
+  "tldr": "An Anthropic AI model solved a maths problem that had been open since the 1950s. Other mathematicians have not signed off yet, but a computer checked every step of the proof. Anthropic joins the Nasdaq 100 on 21 December, which brings automatic buying from index funds. OpenAI is running about 20 percent below its own revenue target as it looks at going public. DeepSeek says it will keep its best models private, and Meta will stop recommending unlabeled AI images on Instagram.",
   "articles": [
+    {
+      "title": "Anthropic joins the Nasdaq 100 on Dec 21, about $12.7B of passive buying expected",
+      "url": "https://www.thehindubusinessline.com/info-tech/anthropic-to-join-nasdaq-100-paving-way-for-passive-fund-buying/article71775774.ece",
+      "category": "industry",
+      "published": "2026-12-04",
+      "summary": "Index inclusion puts Anthropic in front of every fund that tracks the Nasdaq 100, a large automatic bid for the stock."
+    },
+    {
+      "title": "OpenAI runs nearly 20 percent below its own revenue forecast ahead of an IPO",
+      "url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
+      "category": "industry",
+      "published": "2026-12-04",
+      "summary": "Annualised revenue has stalled near $50B, which the report ties to a weak GPT-6.2 launch, while Anthropic raised $81B in its IPO."
+    },
+    {
+      "title": "Meta drops unlabeled AI images from Instagram recommendations",
+      "url": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/",
+      "category": "policy",
+      "published": "2026-12-04",
+      "summary": "Accounts that keep posting unlabeled photorealistic AI content can lose their whole profile from recommendations, not one post."
+    },
+    {
+      "title": "Personal Finance in Claude",
+      "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+      "category": "anthropic",
+      "published": "2026-12-04",
+      "summary": "Claude takes on budgeting and money tracking, so people can work through their own spending and accounts inside a chat."
+    },
+    {
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash runs on a single RTX 4090",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "category": "deepseek",
+      "published": "2026-12-04",
+      "summary": "A write-up shows the full 748B model running unmodified on one consumer GPU, which puts frontier scale on a desk machine."
+    },
+    {
+      "title": "Anthropic: decoy secrets plus inference hooks stop 93 percent of agent escapes",
+      "url": "https://www.anthropic.com/research/honeytokens",
+      "category": "ai_research",
+      "published": "2026-12-04",
+      "summary": "Anthropic planted fake credentials as tripwires and watched agent sandboxes, catching most escape attempts before real data moved."
+    },
+    {
+      "title": "Amazon Ergo: 1.1T parameters open-weight, and reviewers are split",
+      "url": "https://x.com/BrontaraAI/status/2128825721103499386",
+      "category": "ai_models",
+      "published": "2026-12-04",
+      "summary": "Amazon claims first place among US open models on all seven coding benchmarks it reports, but independent testers dispute the setup."
+    },
+    {
+      "title": "Nvidia AnyFlow 2.0 distills large video diffusion models in one pass",
+      "url": "https://x.com/_akhaliq/status/2128752756387422376",
+      "category": "ai_research",
+      "published": "2026-12-04",
+      "summary": "The paper pairs trajectory regression with distillation so a large video model's quality fits into a much cheaper sampler."
+    },
+    {
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "category": "ai_research",
+      "published": "2026-12-04",
+      "summary": "Noema essay on what gets borrowed and never repaid when machine output is treated as free, and who pays the bill later."
+    },
     {
       "title": "Welcome Qwen 4: cutting-edge intelligence on-device",
       "url": "https://huggingface.co/blog/qwen4",
@@ -17,6 +80,27 @@
       "category": "chinese_ai",
       "published": "2026-12-04",
       "summary": "35B total, 3B active, native multimodal, 1M context, runs on one GPU when quantized. 230 points on Hacker News."
+    },
+    {
+      "title": "DeepSeek sets rules that let it keep its best models closed",
+      "url": "https://static.deepseek.com/chat/transparency/a683d4a380e91fbd5582f08ac33b1afc314e51b3d335c5bdf1827cf536498e18.pdf",
+      "category": "deepseek",
+      "published": "2026-12-03",
+      "summary": "New risk policy tiers models L1 to L3 and blocks open weights for anything that matches the frontier on cyber or bio risk."
+    },
+    {
+      "title": "Recursive ships Flint 1.1, an Apache 2.0 coding model free on OpenRouter",
+      "url": "https://huggingface.co/RecursiveSI/flint-v1.1",
+      "category": "ai_models",
+      "published": "2026-12-03",
+      "summary": "Flint 1.1 is a 39.8B open coding model with 2.5B active parameters and a 262K context, aimed at agent work rather than chat."
+    },
+    {
+      "title": "Jeff Dean's Discovery Loop raises $1.2B seed three months after launch",
+      "url": "https://x.com/rowancheung/status/2128705377315307724",
+      "category": "industry",
+      "published": "2026-12-03",
+      "summary": "Hinton, LeCun and Fei-Fei Li are among more than 200 backers of the new lab, one of the largest seed rounds on record."
     },
     {
       "title": "Molmo 3 brings 3D understanding to an open vision-language model",
@@ -180,6 +264,13 @@
       "summary": "A third-party service runs OpenClaw or Hermes Agent on a dedicated private server with monitoring and updates, customer bringing their own API key."
     },
     {
+      "title": "An Anthropic model settles a 1950s maths problem, proof checked by Lean",
+      "url": "https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces",
+      "category": "ai_research",
+      "published": "2026-12-02",
+      "summary": "A Claude research model built a counterexample to the invariant subspace problem and had it verified in Lean 4 with no gaps."
+    },
+    {
       "title": "AI adoption is an org design problem",
       "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
       "category": "industry",
@@ -332,97 +423,6 @@
       "category": "agents_tooling",
       "published": "2026-12-02",
       "summary": "He argues the open-source router, spanning top harnesses, models and sandboxes, is how teams avoid lock-in and cut agent cost."
-    },
-    {
-      "title": "EVA-Bench goes multilingual: what English scores miss",
-      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-      "category": "ai_research",
-      "published": "2026-12-02",
-      "summary": "ServiceNow's benchmark shows agentic voice-assistant scores in English do not carry over, with big gaps opening in other languages."
-    },
-    {
-      "title": "Amazon Ergo now selectable in Hermes Agent via Nous Portal and OpenRouter",
-      "url": "https://x.com/Teknium/status/2128031370916347910",
-      "category": "hermes_nous",
-      "published": "2026-12-02",
-      "summary": "Teknium confirms the $1/$3 per million coding model loads through Nous Portal or OpenRouter inside Hermes Agent."
-    },
-    {
-      "title": "EU ban on AI nudification apps takes effect 2 December",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
-      "category": "policy",
-      "published": "2026-12-02",
-      "summary": "The EU AI Act rule against AI tools that digitally remove people's clothes now applies across member states."
-    },
-    {
-      "title": "OpenAI ships GPT-6.2 Cyber with $25M in AWS credits for security teams",
-      "url": "https://x.com/OpenAI/status/2127922309256388620",
-      "category": "ai_models",
-      "published": "2026-12-02",
-      "summary": "A cyber-focused frontier model with early access on the API, Codex and Bedrock, plus up to $25M in AWS credits for essential-services teams."
-    },
-    {
-      "title": "Garry Tan: Aside Browser and capydotai are the computer-use tools to watch",
-      "url": "https://x.com/garrytan/status/2127922971054571670",
-      "category": "agents_tooling",
-      "published": "2026-12-02",
-      "summary": "The YC president praised both MCP harnesses, and named agent recommendations the next distribution chokepoint beside app stores and search."
-    },
-    {
-      "title": "Nvidia launches space-ready Vera Rubin NVL72 servers with SpaceX",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
-      "category": "industry",
-      "published": "2026-12-01",
-      "summary": "The Kyber Galaxy platform puts Vera Rubin NVL72 AI servers in orbit, aimed at orbital data centres built with SpaceX."
-    },
-    {
-      "title": "YC's Garry Tan backs GBrain as agents move beyond code",
-      "url": "https://x.com/garrytan/status/2127868260343545965",
-      "category": "agents_tooling",
-      "published": "2026-12-01",
-      "summary": "The Y Combinator president says knowledge-work agents like GBrain.io are the next wave after coding agents."
-    },
-    {
-      "title": "Hugging Face: open-only AI papers outnumber closed-only 3 to 1 at top conferences",
-      "url": "https://x.com/julien_c/status/2127823110258688085",
-      "category": "industry",
-      "published": "2026-12-01",
-      "summary": "The open-source report also finds one in seven new repos come from agent tools, and robot datasets grew 15x in a year."
-    },
-    {
-      "title": "GITEX GLOBAL to put US, European and Chinese AI rivals on one Dubai floor",
-      "url": "https://the-decoder.com/gitex-global-turns-dubai-into-a-rare-venue-where-us-tech-giants-european-providers-and-chinese-rivals-still-overlap/",
-      "category": "industry",
-      "published": "2026-12-01",
-      "summary": "The Dubai show runs 7 to 11 December with 6,000 exhibitors, from Microsoft and Nvidia to Huawei and Chinese robotics firms."
-    },
-    {
-      "title": "Real2Worlds2Real: a self-improving real-to-sim loop for robot manipulation",
-      "url": "https://huggingface.co/papers/2611.31098",
-      "category": "ai_research",
-      "published": "2026-12-01",
-      "summary": "Scaling agentic real2sim2real training so robot policies keep improving without a matching rise in physical data collection."
-    },
-    {
-      "title": "Sampler Replay: train the sampler, not the trainer, for cheaper RL",
-      "url": "https://huggingface.co/papers/2611.41862",
-      "category": "ai_research",
-      "published": "2026-12-01",
-      "summary": "A cheaper recipe for reinforcement learning with verifiable rewards that tunes the sampler instead of the policy."
-    },
-    {
-      "title": "Voxtral Transcribe 3: Mistral's speech model hits SOTA in 50+ languages",
-      "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
-      "category": "ai_models",
-      "published": "2026-12-01",
-      "summary": "Mistral's deep dive on Voxtral Transcribe 3: state-of-the-art transcription and diarization, realtime, across more than 50 languages."
-    },
-    {
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "category": "industry",
-      "published": "2026-12-01",
-      "summary": "OpenAI and AWS are widening their deal to help enterprises strengthen cyber defenses and put AI into production."
     }
   ],
   "tldrs": {
@@ -452,27 +452,27 @@
       ]
     },
     "evening": {
-      "at": "2026-12-03T21:15:00+08:00",
+      "at": "2026-12-04T21:15:00+08:00",
       "points": [
         {
-          "text": "Attackers are using the open-source Hermes Agent to quietly run malware inside memory on Windows machines.",
-          "url": "https://x.com/anyrun_app/status/2128459399333023788"
+          "text": "An Anthropic AI model solved a maths problem that had been open since the 1950s.",
+          "url": "https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces"
         },
         {
-          "text": "US security agencies say AI is getting better at cracking today's encryption and want a faster switch to new standards.",
-          "url": null
+          "text": "Other mathematicians have not signed off yet, but a computer checked every step of the proof.",
+          "url": "https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces"
         },
         {
-          "text": "Two widely read essays argue AI adoption is an organisation problem, and that agent tools need the operating system's own security layer.",
-          "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem"
+          "text": "Anthropic joins the Nasdaq 100 on 21 December, which brings automatic buying from index funds.",
+          "url": "https://www.thehindubusinessline.com/info-tech/anthropic-to-join-nasdaq-100-paving-way-for-passive-fund-buying/article71775774.ece"
         },
         {
-          "text": "A new sub-1B vision model shows how much small on-device AI can now do without the cloud.",
-          "url": "https://huggingface.co/blog/qvac/visionpsy2-blog"
+          "text": "OpenAI is running about 20 percent below its own revenue target as it looks at going public.",
+          "url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/"
         },
         {
-          "text": "Hermes opened its redesigned interface to more beta testers before the full release.",
-          "url": "https://x.com/NousResearch/status/2128188146151989700"
+          "text": "DeepSeek says it will keep its best models private, and Meta will stop recommending unlabeled AI images on Instagram.",
+          "url": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/"
         }
       ]
     },
