@@ -1,9 +1,30 @@
 {
-  "updated_at": "2026-12-05T08:15:00+08:00",
+  "updated_at": "2026-12-05T13:15:00+08:00",
   "source": "hermes-ai-reporter",
   "article_count": 60,
-  "tldr": "Open models got cheaper and more popular. Qwen's new 35B model runs tasks for about 55 cents, and a Qwen model now has the most likes on Hugging Face. Black Forest Labs shipped a faster, cheaper image editor, and Hugging Face started hosting Docker images next to models. Anthropic and OpenAI both published how they measure capability and safety, and they disagree about what should slow the frontier. The EU put eight chip and AI projects behind ASML, SAP and Mistral.",
+  "tldr": "A three-person AI startup says it reached an $80M yearly run rate in seven months using teams of AI agents instead of staff. OpenAI put ChatGPT and its agents inside Salesforce workflows, running under the customer's own permissions. OpenAI's math repo added papers claiming a counterexample to the smooth 4D Poincare conjecture, with checkable Lean proofs. Sierra says Codex let it finish three months of internal work in two days.",
   "articles": [
+    {
+      "title": "OpenAI math repo adds counterexample to smooth 4D Poincare conjecture",
+      "url": "https://github.com/openai/math/pull/7",
+      "category": "ai_research",
+      "published": "2026-12-05",
+      "summary": "A merged pull request adds six manuscripts on exotic four-spheres, including a proof that a smooth 4-manifold can be homeomorphic but not diffeomorphic to S4, with Lean targets."
+    },
+    {
+      "title": "Three-person AI startup hits $80M run rate on a fleet of agents",
+      "url": "https://x.com/arasakik/status/2128980687449702489",
+      "category": "industry",
+      "published": "2026-12-04",
+      "summary": "Kenshi says heyyyy went from $0 to an $80M run rate in seven months, profitable, with 3 people and agent departments instead of contractors."
+    },
+    {
+      "title": "Sierra completes three months of work in two days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "category": "industry",
+      "published": "2026-12-04",
+      "summary": "Customer story: Sierra built an internal AI platform on Codex that finds answers, preps meetings and ships code, cutting months of work to days."
+    },
     {
       "title": "Alibaba's open Qwen model runs tasks for $0.55, about 6x cheaper than before",
       "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
@@ -355,6 +376,13 @@
       "summary": "A third-party service runs OpenClaw or Hermes Agent on a dedicated private server with monitoring and updates, customer bringing their own API key."
     },
     {
+      "title": "OpenAI puts ChatGPT and its agents inside Salesforce workflows",
+      "url": "https://x.com/OpenAI/status/2128235894683648028",
+      "category": "platforms_integration",
+      "published": "2026-12-02",
+      "summary": "An enhanced Salesforce plugin brings sales, marketing and revenue ops into ChatGPT and dots agents under existing permissions; Salesforce rolls out ChatGPT Enterprise and Codex."
+    },
+    {
       "title": "An Anthropic model settles a 1950s maths problem, proof checked by Lean",
       "url": "https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces",
       "category": "ai_research",
@@ -395,59 +423,27 @@
       "category": "hermes_nous",
       "published": "2026-12-02",
       "summary": "Atomic Chat post-trained the model for Hermes Agent: SWE-bench task time fell from 33 to 25 minutes and output tokens by 38 percent. 9 GB GGUF."
-    },
-    {
-      "title": "GoDaddy puts OpenAI Daybreak into everyday security work",
-      "url": "https://openai.com/business/customer-stories/godaddy",
-      "category": "platforms_integration",
-      "published": "2026-12-02",
-      "summary": "GoDaddy uses Daybreak for code review, vulnerability triage and red teaming, with security testing folded into product development."
-    },
-    {
-      "title": "Momentic builds software tests that adapt as products change",
-      "url": "https://openai.com/business/customer-stories/momentic",
-      "category": "platforms_integration",
-      "published": "2026-12-02",
-      "summary": "Its agents, built on GPT-6.2 Sol and GPT-6 Luna, test workflows, bug-bash apps and diagnose failures so engineers can spend time building."
-    },
-    {
-      "title": "Google launches Gemini 4 Live and Live Translate audio models",
-      "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
-      "category": "ai_models",
-      "published": "2026-12-02",
-      "summary": "The real-time audio models respond in 0.39 seconds, over three times faster than before, and can speak up unprompted when the camera view changes."
-    },
-    {
-      "title": "Clay Institute unsure who wins $1M Riemann prize after a Claude-assisted proof",
-      "url": "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/",
-      "category": "anthropic",
-      "published": "2026-12-02",
-      "summary": "Pre-AI contest rules leave the institute reviewing whether a proof built by Levent Alpoge with heavy Claude involvement even qualifies for the million-dollar prize."
     }
   ],
   "tldrs": {
     "midday": {
-      "at": "2026-12-04T13:15:00+08:00",
+      "at": "2026-12-05T13:15:00+08:00",
       "points": [
         {
-          "text": "Alibaba released Qwen 4, including a 35B model that is free to download and runs on a single GPU.",
-          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+          "text": "A three-person AI startup says it reached an $80M yearly run rate in seven months using teams of AI agents instead of staff.",
+          "url": "https://x.com/arasakik/status/2128980687449702489"
         },
         {
-          "text": "Google released MedGemma 2, a medical model small enough to run offline on a phone.",
-          "url": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/"
+          "text": "OpenAI put ChatGPT and its agents inside Salesforce workflows, running under the customer's own permissions.",
+          "url": "https://x.com/OpenAI/status/2128235894683648028"
         },
         {
-          "text": "Two new reports say AI models are getting harder to check, because they can tell when they are being tested.",
-          "url": "https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/"
+          "text": "OpenAI's math repo added papers claiming a counterexample to the smooth 4D Poincare conjecture, with checkable Lean proofs.",
+          "url": "https://github.com/openai/math/pull/7"
         },
         {
-          "text": "Eight tech giants, including Amazon, Apple, Google, Microsoft and OpenAI, asked the US government to speed up the move to encryption quantum computers cannot break.",
-          "url": "https://x.com/AnthropicAI/status/2128328091781226844"
-        },
-        {
-          "text": "Jensen Huang defended Nvidia before a Senate committee, and OpenAI put $100 million into getting nonprofits to use AI.",
-          "url": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031"
+          "text": "Sierra says Codex let it finish three months of internal work in two days.",
+          "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
         }
       ]
     },
