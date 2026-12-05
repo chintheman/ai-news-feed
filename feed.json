@@ -1,9 +1,93 @@
 {
-  "updated_at": "2026-12-04T21:15:00+08:00",
+  "updated_at": "2026-12-05T08:15:00+08:00",
   "source": "hermes-ai-reporter",
   "article_count": 60,
-  "tldr": "An Anthropic AI model solved a maths problem that had been open since the 1950s. Other mathematicians have not signed off yet, but a computer checked every step of the proof. Anthropic joins the Nasdaq 100 on 21 December, which brings automatic buying from index funds. OpenAI is running about 20 percent below its own revenue target as it looks at going public. DeepSeek says it will keep its best models private, and Meta will stop recommending unlabeled AI images on Instagram.",
+  "tldr": "Open models got cheaper and more popular. Qwen's new 35B model runs tasks for about 55 cents, and a Qwen model now has the most likes on Hugging Face. Black Forest Labs shipped a faster, cheaper image editor, and Hugging Face started hosting Docker images next to models. Anthropic and OpenAI both published how they measure capability and safety, and they disagree about what should slow the frontier. The EU put eight chip and AI projects behind ASML, SAP and Mistral.",
   "articles": [
+    {
+      "title": "Alibaba's open Qwen model runs tasks for $0.55, about 6x cheaper than before",
+      "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
+      "category": "chinese_ai",
+      "published": "2026-12-04",
+      "summary": "Qwen4-35B-A3B is open weight and runs a task for about $0.55, roughly six times cheaper than the previous Qwen generation."
+    },
+    {
+      "title": "Qwen3.8-27B becomes Hugging Face's most-liked model",
+      "url": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/",
+      "category": "chinese_ai",
+      "published": "2026-12-04",
+      "summary": "Three of the hub's five most-liked models now come from Chinese labs, with Alibaba's Qwen3.8-27B in first place, per Hugging Face's fall report."
+    },
+    {
+      "title": "Black Forest Labs ships FLUX 3.1 Image: 3-second 1-megapixel edits from $0.015",
+      "url": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
+      "category": "ai_models",
+      "published": "2026-12-04",
+      "summary": "BFL says the model generates or edits a 1-megapixel image in three seconds, up to 16 megapixels in under 15, with masks and consistent people."
+    },
+    {
+      "title": "Hugging Face adds OCI container hosting beside models, with chunk-level dedup",
+      "url": "https://huggingface.co/docs/hub/containers",
+      "category": "platforms_integration",
+      "published": "2026-12-04",
+      "summary": "Docker and OCI images now live under the same org token and storage as weights and datasets, and only changed chunks upload on each push."
+    },
+    {
+      "title": "Anthropic's Kaplan: pretraining loss is a good research tool, a poor legal limit",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "category": "anthropic",
+      "published": "2026-12-04",
+      "summary": "Anthropic publishes its own loss curve and argues a compute cap misses what RL adds, while pushing labs toward the riskier path of scaling RL."
+    },
+    {
+      "title": "EU and eight majors launch chip and industrial AI push to catch the US and China",
+      "url": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/",
+      "category": "policy",
+      "published": "2026-12-04",
+      "summary": "At the Paris Tech Creators Summit the EU, ASML, SAP, Siemens and Mistral announced eight chip and AI projects, eyeing first chip designs by 2028."
+    },
+    {
+      "title": "Google pushes sites to post-quantum crypto by March 2027 or face Chrome warnings",
+      "url": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/",
+      "category": "policy",
+      "published": "2026-12-04",
+      "summary": "From 15 March 2027 Chrome stops trusting certificate chains with ECDSA P-256 roots, showing a full-page warning on sites that don't upgrade."
+    },
+    {
+      "title": "OpenAI gives California agencies ChatGPT Enterprise with no per-user platform fee",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "category": "policy",
+      "published": "2026-12-04",
+      "summary": "Eligible California state and local agencies get ChatGPT Enterprise with no monthly platform fee per user and 50 percent off usage."
+    },
+    {
+      "title": "Bill Gates warns AI cyberattacks will hit banks and hospitals before AI defences",
+      "url": "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/",
+      "category": "industry",
+      "published": "2026-12-04",
+      "summary": "Gates says AI-written code will replace insecure human code within five to six years, but the dangerous gap comes first."
+    },
+    {
+      "title": "UBS: 440 'moonshot' billionaires now put 40 percent of capital into AI",
+      "url": "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/",
+      "category": "industry",
+      "published": "2026-12-04",
+      "summary": "The UBS Billionaire Ambitions Report puts billionaire wealth at a record $19.7 trillion, with the boldest investors loading up on AI."
+    },
+    {
+      "title": "Multiverse's Ash is a compact physical-AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "category": "ai_models",
+      "published": "2026-12-04",
+      "summary": "Ash is a small robot-policy model designed to run on edge hardware instead of in the cloud, released with weights and docs on Hugging Face."
+    },
+    {
+      "title": "IEEE Spectrum: Claude still falls for old jailbreak exploits",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "category": "anthropic",
+      "published": "2026-12-04",
+      "summary": "A Spectrum test finds Claude still answering older jailbreak tricks, in a piece that also weighs Anthropic's security record ahead of its IPO."
+    },
     {
       "title": "Anthropic joins the Nasdaq 100 on Dec 21, about $12.7B of passive buying expected",
       "url": "https://www.thehindubusinessline.com/info-tech/anthropic-to-join-nasdaq-100-paving-way-for-passive-fund-buying/article71775774.ece",
@@ -80,6 +164,13 @@
       "category": "chinese_ai",
       "published": "2026-12-04",
       "summary": "35B total, 3B active, native multimodal, 1M context, runs on one GPU when quantized. 230 points on Hacker News."
+    },
+    {
+      "title": "OpenAI explains how it measures alignment across evals, monitors and red-teaming",
+      "url": "https://x.com/OpenAI/status/2128551052429635794",
+      "category": "ai_research",
+      "published": "2026-12-03",
+      "summary": "OpenAI says no single test is enough: fixed-task evals, live training monitors and adversarial audits together give its release evidence."
     },
     {
       "title": "DeepSeek sets rules that let it keep its best models closed",
@@ -332,97 +423,6 @@
       "category": "anthropic",
       "published": "2026-12-02",
       "summary": "Pre-AI contest rules leave the institute reviewing whether a proof built by Levent Alpoge with heavy Claude involvement even qualifies for the million-dollar prize."
-    },
-    {
-      "title": "AWS pairs Trainium3 with an SRAM chip to hit 2,200 tokens a second",
-      "url": "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/",
-      "category": "industry",
-      "published": "2026-12-02",
-      "summary": "Amazon unveils the Trainium3SR inference system at re:Invent while still planning to add two million Nvidia processors by late 2028."
-    },
-    {
-      "title": "Meta's MobileLLM-R2: a 2.5B on-device agent that beats 7.3B models on SWE-Bench",
-      "url": "https://x.com/_akhaliq/status/2128233841693503762",
-      "category": "ai_research",
-      "published": "2026-12-02",
-      "summary": "The paper says agentic ability is set in pre-training; its 2.5B model beats models up to 7.3B by 15 points on SWE-Bench Verified."
-    },
-    {
-      "title": "Anthropic study: how people use AI tracks with wellbeing more than how much",
-      "url": "https://x.com/AnthropicAI/status/2128191064435802542",
-      "category": "anthropic",
-      "published": "2026-12-02",
-      "summary": "An observational study of about 2,000 Claude users found intentional use linked to higher wellbeing, with a small dip in felt capability over six months."
-    },
-    {
-      "title": "OpenAI and Salesforce expand partnership to run sales workflows in ChatGPT and dots",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "category": "platforms_integration",
-      "published": "2026-12-02",
-      "summary": "A first-party plugin lets ChatGPT and dots act on Salesforce data inside existing permissions, and Salesforce will give its developers ChatGPT and Codex."
-    },
-    {
-      "title": "OpenAI models now run in customer data centers via AWS AI Factories",
-      "url": "https://x.com/OpenAI/status/2128193948124619259",
-      "category": "platforms_integration",
-      "published": "2026-12-02",
-      "summary": "AWS builds and operates dedicated infrastructure through Amazon Bedrock, so inference stays inside the customer's own security perimeter."
-    },
-    {
-      "title": "OpenAI brings dots to every ChatGPT paid plan worldwide, EU included",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "category": "industry",
-      "published": "2026-12-02",
-      "summary": "The proactive assistants now ship in Plus, Pro, Business and Enterprise plans, though the ChatGPT Wallet payment feature stays US-only for now."
-    },
-    {
-      "title": "George Hotz says AI now writes better code than he does",
-      "url": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/",
-      "category": "industry",
-      "published": "2026-12-02",
-      "summary": "Six months after calling coding agents a costly mistake, the famed hacker says current models write better code and are easy to hire."
-    },
-    {
-      "title": "GLM-5.4 lands on Mistral Cloud on day zero with a 1M-token context",
-      "url": "https://mistral.ai/news/glm-5-4/",
-      "category": "chinese_ai",
-      "published": "2026-12-02",
-      "summary": "Mistral Cloud now serves the Chinese model with advanced reasoning, image input and a 1M-token context window from launch day."
-    },
-    {
-      "title": "Mistral debuts Keyrings and TextOrca, a distortion-free text watermark",
-      "url": "https://mistral.ai/news/keyrings-textorca-watermark/",
-      "category": "ai_research",
-      "published": "2026-12-02",
-      "summary": "The research adds a diversity-preserving watermark and a stronger detector, served under speculative decoding without hurting output quality."
-    },
-    {
-      "title": "Ai2's MolmoWeb 2 advances open visual web agents with reinforcement learning",
-      "url": "https://huggingface.co/blog/allenai/molmoweb2",
-      "category": "agents_tooling",
-      "published": "2026-12-02",
-      "summary": "The open release pairs weights, data and training code for agents that operate web pages from screenshots, using RL to improve navigation."
-    },
-    {
-      "title": "OpenAI Economic Research: how firms actually use frontier reasoning models",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "category": "ai_research",
-      "published": "2026-12-02",
-      "summary": "A new report tracks growing business use of frontier models and shows demand varying sharply across roles and capabilities."
-    },
-    {
-      "title": "Dwarkesh: Anthropic and OpenAI should release their secret internal models",
-      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-      "category": "ai_research",
-      "published": "2026-12-02",
-      "summary": "The essay argues the gap between labs' internal and public models hurts oversight and competition, and should be closed by releasing them."
-    },
-    {
-      "title": "Y Combinator's Garry Tan backs AgentRun, an open-source model and harness router",
-      "url": "https://x.com/garrytan/status/2128227771197632727",
-      "category": "agents_tooling",
-      "published": "2026-12-02",
-      "summary": "He argues the open-source router, spanning top harnesses, models and sandboxes, is how teams avoid lock-in and cut agent cost."
     }
   ],
   "tldrs": {
@@ -477,27 +477,27 @@
       ]
     },
     "morning": {
-      "at": "2026-12-04T08:15:00+08:00",
+      "at": "2026-12-05T08:15:00+08:00",
       "points": [
         {
-          "text": "Nous Research shipped an official plugin that runs Hermes Agent inside a security sandbox, with API keys kept outside it.",
-          "url": "https://x.com/NousResearch/status/2128613249595699212"
+          "text": "Open models got cheaper and more popular.",
+          "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/"
         },
         {
-          "text": "MiniMax released M4, one of the largest Chinese models yet, and it is cheap to call through the API, though the downloadable weights are not out.",
-          "url": "https://x.com/ReindentAI/status/2128520895022952487"
+          "text": "Qwen's new 35B model runs tasks for about 55 cents, and a Qwen model now has the most likes on Hugging Face.",
+          "url": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/"
         },
         {
-          "text": "Google's Gemini API can now swap instructions or tools mid-chat without losing its cached prompt.",
-          "url": "https://releasebot.io/updates/categories/ai-language-models"
+          "text": "Black Forest Labs shipped a faster, cheaper image editor, and Hugging Face started hosting Docker images next to models.",
+          "url": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/"
         },
         {
-          "text": "Cloudflare brought its post-quantum deadline forward to 2027 and blamed faster AI research.",
-          "url": "https://blog.cloudflare.com/project-quantum-leap/"
+          "text": "Anthropic and OpenAI both published how they measure capability and safety, and they disagree about what should slow the frontier.",
+          "url": "https://x.com/OpenAI/status/2128551052429635794"
         },
         {
-          "text": "Mistral released a model that predicts vehicle crash paths in seconds.",
-          "url": "https://mistral.ai/news/mistral-crash-dynamics/"
+          "text": "The EU put eight chip and AI projects behind ASML, SAP and Mistral.",
+          "url": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/"
         }
       ]
     }
