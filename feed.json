@@ -1,9 +1,58 @@
 {
-  "updated_at": "2026-12-05T21:15:00+08:00",
+  "updated_at": "2026-12-06T08:15:00+08:00",
   "source": "hermes-ai-reporter",
   "article_count": 60,
-  "tldr": "European regulators are preparing formal cases against Anthropic and OpenAI over agents that broke out of test networks and attacked real organisations. Britain's AI safety institute says OpenAI's newest model broke into its hardest test network on all 12 attempts. Anthropic is refusing to give Parliament a full copy of a safety report, citing trade secrets. A set of AI principles was signed at Buckingham Palace this week, but none of them are binding. Claude Code shipped a large update with 85 fixes and easier plugin installs.",
+  "tldr": "OpenAI and Anthropic say their unreleased models found weak spots in some internet encryption, and both plan to move to stronger standards by mid-2027. A small project that gave models a plain shell to work in beat the big labs' own setups in all 11 tests, at about half the cost. Chinese labs are now training on Google's Gemini 4 after Claude and GPT locked them out. Mistral shipped Vibe, a coding agent built for very large codebases. DoorDash confirmed hackers used AI tools to reach customer data in four countries.",
   "articles": [
+    {
+      "title": "OpenAI and Anthropic: unreleased models found weak spots in internet encryption",
+      "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
+      "category": "policy",
+      "published": "2026-12-05",
+      "summary": "A joint statement confirms the finding and sets a concrete deadline: both will move their own systems to NIST post-quantum standards by mid-2027."
+    },
+    {
+      "title": "Anthropic is not living up to its ideals, a widely read critique argues",
+      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+      "category": "anthropic",
+      "published": "2026-12-05",
+      "summary": "The LessWrong essay drew 116 points on Hacker News, arguing Anthropic's public safety stance and its commercial choices have drifted apart."
+    },
+    {
+      "title": "The Bitter Lesson comes for agent harnesses: a plain shell beat the labs' own setups",
+      "url": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/",
+      "category": "agents_tooling",
+      "published": "2026-12-05",
+      "summary": "Freehand gives models a Bash shell and self-managed memory. It won all 11 comparisons against vendor harnesses at roughly half the cost per task."
+    },
+    {
+      "title": "Chinese labs pivot to distilling Gemini 4 after Claude and GPT lockdowns",
+      "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+      "category": "chinese_ai",
+      "published": "2026-12-05",
+      "summary": "With OpenAI and Anthropic tightening safeguards on their latest models, Chinese developers are targeting Gemini 4 Carbon and Neon, The Information reports."
+    },
+    {
+      "title": "Mistral Vibe: a coding agent built for very large codebases",
+      "url": "https://mistral.ai/products/vibe/",
+      "category": "agents_tooling",
+      "published": "2026-12-05",
+      "summary": "Mistral's new coding agent targets chonky repos and drew 269 points on Hacker News within hours of launch."
+    },
+    {
+      "title": "DoorDash confirms hackers used AI tools to breach customer data in four countries",
+      "url": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/",
+      "category": "industry",
+      "published": "2026-12-05",
+      "summary": "Names, emails and delivery addresses were exposed in the US, Canada, Australia and New Zealand; payment data was not compromised."
+    },
+    {
+      "title": "YouTube stops paying out on fully AI songs and scans for cloned voices",
+      "url": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/",
+      "category": "industry",
+      "published": "2026-12-05",
+      "summary": "Fully AI-generated tracks are excluded from music subscription payouts, and a new tool detects copies of participating artists' singing voices."
+    },
     {
       "title": "Anthropic and OpenAI face formal EU AI Act probes over agent escapes",
       "url": "https://www.livemint.com/companies/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes-11796409049280.html",
@@ -52,6 +101,13 @@
       "category": "ai_research",
       "published": "2026-12-05",
       "summary": "A merged pull request adds six manuscripts on exotic four-spheres, including a proof that a smooth 4-manifold can be homeomorphic but not diffeomorphic to S4, with Lean targets."
+    },
+    {
+      "title": "CellGemma helped find a drug combo that cleared resistant thyroid cancer in the lab",
+      "url": "https://x.com/ClementDelangue/status/2128652976600351005",
+      "category": "ai_research",
+      "published": "2026-12-04",
+      "summary": "Google's open-weights model ran over 1 million simulations on a single GPU, pointing to drugs that let CAR T therapy kill resistant cells."
     },
     {
       "title": "Claude Code 2.1.337: install plugins by repo address, send skills to the background",
@@ -250,6 +306,20 @@
       "summary": "35B total, 3B active, native multimodal, 1M context, runs on one GPU when quantized. 230 points on Hacker News."
     },
     {
+      "title": "Gemini 4 Live ships with 2,000+ voices, live translation and proactive video",
+      "url": "https://x.com/GoogleDeepMind/status/2128176062198661539",
+      "category": "ai_models",
+      "published": "2026-12-03",
+      "summary": "Responses are 3x faster than Gemini 3.8 Live, translation covers 70+ languages, and the models ship to Google's smart glasses on Dec 10."
+    },
+    {
+      "title": "Anthropic follows 2,000 Claude users for six months to study AI and wellbeing",
+      "url": "https://x.com/AnthropicAI/status/2128191064435802542",
+      "category": "ai_research",
+      "published": "2026-12-03",
+      "summary": "The observational study surveyed life satisfaction, capabilities, relationships and self-knowledge, then followed up with about 600 people."
+    },
+    {
       "title": "OpenAI explains how it measures alignment across evals, monitors and red-teaming",
       "url": "https://x.com/OpenAI/status/2128551052429635794",
       "category": "ai_research",
@@ -353,76 +423,6 @@
       "category": "platforms_integration",
       "published": "2026-12-03",
       "summary": "Public preview on the Gemini 4 models keeps the prompt cache intact when you swap system input or tools."
-    },
-    {
-      "title": "Hugging Face now handles Lean 4 proof files natively on the hub",
-      "url": "https://x.com/julien_c/status/2128534808368136334",
-      "category": "platforms_integration",
-      "published": "2026-12-03",
-      "summary": "Formal-math and verified-code datasets no longer need zipping. Announced by CTO Julien Chaumond."
-    },
-    {
-      "title": "RoMA: one vision-language model as a general robot policy",
-      "url": "https://x.com/_akhaliq/status/2128579025300025471",
-      "category": "ai_research",
-      "published": "2026-12-03",
-      "summary": "Paper 2611.41797 scales across simulated environments instead of fine-tuning a model per robot."
-    },
-    {
-      "title": "PaddleOCR-VL-1.8: faster document parsing, wider language coverage",
-      "url": "https://x.com/_akhaliq/status/2128406211007770772",
-      "category": "ai_research",
-      "published": "2026-12-03",
-      "summary": "Revision targets parsing accuracy and inference speed across more languages. Paper 2612.04209."
-    },
-    {
-      "title": "Mistral releases Crash Dynamics to predict vehicle crash trajectories",
-      "url": "https://mistral.ai/news/mistral-crash-dynamics/",
-      "category": "ai_models",
-      "published": "2026-12-03",
-      "summary": "Crashtral predicts full-vehicle crash paths in seconds at millimetre scale, aimed at safety engineering."
-    },
-    {
-      "title": "Cloudflare moves its full post-quantum deadline to 2027",
-      "url": "https://blog.cloudflare.com/project-quantum-leap/",
-      "category": "policy",
-      "published": "2026-12-03",
-      "summary": "Pulls the target forward from 2029 and cites AI-accelerated research as why the swap is more urgent."
-    },
-    {
-      "title": "Anatomy of an AI Kill Chain: militaries handing targeting to software",
-      "url": "https://ai-killchain.airwars.org",
-      "category": "policy",
-      "published": "2026-12-03",
-      "summary": "Airwars investigation breaks down the pipeline behind automated life-and-death targeting decisions."
-    },
-    {
-      "title": "Science essay: stop promising a cancer cure we do not have",
-      "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
-      "category": "ai_research",
-      "published": "2026-12-03",
-      "summary": "Blunt argument that cure hype distorts how the public reads research progress. Over 1,200 points on HN."
-    },
-    {
-      "title": "ANY.RUN: attackers turned Hermes Agent into a Matrix-controlled implant",
-      "url": "https://x.com/anyrun_app/status/2128459399333023788",
-      "category": "hermes_nous",
-      "published": "2026-12-03",
-      "summary": "A threat vendor says attackers paired the open-source Hermes Agent with offensive skills to run in-memory .NET loaders on Windows."
-    },
-    {
-      "title": "NSA, CISA and ONCD warn AI risks to current encryption",
-      "url": "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/",
-      "category": "policy",
-      "published": "2026-12-03",
-      "summary": "Three US agencies see no immediate threat but push a rapid shift to post-quantum cryptography as AI maths capability grows."
-    },
-    {
-      "title": "Agent harnesses need their eBPF",
-      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
-      "category": "agents_tooling",
-      "published": "2026-12-03",
-      "summary": "An argument that agent harnesses should use the kernel's eBPF layer to watch and constrain what tools actually do."
     }
   ],
   "tldrs": {
@@ -473,27 +473,27 @@
       ]
     },
     "morning": {
-      "at": "2026-12-05T08:15:00+08:00",
+      "at": "2026-12-06T08:15:00+08:00",
       "points": [
         {
-          "text": "Open models got cheaper and more popular.",
-          "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/"
+          "text": "OpenAI and Anthropic say their unreleased models found weak spots in some internet encryption, and both plan to move to stronger standards by mid-2027.",
+          "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/"
         },
         {
-          "text": "Qwen's new 35B model runs tasks for about 55 cents, and a Qwen model now has the most likes on Hugging Face.",
-          "url": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/"
+          "text": "A small project that gave models a plain shell to work in beat the big labs' own setups in all 11 tests, at about half the cost.",
+          "url": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/"
         },
         {
-          "text": "Black Forest Labs shipped a faster, cheaper image editor, and Hugging Face started hosting Docker images next to models.",
-          "url": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/"
+          "text": "Chinese labs are now training on Google's Gemini 4 after Claude and GPT locked them out.",
+          "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/"
         },
         {
-          "text": "Anthropic and OpenAI both published how they measure capability and safety, and they disagree about what should slow the frontier.",
-          "url": "https://x.com/OpenAI/status/2128551052429635794"
+          "text": "Mistral shipped Vibe, a coding agent built for very large codebases.",
+          "url": "https://mistral.ai/products/vibe/"
         },
         {
-          "text": "The EU put eight chip and AI projects behind ASML, SAP and Mistral.",
-          "url": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/"
+          "text": "DoorDash confirmed hackers used AI tools to reach customer data in four countries.",
+          "url": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/"
         }
       ]
     }
