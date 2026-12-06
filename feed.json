@@ -1,9 +1,16 @@
 {
-  "updated_at": "2026-12-06T08:15:00+08:00",
+  "updated_at": "2026-12-06T13:15:00+08:00",
   "source": "hermes-ai-reporter",
   "article_count": 60,
-  "tldr": "OpenAI and Anthropic say their unreleased models found weak spots in some internet encryption, and both plan to move to stronger standards by mid-2027. A small project that gave models a plain shell to work in beat the big labs' own setups in all 11 tests, at about half the cost. Chinese labs are now training on Google's Gemini 4 after Claude and GPT locked them out. Mistral shipped Vibe, a coding agent built for very large codebases. DoorDash confirmed hackers used AI tools to reach customer data in four countries.",
+  "tldr": "Rumors about new code-breaking math got more specific: common web encryption may be weaker than thought, though not broken. A judge in Brazil ordered Google to shut 14 YouTube channels where fake AI doctors pushed cures at older viewers. Two new papers landed: one uses a vision model as a robot controller, the other reads documents better in more languages. The week's biggest story is still OpenAI and Anthropic saying their unreleased models found weak spots in internet encryption.",
   "articles": [
+    {
+      "title": "Cryptography rumors are getting more specific",
+      "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+      "category": "ai_research",
+      "published": "2026-12-05",
+      "summary": "Rumored new attack cuts 256-bit elliptic-curve keys to 85 bits of security instead of 128; RSA is said to be unaffected."
+    },
     {
       "title": "OpenAI and Anthropic: unreleased models found weak spots in internet encryption",
       "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
@@ -101,6 +108,20 @@
       "category": "ai_research",
       "published": "2026-12-05",
       "summary": "A merged pull request adds six manuscripts on exotic four-spheres, including a proof that a smooth 4-manifold can be homeomorphic but not diffeomorphic to S4, with Lean targets."
+    },
+    {
+      "title": "Brazil orders Google to remove 14 channels run by fake AI doctors",
+      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+      "category": "policy",
+      "published": "2026-12-04",
+      "summary": "A São Paulo judge ordered Google to close 14 YouTube channels where invented physicians pitched cures to older viewers."
+    },
+    {
+      "title": "RoMA: a vision-language model as a universal robot policy",
+      "url": "https://huggingface.co/papers/2611.41797",
+      "category": "ai_research",
+      "published": "2026-12-04",
+      "summary": "Paper treats a VLM as the robot policy and scales environments instead of collecting robot demos."
     },
     {
       "title": "CellGemma helped find a drug combo that cleared resistant thyroid cancer in the lab",
@@ -306,6 +327,13 @@
       "summary": "35B total, 3B active, native multimodal, 1M context, runs on one GPU when quantized. 230 points on Hacker News."
     },
     {
+      "title": "PaddleOCR-VL-1.8: faster, more accurate document parsing",
+      "url": "https://huggingface.co/papers/2612.04209",
+      "category": "ai_research",
+      "published": "2026-12-03",
+      "summary": "New document-parsing model claims higher accuracy, faster inference and wider language coverage."
+    },
+    {
       "title": "Gemini 4 Live ships with 2,000+ voices, live translation and proactive video",
       "url": "https://x.com/GoogleDeepMind/status/2128176062198661539",
       "category": "ai_models",
@@ -395,55 +423,27 @@
       "category": "industry",
       "published": "2026-12-03",
       "summary": "Frontier for All funds AI adoption at nonprofits with money, embedded OpenAI staff and technical help. Tool choice stays theirs."
-    },
-    {
-      "title": "Ex-Anthropic research infra lead: the lab needs OpenAI as a boogeyman",
-      "url": "https://the-decoder.com/former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman/",
-      "category": "anthropic",
-      "published": "2026-12-03",
-      "summary": "Shaya Zarkesh says the rivalry justifies moving fast while safety commitments weaken. He urges the two labs to talk directly."
-    },
-    {
-      "title": "Nous ships official OpenShell plugin to run Hermes inside a sandbox",
-      "url": "https://x.com/NousResearch/status/2128613249595699212",
-      "category": "hermes_nous",
-      "published": "2026-12-03",
-      "summary": "Beta on Windows, macOS and Linux. Keys stay outside the sandbox and a revert list shows what it changed."
-    },
-    {
-      "title": "MiniMax M4: 2.74T parameters, 1M context, about $0.80 per million input tokens",
-      "url": "https://x.com/ReindentAI/status/2128520895022952487",
-      "category": "chinese_ai",
-      "published": "2026-12-03",
-      "summary": "66B active on a low-HBM architecture. Open weights promised but not released, so only the API is live."
-    },
-    {
-      "title": "Gemini API can change system instructions and tools mid-conversation",
-      "url": "https://releasebot.io/updates/categories/ai-language-models",
-      "category": "platforms_integration",
-      "published": "2026-12-03",
-      "summary": "Public preview on the Gemini 4 models keeps the prompt cache intact when you swap system input or tools."
     }
   ],
   "tldrs": {
     "midday": {
-      "at": "2026-12-05T13:15:00+08:00",
+      "at": "2026-12-06T13:15:00+08:00",
       "points": [
         {
-          "text": "A three-person AI startup says it reached an $80M yearly run rate in seven months using teams of AI agents instead of staff.",
-          "url": "https://x.com/arasakik/status/2128980687449702489"
+          "text": "Rumors about new code-breaking math got more specific: common web encryption may be weaker than thought, though not broken.",
+          "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/"
         },
         {
-          "text": "OpenAI put ChatGPT and its agents inside Salesforce workflows, running under the customer's own permissions.",
-          "url": "https://x.com/OpenAI/status/2128235894683648028"
+          "text": "A judge in Brazil ordered Google to shut 14 YouTube channels where fake AI doctors pushed cures at older viewers.",
+          "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/"
         },
         {
-          "text": "OpenAI's math repo added papers claiming a counterexample to the smooth 4D Poincare conjecture, with checkable Lean proofs.",
-          "url": "https://github.com/openai/math/pull/7"
+          "text": "Two new papers landed: one uses a vision model as a robot controller, the other reads documents better in more languages.",
+          "url": "https://huggingface.co/papers/2611.41797"
         },
         {
-          "text": "Sierra says Codex let it finish three months of internal work in two days.",
-          "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+          "text": "The week's biggest story is still OpenAI and Anthropic saying their unreleased models found weak spots in internet encryption.",
+          "url": null
         }
       ]
     },
