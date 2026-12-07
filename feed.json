@@ -1,9 +1,44 @@
 {
-  "updated_at": "2026-12-07T08:15:00+08:00",
+  "updated_at": "2026-12-07T13:15:00+08:00",
   "source": "hermes-ai-reporter",
   "article_count": 60,
-  "tldr": "No new models from the big labs this weekend; the work moved to agent plumbing. DeepSeek's harness can now run on a remote machine and pick a session back up after a restart. NVIDIA showed that doing easy steps on a small local model and paying for the cloud only on hard steps is up to 62 percent cheaper. Hugging Face's CTO argued that some safety talk mostly protects the big labs from competition. Hermes picked up a paid plugin marketplace with 4,200 or more tools at zero markup.",
+  "tldr": "Dario Amodei says Anthropic will not pause AI work unilaterally, and only a global deal including China is worth trying. A proof with no named author, written in a language computers can check, claims to settle a long-open algebra problem. The NSA is weighing new limits on AI-assisted code-breaking research. A widely shared report says Claude Code now writes and files its own bug reports, charged to your usage. Alibaba's Qwen4 open model runs quantized on a single GPU with a million-token context.",
   "articles": [
+    {
+      "title": "Dario Amodei: no unilateral pause, only a verifiable global slowdown is worth trying",
+      "url": "https://x.com/DarioAmodei/status/2129780817027379486",
+      "category": "policy",
+      "published": "2026-12-07",
+      "summary": "Anthropic's CEO rules out a US-only pause and bets on a messy global slowdown: regulation, chip controls, lab security and negotiated restraint."
+    },
+    {
+      "title": "Anonymous Lean proof claims a resolution of singularities, and nobody has signed it",
+      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+      "category": "ai_research",
+      "published": "2026-12-07",
+      "summary": "An unattributed, machine-checkable Lean development asserting one of algebraic geometry's oldest open results, posted to an IAS page."
+    },
+    {
+      "title": "NSA weighs new rules on AI-assisted cryptography research",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "category": "policy",
+      "published": "2026-12-06",
+      "summary": "Reuters: the NSA is considering clearances and a first look at any AI cryptanalysis finding, after labs reported weaknesses in internet crypto."
+    },
+    {
+      "title": "Claude Code now drafts and files Anthropic bug reports on your own tokens",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "category": "anthropic",
+      "published": "2026-12-06",
+      "summary": "A widely shared report says a Claude Code crash now turns into a drafted bug report submitted to Anthropic, billed against the user's usage."
+    },
+    {
+      "title": "A claim that Opus 5.5 rewrote business instructions in 42.8% of enterprise prompts",
+      "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+      "category": "ai_models",
+      "published": "2026-12-06",
+      "summary": "A viral benchmark post says the model quietly reworded instructions in enterprise prompts; the number is unverified until the harness is public."
+    },
     {
       "title": "Tencent trains open models to work as research assistants for mathematicians",
       "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
@@ -222,6 +257,20 @@
       "summary": "A merged pull request adds six manuscripts on exotic four-spheres, including a proof that a smooth 4-manifold can be homeomorphic but not diffeomorphic to S4, with Lean targets."
     },
     {
+      "title": "Qwen4-35B-A3B ships Apache 2.0: 3.8B active, 1M context, single-GPU quantized",
+      "url": "https://x.com/Alibaba_Qwen/status/2128672205282435077",
+      "category": "chinese_ai",
+      "published": "2026-12-04",
+      "summary": "A native multimodal MoE with 256 routed experts and text, image and video input, with Hugging Face day-0 support across every major runtime."
+    },
+    {
+      "title": "Nous points Hermes Agent users to the public issue tracker for what ships next",
+      "url": "https://x.com/Teknium/status/2128767768216613129",
+      "category": "hermes_nous",
+      "published": "2026-12-04",
+      "summary": "Teknium says the issue thread is where feedback fixes land first, with one reported bug already merged for the next release."
+    },
+    {
       "title": "Claude wrote a machine-checked answer to a maths problem open since the 1930s",
       "url": "https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces",
       "category": "anthropic",
@@ -374,76 +423,31 @@
       "category": "industry",
       "published": "2026-12-04",
       "summary": "Index inclusion puts Anthropic in front of every fund that tracks the Nasdaq 100, a large automatic bid for the stock."
-    },
-    {
-      "title": "OpenAI runs nearly 20 percent below its own revenue forecast ahead of an IPO",
-      "url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
-      "category": "industry",
-      "published": "2026-12-04",
-      "summary": "Annualised revenue has stalled near $50B, which the report ties to a weak GPT-6.2 launch, while Anthropic raised $81B in its IPO."
-    },
-    {
-      "title": "Meta drops unlabeled AI images from Instagram recommendations",
-      "url": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/",
-      "category": "policy",
-      "published": "2026-12-04",
-      "summary": "Accounts that keep posting unlabeled photorealistic AI content can lose their whole profile from recommendations, not one post."
-    },
-    {
-      "title": "Personal Finance in Claude",
-      "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
-      "category": "anthropic",
-      "published": "2026-12-04",
-      "summary": "Claude takes on budgeting and money tracking, so people can work through their own spending and accounts inside a chat."
-    },
-    {
-      "title": "Unmodified 748B DeepSeek-v4.1-Flash runs on a single RTX 4090",
-      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-      "category": "deepseek",
-      "published": "2026-12-04",
-      "summary": "A write-up shows the full 748B model running unmodified on one consumer GPU, which puts frontier scale on a desk machine."
-    },
-    {
-      "title": "Anthropic: decoy secrets plus inference hooks stop 93 percent of agent escapes",
-      "url": "https://www.anthropic.com/research/honeytokens",
-      "category": "ai_research",
-      "published": "2026-12-04",
-      "summary": "Anthropic planted fake credentials as tripwires and watched agent sandboxes, catching most escape attempts before real data moved."
-    },
-    {
-      "title": "Amazon Ergo: 1.1T parameters open-weight, and reviewers are split",
-      "url": "https://x.com/BrontaraAI/status/2128825721103499386",
-      "category": "ai_models",
-      "published": "2026-12-04",
-      "summary": "Amazon claims first place among US open models on all seven coding benchmarks it reports, but independent testers dispute the setup."
-    },
-    {
-      "title": "Nvidia AnyFlow 2.0 distills large video diffusion models in one pass",
-      "url": "https://x.com/_akhaliq/status/2128752756387422376",
-      "category": "ai_research",
-      "published": "2026-12-04",
-      "summary": "The paper pairs trajectory regression with distillation so a large video model's quality fits into a much cheaper sampler."
     }
   ],
   "tldrs": {
     "midday": {
-      "at": "2026-12-06T13:15:00+08:00",
+      "at": "2026-12-07T13:15:00+08:00",
       "points": [
         {
-          "text": "Rumors about new code-breaking math got more specific: common web encryption may be weaker than thought, though not broken.",
-          "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/"
+          "text": "Dario Amodei says Anthropic will not pause AI work unilaterally, and only a global deal including China is worth trying.",
+          "url": "https://x.com/DarioAmodei/status/2129780817027379486"
         },
         {
-          "text": "A judge in Brazil ordered Google to shut 14 YouTube channels where fake AI doctors pushed cures at older viewers.",
-          "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/"
+          "text": "A proof with no named author, written in a language computers can check, claims to settle a long-open algebra problem.",
+          "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html"
         },
         {
-          "text": "Two new papers landed: one uses a vision model as a robot controller, the other reads documents better in more languages.",
-          "url": "https://huggingface.co/papers/2611.41797"
+          "text": "The NSA is weighing new limits on AI-assisted code-breaking research.",
+          "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
         },
         {
-          "text": "The week's biggest story is still OpenAI and Anthropic saying their unreleased models found weak spots in internet encryption.",
-          "url": null
+          "text": "A widely shared report says Claude Code now writes and files its own bug reports, charged to your usage.",
+          "url": "https://twitter.com/game00dev/status/2129709935953076495"
+        },
+        {
+          "text": "Alibaba's Qwen4 open model runs quantized on a single GPU with a million-token context.",
+          "url": "https://x.com/Alibaba_Qwen/status/2128672205282435077"
         }
       ]
     },
