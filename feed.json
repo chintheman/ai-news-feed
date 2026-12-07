@@ -1,9 +1,30 @@
 {
-  "updated_at": "2026-12-07T13:15:00+08:00",
+  "updated_at": "2026-12-07T21:15:00+08:00",
   "source": "hermes-ai-reporter",
   "article_count": 60,
-  "tldr": "Dario Amodei says Anthropic will not pause AI work unilaterally, and only a global deal including China is worth trying. A proof with no named author, written in a language computers can check, claims to settle a long-open algebra problem. The NSA is weighing new limits on AI-assisted code-breaking research. A widely shared report says Claude Code now writes and files its own bug reports, charged to your usage. Alibaba's Qwen4 open model runs quantized on a single GPU with a million-token context.",
+  "tldr": "MiniMax shared a method that lets AI read very long documents without expensive hardware. The head of DigitalBridge says AI data centres will need 42 trillion dollars and the US grid runs short of power by 2027. A writer spent 715 dollars trying to beat Pangram's AI text detector and wrote up what happened. A new guide shows how to run a private family health assistant on a Mac using Google's MedGemma 2 model.",
   "articles": [
+    {
+      "title": "MiniMax Sparse Attention 2 keeps very long context cheap on ordinary hardware",
+      "url": "https://huggingface.co/papers/2612.07395",
+      "category": "ai_research",
+      "published": "2026-12-07",
+      "summary": "A sparse attention scheme aims to make frontier-scale long context hardware-efficient rather than a memory hog."
+    },
+    {
+      "title": "DigitalBridge CEO: AI needs $42 trillion, and the US grid runs short by 2027",
+      "url": "https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/",
+      "category": "industry",
+      "published": "2026-12-07",
+      "summary": "Marc Ganzi warns the US could be about 20 gigawatts short as early as 2027 and criticises Germany's renewables rule."
+    },
+    {
+      "title": "A writer spent $715 trying to beat Pangram's AI detector with the LessWrong corpus",
+      "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+      "category": "industry",
+      "published": "2026-12-07",
+      "summary": "His write-up covers what worked, what failed, and why it matters for how much we trust AI-detection claims."
+    },
     {
       "title": "Dario Amodei: no unilateral pause, only a verifiable global slowdown is worth trying",
       "url": "https://x.com/DarioAmodei/status/2129780817027379486",
@@ -17,6 +38,13 @@
       "category": "ai_research",
       "published": "2026-12-07",
       "summary": "An unattributed, machine-checkable Lean development asserting one of algebraic geometry's oldest open results, posted to an IAS page."
+    },
+    {
+      "title": "Build a fully local family medical companion on a Mac with Google MedGemma 2",
+      "url": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
+      "category": "platforms_integration",
+      "published": "2026-12-06",
+      "summary": "A step-by-step guide to a private, on-device health assistant that makes no cloud calls."
     },
     {
       "title": "NSA weighs new rules on AI-assisted cryptography research",
@@ -395,34 +423,6 @@
       "category": "industry",
       "published": "2026-12-04",
       "summary": "Gates says AI-written code will replace insecure human code within five to six years, but the dangerous gap comes first."
-    },
-    {
-      "title": "UBS: 440 'moonshot' billionaires now put 40 percent of capital into AI",
-      "url": "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/",
-      "category": "industry",
-      "published": "2026-12-04",
-      "summary": "The UBS Billionaire Ambitions Report puts billionaire wealth at a record $19.7 trillion, with the boldest investors loading up on AI."
-    },
-    {
-      "title": "Multiverse's Ash is a compact physical-AI model built for the edge",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "category": "ai_models",
-      "published": "2026-12-04",
-      "summary": "Ash is a small robot-policy model designed to run on edge hardware instead of in the cloud, released with weights and docs on Hugging Face."
-    },
-    {
-      "title": "IEEE Spectrum: Claude still falls for old jailbreak exploits",
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "category": "anthropic",
-      "published": "2026-12-04",
-      "summary": "A Spectrum test finds Claude still answering older jailbreak tricks, in a piece that also weighs Anthropic's security record ahead of its IPO."
-    },
-    {
-      "title": "Anthropic joins the Nasdaq 100 on Dec 21, about $12.7B of passive buying expected",
-      "url": "https://www.thehindubusinessline.com/info-tech/anthropic-to-join-nasdaq-100-paving-way-for-passive-fund-buying/article71775774.ece",
-      "category": "industry",
-      "published": "2026-12-04",
-      "summary": "Index inclusion puts Anthropic in front of every fund that tracks the Nasdaq 100, a large automatic bid for the stock."
     }
   ],
   "tldrs": {
@@ -452,27 +452,23 @@
       ]
     },
     "evening": {
-      "at": "2026-12-06T21:15:00+08:00",
+      "at": "2026-12-07T21:15:00+08:00",
       "points": [
         {
-          "text": "An internal Claude model produced a machine-checked answer to a maths problem that has been open since the 1930s, and the paper is public.",
-          "url": "https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces"
+          "text": "MiniMax shared a method that lets AI read very long documents without expensive hardware.",
+          "url": "https://huggingface.co/papers/2612.07395"
         },
         {
-          "text": "Microsoft shipped a speech model that transcribes an hour of audio in under six seconds.",
-          "url": "https://microsoft.ai/news/mai-transcribe-2-5/"
+          "text": "The head of DigitalBridge says AI data centres will need 42 trillion dollars and the US grid runs short of power by 2027.",
+          "url": "https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/"
         },
         {
-          "text": "A small research agent trained in a fake internet that cost $17 to build beat competitors 100 times its size.",
-          "url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/"
+          "text": "A writer spent 715 dollars trying to beat Pangram's AI text detector and wrote up what happened.",
+          "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the"
         },
         {
-          "text": "Stanford found that 12 different models store facts the same way, so one can borrow another's memory.",
-          "url": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/"
-        },
-        {
-          "text": "Zo's CTO says GitHub pull requests no longer fit how agents work.",
-          "url": "https://x.com/dannycosson/status/2128903181098942479"
+          "text": "A new guide shows how to run a private family health assistant on a Mac using Google's MedGemma 2 model.",
+          "url": "https://ashutoshai.com/showcase/guides/local-family-medical-companion"
         }
       ]
     },
