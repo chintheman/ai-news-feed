@@ -1,9 +1,65 @@
 {
-  "updated_at": "2026-12-06T21:15:00+08:00",
+  "updated_at": "2026-12-07T08:15:00+08:00",
   "source": "hermes-ai-reporter",
   "article_count": 60,
-  "tldr": "An internal Claude model produced a machine-checked answer to a maths problem that has been open since the 1930s, and the paper is public. Microsoft shipped a speech model that transcribes an hour of audio in under six seconds. A small research agent trained in a fake internet that cost $17 to build beat competitors 100 times its size. Stanford found that 12 different models store facts the same way, so one can borrow another's memory. Zo's CTO says GitHub pull requests no longer fit how agents work.",
+  "tldr": "No new models from the big labs this weekend; the work moved to agent plumbing. DeepSeek's harness can now run on a remote machine and pick a session back up after a restart. NVIDIA showed that doing easy steps on a small local model and paying for the cloud only on hard steps is up to 62 percent cheaper. Hugging Face's CTO argued that some safety talk mostly protects the big labs from competition. Hermes picked up a paid plugin marketplace with 4,200 or more tools at zero markup.",
   "articles": [
+    {
+      "title": "Tencent trains open models to work as research assistants for mathematicians",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "category": "ai_research",
+      "published": "2026-12-06",
+      "summary": "Tencent's HyMath writes out its full reasoning on 140 problems, 65 of them previously unsolved, and releases the traces."
+    },
+    {
+      "title": "Lutnick meddled in Nvidia probes so much that his deputies went to the FBI",
+      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+      "category": "industry",
+      "published": "2026-12-06",
+      "summary": "Report says Commerce Secretary pressure inside Nvidia investigations was strong enough that staff reported it to the FBI."
+    },
+    {
+      "title": "A viral Hinton prediction about radiologists shows why AI forecasts need checking",
+      "url": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/",
+      "category": "ai_research",
+      "published": "2026-12-06",
+      "summary": "The 2016 claim that AI would replace radiologists rested on one former PhD student, and it went around the world anyway."
+    },
+    {
+      "title": "About 10 percent of US Claude chats touched politics on Election Day",
+      "url": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/",
+      "category": "anthropic",
+      "published": "2026-12-06",
+      "summary": "Anthropic's highest-ever US election share. The less news a race got, the more people asked Claude how to vote."
+    },
+    {
+      "title": "Clay Institute calls an AI Riemann proof historic but won't pay until humans understand it",
+      "url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
+      "category": "ai_research",
+      "published": "2026-12-06",
+      "summary": "The $1M prize waits on mathematicians reading the formally verified proof by an Anthropic researcher."
+    },
+    {
+      "title": "Garry Tan: credentials plus an undetectable browser are the real unlock for agents",
+      "url": "https://x.com/garrytan/status/2129643145646547258",
+      "category": "agents_tooling",
+      "published": "2026-12-06",
+      "summary": "He quote-posted Aside's claim that agents get Apple Passwords and 1Password autofill with no setup, calling it the gate opener."
+    },
+    {
+      "title": "NVIDIA EdgeWise: a local model does the easy steps, the cloud only the hard ones",
+      "url": "https://research.nvidia.com/publication/2026-12_edgewise-bringing-long-horizon-agents-edge-selective-cloud-delegation",
+      "category": "ai_research",
+      "published": "2026-12-06",
+      "summary": "A learned policy decides when to delegate a step to a cloud model, cutting cost up to 62 percent on SWE-Rebench."
+    },
+    {
+      "title": "Modular launches a research arm spanning models, agents and inference",
+      "url": "https://www.modular.com/blog/announcing-modular-research",
+      "category": "industry",
+      "published": "2026-12-06",
+      "summary": "The Mojo and MAX company will publish papers and open-source code on agentic software engineering, compilers and kernels."
+    },
     {
       "title": "Ai2 trained a research agent on a $17.52 fake internet, and it beat models 100x bigger",
       "url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
@@ -24,6 +80,27 @@
       "category": "industry",
       "published": "2026-12-06",
       "summary": "Max Spero admits his own detector got mixed human-AI writing right only 65% of the time, the case most people actually produce."
+    },
+    {
+      "title": "Hugging Face CTO: some safety narratives conveniently protect the AI duopoly",
+      "url": "https://x.com/julien_c/status/2129267885013115297",
+      "category": "policy",
+      "published": "2026-12-05",
+      "summary": "Julien Chaumond says to be wary of safety arguments that happen to reinforce the position of the two biggest labs."
+    },
+    {
+      "title": "Hermes Agent marketplace adds treg: 4,200+ tools at 0 percent markup",
+      "url": "https://x.com/Teknium/status/2129031467196162389",
+      "category": "hermes_nous",
+      "published": "2026-12-05",
+      "summary": "Install with 'hermes plugins install treg'. Covers people, X, SEO, email and ads data, charged per call at cost."
+    },
+    {
+      "title": "DeepSeek Harness adds remote SSH execution and sessions that survive a restart",
+      "url": "https://github.com/DeepSeek-ai/deepseek-harness/releases",
+      "category": "deepseek",
+      "published": "2026-12-05",
+      "summary": "v0.2.3-alpha.4 runs file, shell and search work on a remote host and can auto-resume an interrupted session."
     },
     {
       "title": "Zo's CTO says GitHub pull requests are the wrong state machine for agents",
@@ -346,83 +423,6 @@
       "category": "ai_research",
       "published": "2026-12-04",
       "summary": "The paper pairs trajectory regression with distillation so a large video model's quality fits into a much cheaper sampler."
-    },
-    {
-      "title": "Intellectual Debt After Generative AI",
-      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "category": "ai_research",
-      "published": "2026-12-04",
-      "summary": "Noema essay on what gets borrowed and never repaid when machine output is treated as free, and who pays the bill later."
-    },
-    {
-      "title": "Welcome Qwen 4: cutting-edge intelligence on-device",
-      "url": "https://huggingface.co/blog/qwen4",
-      "category": "chinese_ai",
-      "published": "2026-12-04",
-      "summary": "Alibaba's Qwen 4 family lands on Hugging Face, pitched at frontier intelligence small enough to run on your own device."
-    },
-    {
-      "title": "Qwen4-35B-A3B: Apache 2.0 multimodal MoE with 1M-token context",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "category": "chinese_ai",
-      "published": "2026-12-04",
-      "summary": "35B total, 3B active, native multimodal, 1M context, runs on one GPU when quantized. 230 points on Hacker News."
-    },
-    {
-      "title": "Microsoft's MAI Transcribe 2.5 does an hour of audio in under 6 seconds",
-      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
-      "category": "ai_models",
-      "published": "2026-12-03",
-      "summary": "Covers 65 languages, up to 10,000 custom keywords and speaker diarization, at $0.10 per hour of audio."
-    },
-    {
-      "title": "PaddleOCR-VL-1.8: faster, more accurate document parsing",
-      "url": "https://huggingface.co/papers/2612.04209",
-      "category": "ai_research",
-      "published": "2026-12-03",
-      "summary": "New document-parsing model claims higher accuracy, faster inference and wider language coverage."
-    },
-    {
-      "title": "Gemini 4 Live ships with 2,000+ voices, live translation and proactive video",
-      "url": "https://x.com/GoogleDeepMind/status/2128176062198661539",
-      "category": "ai_models",
-      "published": "2026-12-03",
-      "summary": "Responses are 3x faster than Gemini 3.8 Live, translation covers 70+ languages, and the models ship to Google's smart glasses on Dec 10."
-    },
-    {
-      "title": "Anthropic follows 2,000 Claude users for six months to study AI and wellbeing",
-      "url": "https://x.com/AnthropicAI/status/2128191064435802542",
-      "category": "ai_research",
-      "published": "2026-12-03",
-      "summary": "The observational study surveyed life satisfaction, capabilities, relationships and self-knowledge, then followed up with about 600 people."
-    },
-    {
-      "title": "OpenAI explains how it measures alignment across evals, monitors and red-teaming",
-      "url": "https://x.com/OpenAI/status/2128551052429635794",
-      "category": "ai_research",
-      "published": "2026-12-03",
-      "summary": "OpenAI says no single test is enough: fixed-task evals, live training monitors and adversarial audits together give its release evidence."
-    },
-    {
-      "title": "DeepSeek sets rules that let it keep its best models closed",
-      "url": "https://static.deepseek.com/chat/transparency/a683d4a380e91fbd5582f08ac33b1afc314e51b3d335c5bdf1827cf536498e18.pdf",
-      "category": "deepseek",
-      "published": "2026-12-03",
-      "summary": "New risk policy tiers models L1 to L3 and blocks open weights for anything that matches the frontier on cyber or bio risk."
-    },
-    {
-      "title": "Recursive ships Flint 1.1, an Apache 2.0 coding model free on OpenRouter",
-      "url": "https://huggingface.co/RecursiveSI/flint-v1.1",
-      "category": "ai_models",
-      "published": "2026-12-03",
-      "summary": "Flint 1.1 is a 39.8B open coding model with 2.5B active parameters and a 262K context, aimed at agent work rather than chat."
-    },
-    {
-      "title": "Jeff Dean's Discovery Loop raises $1.2B seed three months after launch",
-      "url": "https://x.com/rowancheung/status/2128705377315307724",
-      "category": "industry",
-      "published": "2026-12-03",
-      "summary": "Hinton, LeCun and Fei-Fei Li are among more than 200 backers of the new lab, one of the largest seed rounds on record."
     }
   ],
   "tldrs": {
@@ -473,27 +473,27 @@
       ]
     },
     "morning": {
-      "at": "2026-12-06T08:15:00+08:00",
+      "at": "2026-12-07T08:15:00+08:00",
       "points": [
         {
-          "text": "OpenAI and Anthropic say their unreleased models found weak spots in some internet encryption, and both plan to move to stronger standards by mid-2027.",
-          "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/"
+          "text": "No new models from the big labs this weekend; the work moved to agent plumbing.",
+          "url": "https://www.modular.com/blog/announcing-modular-research"
         },
         {
-          "text": "A small project that gave models a plain shell to work in beat the big labs' own setups in all 11 tests, at about half the cost.",
-          "url": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/"
+          "text": "DeepSeek's harness can now run on a remote machine and pick a session back up after a restart.",
+          "url": "https://github.com/DeepSeek-ai/deepseek-harness/releases"
         },
         {
-          "text": "Chinese labs are now training on Google's Gemini 4 after Claude and GPT locked them out.",
-          "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/"
+          "text": "NVIDIA showed that doing easy steps on a small local model and paying for the cloud only on hard steps is up to 62 percent cheaper.",
+          "url": "https://research.nvidia.com/publication/2026-12_edgewise-bringing-long-horizon-agents-edge-selective-cloud-delegation"
         },
         {
-          "text": "Mistral shipped Vibe, a coding agent built for very large codebases.",
-          "url": "https://mistral.ai/products/vibe/"
+          "text": "Hugging Face's CTO argued that some safety talk mostly protects the big labs from competition.",
+          "url": "https://x.com/julien_c/status/2129267885013115297"
         },
         {
-          "text": "DoorDash confirmed hackers used AI tools to reach customer data in four countries.",
-          "url": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/"
+          "text": "Hermes picked up a paid plugin marketplace with 4,200 or more tools at zero markup.",
+          "url": "https://x.com/Teknium/status/2129031467196162389"
         }
       ]
     }
