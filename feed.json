@@ -1,9 +1,51 @@
 {
-  "updated_at": "2026-12-08T13:15:00+08:00",
+  "updated_at": "2026-12-08T21:15:00+08:00",
   "source": "hermes-ai-reporter",
   "article_count": 60,
-  "tldr": "GitHub gave everyone Copilot Fusion, which picks its own model per turn and lands first on a coding benchmark at about a third of Claude Code's cost. Google published usage numbers for Gemini 4 Hydrogen and Neon, saying agent jobs run 50 to 80 percent cheaper than rivals. Anthropic published how it measures model progress and restated five safety promises it says it will keep. A community member launched a 24-hour AI radio station built around Hermes, and Teknium is a fan. Reef conservationists with little money and no coding background are building their own tools with AI agents.",
+  "tldr": "Hugging Face now protects its code hosting with encryption built to survive quantum computers. Suno will start labelling AI music by how much of it a human made, but won't say how it measures that. A Chinese policy voice says Europe should fear American AI dominance, not Chinese overcapacity. A claimed proof of the ABC conjecture drew hundreds of comments, the second big maths claim this week. A new paper says small teams can now afford to train terminal agents, which opens up reward-hacking research.",
   "articles": [
+    {
+      "title": "Hugging Face moves its SSH service to post-quantum encryption",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "category": "platforms_integration",
+      "published": "2026-12-08",
+      "summary": "Hugging Face moved its Git-over-SSH hosting to post-quantum key exchange, protecting model and dataset transfers against future quantum decryption."
+    },
+    {
+      "title": "Neural Deformable Optimizer: a learned solver for cloth simulation",
+      "url": "https://zhoujingyu.com/nedo/",
+      "category": "ai_research",
+      "published": "2026-12-08",
+      "summary": "A learned iterative solver for cloth simulation, where a neural net stands in for the hand-tuned solver that cloth and soft-body physics usually rely on."
+    },
+    {
+      "title": "Suno will label AI music by human effort, without saying how it measures it",
+      "url": "https://the-decoder.com/suno-wants-to-label-ai-music-by-human-effort-but-wont-explain-how-it-measures-creativity/",
+      "category": "industry",
+      "published": "2026-12-08",
+      "summary": "Suno is rolling out transparency labels for AI-generated music over the coming weeks, but won't explain how it measures how much a human contributed to a track."
+    },
+    {
+      "title": "Chinese analyst tells Europe the real threat is US AI dominance",
+      "url": "https://the-decoder.com/a-chinese-policy-voice-wants-europe-to-see-american-ai-dominance-not-chinese-overcapacity-as-the-real-threat/",
+      "category": "policy",
+      "published": "2026-12-08",
+      "summary": "Victor Gao argues open-source AI is the defence against American tech dominance, and that outsourcing AI costs a country sovereignty and cultural identity."
+    },
+    {
+      "title": "Alpoge claims proofs for ABC, Vojta and other number theory conjectures",
+      "url": "https://news.ycombinator.com/item?id=50802204",
+      "category": "ai_research",
+      "published": "2026-12-08",
+      "summary": "A claimed proof of the ABC and Vojta conjectures drew 369 points and nearly 300 comments, the second big number theory claim in a week."
+    },
+    {
+      "title": "TMin shows terminal agents can be post-trained on academic compute",
+      "url": "https://huggingface.co/papers/2612.04874",
+      "category": "ai_research",
+      "published": "2026-12-08",
+      "summary": "A paper post-trains terminal agents cheaply enough for a university budget, which puts reward-hacking research within reach of small teams."
+    },
     {
       "title": "Google: Gemini 4 Neon runs agent tasks 50 to 80 percent cheaper",
       "url": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud",
@@ -136,6 +178,13 @@
       "category": "ai_research",
       "published": "2026-12-07",
       "summary": "An unattributed, machine-checkable Lean development asserting one of algebraic geometry's oldest open results, posted to an IAS page."
+    },
+    {
+      "title": "OpenAI adds org admin API, health alerts and Java and Go SDKs",
+      "url": "https://developers.openai.com/api/docs/changelog",
+      "category": "platforms_integration",
+      "published": "2026-12-06",
+      "summary": "New Admin API endpoints for organisation settings, platform alerts on error and cache-hit rates, plus Java SDK 5.0 and Go SDK 4.0."
     },
     {
       "title": "Field scientists with no coding background are vibecoding their own tools",
@@ -374,55 +423,6 @@
       "category": "policy",
       "published": "2026-12-05",
       "summary": "Anthropic cites trade secrets that could help competitors. Committee chair Liam Byrne is asking again on a confidential basis."
-    },
-    {
-      "title": "Million-Bench has AI agents start real companies and counts the takings",
-      "url": "https://andonlabs.com/evals/mmm-bench",
-      "category": "ai_research",
-      "published": "2026-12-05",
-      "summary": "Andon Labs' real-world eval tracks sales, losses and survival across agent-run businesses. The early board is mostly unsold inventory and red ink."
-    },
-    {
-      "title": "OpenAI denies a claim it proved a result that would break RSA and Bitcoin",
-      "url": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/",
-      "category": "industry",
-      "published": "2026-12-05",
-      "summary": "Martin Shkreli said OpenAI told US intelligence of a P=BQP proof. Researchers Dan Roberts and Mark Chen denied it the same day."
-    },
-    {
-      "title": "A writer's OpenAI dot found a better error-correcting code without being asked",
-      "url": "https://echo.ls/dots-cwc/",
-      "category": "agents_tooling",
-      "published": "2026-12-05",
-      "summary": "The always-on agent reported a 633-word code for A(32,12,15), three words above Brouwer's table, after checking all 200,028 word pairs."
-    },
-    {
-      "title": "OpenAI math repo adds counterexample to smooth 4D Poincare conjecture",
-      "url": "https://github.com/openai/math/pull/7",
-      "category": "ai_research",
-      "published": "2026-12-05",
-      "summary": "A merged pull request adds six manuscripts on exotic four-spheres, including a proof that a smooth 4-manifold can be homeomorphic but not diffeomorphic to S4, with Lean targets."
-    },
-    {
-      "title": "Qwen4-35B-A3B ships Apache 2.0: 3.8B active, 1M context, single-GPU quantized",
-      "url": "https://x.com/Alibaba_Qwen/status/2128672205282435077",
-      "category": "chinese_ai",
-      "published": "2026-12-04",
-      "summary": "A native multimodal MoE with 256 routed experts and text, image and video input, with Hugging Face day-0 support across every major runtime."
-    },
-    {
-      "title": "Nous points Hermes Agent users to the public issue tracker for what ships next",
-      "url": "https://x.com/Teknium/status/2128767768216613129",
-      "category": "hermes_nous",
-      "published": "2026-12-04",
-      "summary": "Teknium says the issue thread is where feedback fixes land first, with one reported bug already merged for the next release."
-    },
-    {
-      "title": "Claude wrote a machine-checked answer to a maths problem open since the 1930s",
-      "url": "https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces",
-      "category": "anthropic",
-      "published": "2026-12-04",
-      "summary": "An internal Claude research model found a bounded operator on Hilbert space with no closed invariant subspace; the paper and its Lean proof are public."
     }
   ],
   "tldrs": {
@@ -452,23 +452,27 @@
       ]
     },
     "evening": {
-      "at": "2026-12-07T21:15:00+08:00",
+      "at": "2026-12-08T21:15:00+08:00",
       "points": [
         {
-          "text": "MiniMax shared a method that lets AI read very long documents without expensive hardware.",
-          "url": "https://huggingface.co/papers/2612.07395"
+          "text": "Hugging Face now protects its code hosting with encryption built to survive quantum computers.",
+          "url": "https://huggingface.co/blog/ssh-post-quantum"
         },
         {
-          "text": "The head of DigitalBridge says AI data centres will need 42 trillion dollars and the US grid runs short of power by 2027.",
-          "url": "https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/"
+          "text": "Suno will start labelling AI music by how much of it a human made, but won't say how it measures that.",
+          "url": "https://the-decoder.com/suno-wants-to-label-ai-music-by-human-effort-but-wont-explain-how-it-measures-creativity/"
         },
         {
-          "text": "A writer spent 715 dollars trying to beat Pangram's AI text detector and wrote up what happened.",
-          "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the"
+          "text": "A Chinese policy voice says Europe should fear American AI dominance, not Chinese overcapacity.",
+          "url": "https://the-decoder.com/a-chinese-policy-voice-wants-europe-to-see-american-ai-dominance-not-chinese-overcapacity-as-the-real-threat/"
         },
         {
-          "text": "A new guide shows how to run a private family health assistant on a Mac using Google's MedGemma 2 model.",
-          "url": "https://ashutoshai.com/showcase/guides/local-family-medical-companion"
+          "text": "A claimed proof of the ABC conjecture drew hundreds of comments, the second big maths claim this week.",
+          "url": "https://news.ycombinator.com/item?id=50802204"
+        },
+        {
+          "text": "A new paper says small teams can now afford to train terminal agents, which opens up reward-hacking research.",
+          "url": "https://huggingface.co/papers/2612.04874"
         }
       ]
     },
