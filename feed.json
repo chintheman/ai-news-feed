@@ -1,9 +1,72 @@
 {
-  "updated_at": "2026-12-07T21:15:00+08:00",
+  "updated_at": "2026-12-08T08:16:00+08:00",
   "source": "hermes-ai-reporter",
   "article_count": 60,
-  "tldr": "MiniMax shared a method that lets AI read very long documents without expensive hardware. The head of DigitalBridge says AI data centres will need 42 trillion dollars and the US grid runs short of power by 2027. A writer spent 715 dollars trying to beat Pangram's AI text detector and wrote up what happened. A new guide shows how to run a private family health assistant on a Mac using Google's MedGemma 2 model.",
+  "tldr": "Cohere released two open-weight speech recognition models and says they top the open benchmarks. Hugging Face showed how to train small adapters that make open models work better inside agent tools. Anthropic's CEO says an investor made mafia-style threats against the company over a state AI safety bill. The man behind the Burj Khalifa now uses AI agents to screen job interviews and check construction costs. US firms blamed AI for nearly 21,000 planned layoffs in November, but HR teams admit they overstate that number.",
   "articles": [
+    {
+      "title": "Nous pitches Hermes Agent as the agent you run on your own terms",
+      "url": "https://x.com/NousResearch/status/2130022577032790216",
+      "category": "hermes_nous",
+      "published": "2026-12-07",
+      "summary": "Nous positions Hermes Agent against walled-garden bots, arguing users want a powerful agent they control and self-host."
+    },
+    {
+      "title": "G42 CEO warns global AI rules will land after the first major incident",
+      "url": "https://the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident/",
+      "category": "policy",
+      "published": "2026-12-07",
+      "summary": "Peng Xiao says nothing can reliably contain autonomous AI systems, so a serious cyber or biotech incident is only a matter of time."
+    },
+    {
+      "title": "Amodei says an investor used mafia-style threats over California AI rules",
+      "url": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/",
+      "category": "anthropic",
+      "published": "2026-12-07",
+      "summary": "Amodei writes that a 2024 investor pushed Anthropic to oppose SB 1047 outright; the company sought a compromise and got hit from both sides."
+    },
+    {
+      "title": "Hugging Face shows how to train harness adapters for open models",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "category": "agents_tooling",
+      "published": "2026-12-07",
+      "summary": "A walkthrough of training GRPO adapters that make open-weight models work better inside six agent harnesses, plus task choices and pitfalls."
+    },
+    {
+      "title": "Cohere's Transcribe 2 takes the open speech recognition lead",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "category": "ai_models",
+      "published": "2026-12-07",
+      "summary": "Cohere released Transcribe 2 and Transcribe 2 Nano, two open-weight ASR models it says top the open speech recognition benchmarks."
+    },
+    {
+      "title": "Sans AI font turns scraped web text into gibberish for AI bots",
+      "url": "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/",
+      "category": "ai_research",
+      "published": "2026-12-07",
+      "summary": "RMIT's Sans AI font stays readable to people but scrambles text for scrapers via a Chrome extension, though screenshots still leak it."
+    },
+    {
+      "title": "Burj Khalifa builder runs AI agents and warns labs they face lawsuits",
+      "url": "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/",
+      "category": "industry",
+      "published": "2026-12-07",
+      "summary": "Emaar founder Mohamed Alabbar uses agents for job interviews and cost checks, and says labs that cannot control models will be sued."
+    },
+    {
+      "title": "AI blamed for nearly 21,000 November layoffs, and HR admits inflation",
+      "url": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/",
+      "category": "industry",
+      "published": "2026-12-07",
+      "summary": "Challenger counts about 21,000 planned cuts tied to AI in November, up from 1,265 in October, though most HR leaders say they overstate it."
+    },
+    {
+      "title": "Import AI 484: semi-autonomous research, Google's cell LLM, and an AI love letter",
+      "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+      "category": "ai_research",
+      "published": "2026-12-07",
+      "summary": "Jack Clark's weekly rounds up semi-autonomous AI research systems, a Google model trained on cells, and an essay on loving an AI."
+    },
     {
       "title": "MiniMax Sparse Attention 2 keeps very long context cheap on ordinary hardware",
       "url": "https://huggingface.co/papers/2612.07395",
@@ -360,69 +423,6 @@
       "category": "industry",
       "published": "2026-12-04",
       "summary": "Customer story: Sierra built an internal AI platform on Codex that finds answers, preps meetings and ships code, cutting months of work to days."
-    },
-    {
-      "title": "Alibaba's open Qwen model runs tasks for $0.55, about 6x cheaper than before",
-      "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
-      "category": "chinese_ai",
-      "published": "2026-12-04",
-      "summary": "Qwen4-35B-A3B is open weight and runs a task for about $0.55, roughly six times cheaper than the previous Qwen generation."
-    },
-    {
-      "title": "Qwen3.8-27B becomes Hugging Face's most-liked model",
-      "url": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/",
-      "category": "chinese_ai",
-      "published": "2026-12-04",
-      "summary": "Three of the hub's five most-liked models now come from Chinese labs, with Alibaba's Qwen3.8-27B in first place, per Hugging Face's fall report."
-    },
-    {
-      "title": "Black Forest Labs ships FLUX 3.1 Image: 3-second 1-megapixel edits from $0.015",
-      "url": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
-      "category": "ai_models",
-      "published": "2026-12-04",
-      "summary": "BFL says the model generates or edits a 1-megapixel image in three seconds, up to 16 megapixels in under 15, with masks and consistent people."
-    },
-    {
-      "title": "Hugging Face adds OCI container hosting beside models, with chunk-level dedup",
-      "url": "https://huggingface.co/docs/hub/containers",
-      "category": "platforms_integration",
-      "published": "2026-12-04",
-      "summary": "Docker and OCI images now live under the same org token and storage as weights and datasets, and only changed chunks upload on each push."
-    },
-    {
-      "title": "Anthropic's Kaplan: pretraining loss is a good research tool, a poor legal limit",
-      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-      "category": "anthropic",
-      "published": "2026-12-04",
-      "summary": "Anthropic publishes its own loss curve and argues a compute cap misses what RL adds, while pushing labs toward the riskier path of scaling RL."
-    },
-    {
-      "title": "EU and eight majors launch chip and industrial AI push to catch the US and China",
-      "url": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/",
-      "category": "policy",
-      "published": "2026-12-04",
-      "summary": "At the Paris Tech Creators Summit the EU, ASML, SAP, Siemens and Mistral announced eight chip and AI projects, eyeing first chip designs by 2028."
-    },
-    {
-      "title": "Google pushes sites to post-quantum crypto by March 2027 or face Chrome warnings",
-      "url": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/",
-      "category": "policy",
-      "published": "2026-12-04",
-      "summary": "From 15 March 2027 Chrome stops trusting certificate chains with ECDSA P-256 roots, showing a full-page warning on sites that don't upgrade."
-    },
-    {
-      "title": "OpenAI gives California agencies ChatGPT Enterprise with no per-user platform fee",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "category": "policy",
-      "published": "2026-12-04",
-      "summary": "Eligible California state and local agencies get ChatGPT Enterprise with no monthly platform fee per user and 50 percent off usage."
-    },
-    {
-      "title": "Bill Gates warns AI cyberattacks will hit banks and hospitals before AI defences",
-      "url": "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/",
-      "category": "industry",
-      "published": "2026-12-04",
-      "summary": "Gates says AI-written code will replace insecure human code within five to six years, but the dangerous gap comes first."
     }
   ],
   "tldrs": {
@@ -473,27 +473,27 @@
       ]
     },
     "morning": {
-      "at": "2026-12-07T08:15:00+08:00",
+      "at": "2026-12-08T08:16:00+08:00",
       "points": [
         {
-          "text": "No new models from the big labs this weekend; the work moved to agent plumbing.",
-          "url": "https://www.modular.com/blog/announcing-modular-research"
+          "text": "Cohere released two open-weight speech recognition models and says they top the open benchmarks.",
+          "url": "https://cohere.com/blog/transcribe-2"
         },
         {
-          "text": "DeepSeek's harness can now run on a remote machine and pick a session back up after a restart.",
-          "url": "https://github.com/DeepSeek-ai/deepseek-harness/releases"
+          "text": "Hugging Face showed how to train small adapters that make open models work better inside agent tools.",
+          "url": "https://huggingface.co/blog/harness-adapters-for-all"
         },
         {
-          "text": "NVIDIA showed that doing easy steps on a small local model and paying for the cloud only on hard steps is up to 62 percent cheaper.",
-          "url": "https://research.nvidia.com/publication/2026-12_edgewise-bringing-long-horizon-agents-edge-selective-cloud-delegation"
+          "text": "Anthropic's CEO says an investor made mafia-style threats against the company over a state AI safety bill.",
+          "url": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/"
         },
         {
-          "text": "Hugging Face's CTO argued that some safety talk mostly protects the big labs from competition.",
-          "url": "https://x.com/julien_c/status/2129267885013115297"
+          "text": "The man behind the Burj Khalifa now uses AI agents to screen job interviews and check construction costs.",
+          "url": "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/"
         },
         {
-          "text": "Hermes picked up a paid plugin marketplace with 4,200 or more tools at zero markup.",
-          "url": "https://x.com/Teknium/status/2129031467196162389"
+          "text": "US firms blamed AI for nearly 21,000 planned layoffs in November, but HR teams admit they overstate that number.",
+          "url": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/"
         }
       ]
     }
