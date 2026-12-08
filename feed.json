@@ -1,9 +1,44 @@
 {
-  "updated_at": "2026-12-08T08:16:00+08:00",
+  "updated_at": "2026-12-08T13:15:00+08:00",
   "source": "hermes-ai-reporter",
   "article_count": 60,
-  "tldr": "Cohere released two open-weight speech recognition models and says they top the open benchmarks. Hugging Face showed how to train small adapters that make open models work better inside agent tools. Anthropic's CEO says an investor made mafia-style threats against the company over a state AI safety bill. The man behind the Burj Khalifa now uses AI agents to screen job interviews and check construction costs. US firms blamed AI for nearly 21,000 planned layoffs in November, but HR teams admit they overstate that number.",
+  "tldr": "GitHub gave everyone Copilot Fusion, which picks its own model per turn and lands first on a coding benchmark at about a third of Claude Code's cost. Google published usage numbers for Gemini 4 Hydrogen and Neon, saying agent jobs run 50 to 80 percent cheaper than rivals. Anthropic published how it measures model progress and restated five safety promises it says it will keep. A community member launched a 24-hour AI radio station built around Hermes, and Teknium is a fan. Reef conservationists with little money and no coding background are building their own tools with AI agents.",
   "articles": [
+    {
+      "title": "Google: Gemini 4 Neon runs agent tasks 50 to 80 percent cheaper",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud",
+      "category": "ai_models",
+      "published": "2026-12-08",
+      "summary": "Enterprise adoption numbers for Gemini 4 Hydrogen and Neon, with tools on 75 to 80 percent of requests and Neon at 50-80 percent lower cost per task."
+    },
+    {
+      "title": "Community member ships Hermes Radio, a 24-hour AI-made station",
+      "url": "https://x.com/Teknium/status/2130146411933237523",
+      "category": "hermes_nous",
+      "published": "2026-12-08",
+      "summary": "Teknium shouts out @Sahil_SS9's hermesagentradio.com, a live open-source radio station run entirely by AI. A cheap template for a public agent project."
+    },
+    {
+      "title": "GitHub Copilot Fusion goes GA, picks its own model per turn",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "category": "agents_tooling",
+      "published": "2026-12-07",
+      "summary": "Live on all Copilot plans: single, cascade and critique patterns, first on the Coding Agent Index at about a third of Opus 5.5 cost per task."
+    },
+    {
+      "title": "Claude Agent SDK v0.3.339 adds askWhenAutoModeCannotCheck",
+      "url": "https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.339",
+      "category": "anthropic",
+      "published": "2026-12-07",
+      "summary": "TypeScript SDK reaches Claude Code 2.1.339 parity: blocked auto-mode checks now route to canUseTool, and partly streamed replies survive a dropped connection."
+    },
+    {
+      "title": "Dario Amodei restates five safety commitments for frontier training",
+      "url": "https://x.com/DarioAmodei/status/2129813875638100084",
+      "category": "policy",
+      "published": "2026-12-07",
+      "summary": "Internal risk assessments, mandatory audits, embedded evaluators, a waiting period on self-improvement, and safety-blocking-based pacing."
+    },
     {
       "title": "Nous pitches Hermes Agent as the agent you run on your own terms",
       "url": "https://x.com/NousResearch/status/2130022577032790216",
@@ -101,6 +136,13 @@
       "category": "ai_research",
       "published": "2026-12-07",
       "summary": "An unattributed, machine-checkable Lean development asserting one of algebraic geometry's oldest open results, posted to an IAS page."
+    },
+    {
+      "title": "Field scientists with no coding background are vibecoding their own tools",
+      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "category": "agents_tooling",
+      "published": "2026-12-06",
+      "summary": "A report from Reef Futures: underfunded conservationists with little power and no engineers are using AI agents to build the software they need."
     },
     {
       "title": "Build a fully local family medical companion on a Mac with Google MedGemma 2",
@@ -206,6 +248,20 @@
       "category": "industry",
       "published": "2026-12-06",
       "summary": "Max Spero admits his own detector got mixed human-AI writing right only 65% of the time, the case most people actually produce."
+    },
+    {
+      "title": "Anthropic publishes its pretraining loss trend and what it misses",
+      "url": "https://x.com/AnthropicAI/status/2128932614069444731",
+      "category": "ai_research",
+      "published": "2026-12-05",
+      "summary": "CSO Jared Kaplan shares Anthropic's loss curve plus an essay on the strengths and blind spots of loss as a yardstick for pacing the frontier."
+    },
+    {
+      "title": "Garry Tan: $0 to $80M annualized in 7 months with a fleet of agents",
+      "url": "https://x.com/garrytan/status/2128996104624832709",
+      "category": "industry",
+      "published": "2026-12-05",
+      "summary": "Three cofounders and a fleet of agents, framed as the start of 'agentmaxxing' as a path to scale without headcount."
     },
     {
       "title": "Hugging Face CTO: some safety narratives conveniently protect the AI duopoly",
@@ -367,87 +423,31 @@
       "category": "anthropic",
       "published": "2026-12-04",
       "summary": "An internal Claude research model found a bounded operator on Hilbert space with no closed invariant subspace; the paper and its Lean proof are public."
-    },
-    {
-      "title": "Brazil orders Google to remove 14 channels run by fake AI doctors",
-      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
-      "category": "policy",
-      "published": "2026-12-04",
-      "summary": "A São Paulo judge ordered Google to close 14 YouTube channels where invented physicians pitched cures to older viewers."
-    },
-    {
-      "title": "RoMA: a vision-language model as a universal robot policy",
-      "url": "https://huggingface.co/papers/2611.41797",
-      "category": "ai_research",
-      "published": "2026-12-04",
-      "summary": "Paper treats a VLM as the robot policy and scales environments instead of collecting robot demos."
-    },
-    {
-      "title": "CellGemma helped find a drug combo that cleared resistant thyroid cancer in the lab",
-      "url": "https://x.com/ClementDelangue/status/2128652976600351005",
-      "category": "ai_research",
-      "published": "2026-12-04",
-      "summary": "Google's open-weights model ran over 1 million simulations on a single GPU, pointing to drugs that let CAR T therapy kill resistant cells."
-    },
-    {
-      "title": "Claude Code 2.1.337: install plugins by repo address, send skills to the background",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
-      "category": "anthropic",
-      "published": "2026-12-04",
-      "summary": "120 changes, 85 of them fixes, including git and owner/repo plugin installs, background skills in every session type, and a fail-closed exit code for headless runs."
-    },
-    {
-      "title": "Dumfries House AI principles signed at Buckingham Palace, and none are binding",
-      "url": "https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai",
-      "category": "policy",
-      "published": "2026-12-04",
-      "summary": "A human-centred framework from a September meeting King Charles convened, backed by DeepMind, Nvidia, OpenAI, Anthropic, Microsoft and Amazon. It prescribes no rules."
-    },
-    {
-      "title": "A superlinear circuit lower bound turns up inside OpenAI's 9/4 matrix paper",
-      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
-      "category": "ai_research",
-      "published": "2026-12-04",
-      "summary": "Researchers say the AI-written paper quietly proves a bound sought since the 1970s. It is claimed, not yet independently checked."
-    },
-    {
-      "title": "Three-person AI startup hits $80M run rate on a fleet of agents",
-      "url": "https://x.com/arasakik/status/2128980687449702489",
-      "category": "industry",
-      "published": "2026-12-04",
-      "summary": "Kenshi says heyyyy went from $0 to an $80M run rate in seven months, profitable, with 3 people and agent departments instead of contractors."
-    },
-    {
-      "title": "Sierra completes three months of work in two days with Codex",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "category": "industry",
-      "published": "2026-12-04",
-      "summary": "Customer story: Sierra built an internal AI platform on Codex that finds answers, preps meetings and ships code, cutting months of work to days."
     }
   ],
   "tldrs": {
     "midday": {
-      "at": "2026-12-07T13:15:00+08:00",
+      "at": "2026-12-08T13:15:00+08:00",
       "points": [
         {
-          "text": "Dario Amodei says Anthropic will not pause AI work unilaterally, and only a global deal including China is worth trying.",
-          "url": "https://x.com/DarioAmodei/status/2129780817027379486"
+          "text": "GitHub gave everyone Copilot Fusion, which picks its own model per turn and lands first on a coding benchmark at about a third of Claude Code's cost.",
+          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
         },
         {
-          "text": "A proof with no named author, written in a language computers can check, claims to settle a long-open algebra problem.",
-          "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html"
+          "text": "Google published usage numbers for Gemini 4 Hydrogen and Neon, saying agent jobs run 50 to 80 percent cheaper than rivals.",
+          "url": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud"
         },
         {
-          "text": "The NSA is weighing new limits on AI-assisted code-breaking research.",
-          "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
+          "text": "Anthropic published how it measures model progress and restated five safety promises it says it will keep.",
+          "url": "https://x.com/DarioAmodei/status/2129813875638100084"
         },
         {
-          "text": "A widely shared report says Claude Code now writes and files its own bug reports, charged to your usage.",
-          "url": "https://twitter.com/game00dev/status/2129709935953076495"
+          "text": "A community member launched a 24-hour AI radio station built around Hermes, and Teknium is a fan.",
+          "url": "https://x.com/Teknium/status/2130146411933237523"
         },
         {
-          "text": "Alibaba's Qwen4 open model runs quantized on a single GPU with a million-token context.",
-          "url": "https://x.com/Alibaba_Qwen/status/2128672205282435077"
+          "text": "Reef conservationists with little money and no coding background are building their own tools with AI agents.",
+          "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/"
         }
       ]
     },
