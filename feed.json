@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-09T08:15:00+08:00",
+  "updated_at": "2026-12-09T13:25:00+08:00",
   "source": "hermes-ai-reporter",
   "article_count": 60,
-  "tldr": "Nous Research shipped version 1.0 of its Hermes agent, with a new desktop app and cheaper API use. Google released an image model called Nano Banana 3 that splits pictures into editable layers. Anthropic now blocks Claude from being used to break encryption, after its models found a weakness in widely used encryption. Claude also found a possible new dwarf planet hidden in old telescope photos. OpenRouter's year in numbers shows agents now send most of the traffic, and the average price of a token fell 84 percent.",
+  "tldr": "Anthropic now blocks Claude from working on ways to break encryption, and admits the rule may also catch some maths research. A Michigan cryptography professor warns that cutting researchers off from AI tools could hollow out the field. Microsoft asked Congress to pass an AI safety law by the middle of 2027, and set out five concrete steps. Anthropic also launched a way for AI agents to get their own short-lived logins instead of sharing one key. OpenAI gave its ChatGPT Dots their own email addresses, and the EU moved closer to permanent scanning of private messages.",
   "articles": [
     {
       "title": "Nous Research ships Hermes Agent 1.0.0 with a redesigned desktop app",
@@ -24,6 +24,41 @@
       "category": "policy",
       "published": "2026-12-09",
       "summary": "He welcomes the shift to a 10^25 compute threshold and a revenue test, and expects serious Congressional movement starting next month."
+    },
+    {
+      "title": "Anthropic bans using Claude to break cryptography, and says false positives are expected",
+      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "category": "anthropic",
+      "published": "2026-12-08",
+      "summary": "Usage Policy now bars novel methods to break deployed crypto, live on Opus 5.5 and Fable 5.2; Anthropic says it may block some number theory work."
+    },
+    {
+      "title": "Cryptographer warns restrictions on AI could end public crypto research",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "category": "policy",
+      "published": "2026-12-08",
+      "summary": "Michigan's Paul Grubbs argues the new LLM bans would starve academic cryptanalysis and hand the NSA the Crypto War without a shot."
+    },
+    {
+      "title": "Microsoft asks Congress for an AI safety law by mid 2027",
+      "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "category": "policy",
+      "published": "2026-12-08",
+      "summary": "Brad Smith proposes legal limits on the most dangerous capabilities, government model evals before release, and cloud KYC to catch misuse."
+    },
+    {
+      "title": "Anthropic's Workload Authorization Grant gives each agent its own login",
+      "url": "https://claude.com/resources/articles/workload-authorization-grant",
+      "category": "agents_tooling",
+      "published": "2026-12-08",
+      "summary": "An open OAuth-based standard, co-authored with Okta, OpenAI and Ping, lets agents call MCP servers under their own identity with no shared keys."
+    },
+    {
+      "title": "ChatGPT Dots get their own dotmail.com email addresses",
+      "url": "https://www.macrumors.com/2026/12/08/chatgpt-dots-email-addresses/",
+      "category": "platforms_integration",
+      "published": "2026-12-08",
+      "summary": "You can email a Dot a task or CC it on a thread without connecting your inbox; Pro, Business and Enterprise first, Plus coming."
     },
     {
       "title": "Google launches Nano Banana 3, an image model that edits in layers",
@@ -157,6 +192,13 @@
       "category": "hermes_nous",
       "published": "2026-12-08",
       "summary": "Teknium shouts out @Sahil_SS9's hermesagentradio.com, a live open-source radio station run entirely by AI. A cheap template for a public agent project."
+    },
+    {
+      "title": "EU edges toward permanent Chat Control, with device-side scanning still open",
+      "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+      "category": "policy",
+      "published": "2026-12-07",
+      "summary": "A leaked deal would let an administrative authority order scanning of everyone's messages without a court order, client-side scans included."
     },
     {
       "title": "GitHub Copilot Fusion goes GA, picks its own model per turn",
@@ -381,73 +423,31 @@
       "category": "ai_research",
       "published": "2026-12-06",
       "summary": "DR Tulu 2 has 4 billion parameters, won 9 of 10 tests against larger open agents and finished just behind Qwen3.5-397B."
-    },
-    {
-      "title": "Stanford moved internal knowledge between 12 models without retraining them",
-      "url": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/",
-      "category": "ai_research",
-      "published": "2026-12-06",
-      "summary": "A simple transform let one model use another's lookup keys and recover stored facts, hinting models build a shared map of the world."
-    },
-    {
-      "title": "Pangram's CEO says people trust AI detectors more than they should",
-      "url": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/",
-      "category": "industry",
-      "published": "2026-12-06",
-      "summary": "Max Spero admits his own detector got mixed human-AI writing right only 65% of the time, the case most people actually produce."
-    },
-    {
-      "title": "Anthropic publishes its pretraining loss trend and what it misses",
-      "url": "https://x.com/AnthropicAI/status/2128932614069444731",
-      "category": "ai_research",
-      "published": "2026-12-05",
-      "summary": "CSO Jared Kaplan shares Anthropic's loss curve plus an essay on the strengths and blind spots of loss as a yardstick for pacing the frontier."
-    },
-    {
-      "title": "Garry Tan: $0 to $80M annualized in 7 months with a fleet of agents",
-      "url": "https://x.com/garrytan/status/2128996104624832709",
-      "category": "industry",
-      "published": "2026-12-05",
-      "summary": "Three cofounders and a fleet of agents, framed as the start of 'agentmaxxing' as a path to scale without headcount."
-    },
-    {
-      "title": "Hugging Face CTO: some safety narratives conveniently protect the AI duopoly",
-      "url": "https://x.com/julien_c/status/2129267885013115297",
-      "category": "policy",
-      "published": "2026-12-05",
-      "summary": "Julien Chaumond says to be wary of safety arguments that happen to reinforce the position of the two biggest labs."
-    },
-    {
-      "title": "Hermes Agent marketplace adds treg: 4,200+ tools at 0 percent markup",
-      "url": "https://x.com/Teknium/status/2129031467196162389",
-      "category": "hermes_nous",
-      "published": "2026-12-05",
-      "summary": "Install with 'hermes plugins install treg'. Covers people, X, SEO, email and ads data, charged per call at cost."
     }
   ],
   "tldrs": {
     "midday": {
-      "at": "2026-12-08T13:15:00+08:00",
+      "at": "2026-12-09T13:25:00+08:00",
       "points": [
         {
-          "text": "GitHub gave everyone Copilot Fusion, which picks its own model per turn and lands first on a coding benchmark at about a third of Claude Code's cost.",
-          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+          "text": "Anthropic now blocks Claude from working on ways to break encryption, and admits the rule may also catch some maths research.",
+          "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
         },
         {
-          "text": "Google published usage numbers for Gemini 4 Hydrogen and Neon, saying agent jobs run 50 to 80 percent cheaper than rivals.",
-          "url": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud"
+          "text": "A Michigan cryptography professor warns that cutting researchers off from AI tools could hollow out the field.",
+          "url": "https://web.eecs.umich.edu/~paulgrub/essay.html"
         },
         {
-          "text": "Anthropic published how it measures model progress and restated five safety promises it says it will keep.",
-          "url": "https://x.com/DarioAmodei/status/2129813875638100084"
+          "text": "Microsoft asked Congress to pass an AI safety law by the middle of 2027, and set out five concrete steps.",
+          "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
         },
         {
-          "text": "A community member launched a 24-hour AI radio station built around Hermes, and Teknium is a fan.",
-          "url": "https://x.com/Teknium/status/2130146411933237523"
+          "text": "Anthropic also launched a way for AI agents to get their own short-lived logins instead of sharing one key.",
+          "url": "https://claude.com/resources/articles/workload-authorization-grant"
         },
         {
-          "text": "Reef conservationists with little money and no coding background are building their own tools with AI agents.",
-          "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/"
+          "text": "OpenAI gave its ChatGPT Dots their own email addresses, and the EU moved closer to permanent scanning of private messages.",
+          "url": "https://www.macrumors.com/2026/12/08/chatgpt-dots-email-addresses/"
         }
       ]
     },
