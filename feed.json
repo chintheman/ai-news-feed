@@ -1,9 +1,23 @@
 {
-  "updated_at": "2026-12-09T13:25:00+08:00",
+  "updated_at": "2026-12-09T21:15:00+08:00",
   "source": "hermes-ai-reporter",
   "article_count": 60,
-  "tldr": "Anthropic now blocks Claude from working on ways to break encryption, and admits the rule may also catch some maths research. A Michigan cryptography professor warns that cutting researchers off from AI tools could hollow out the field. Microsoft asked Congress to pass an AI safety law by the middle of 2027, and set out five concrete steps. Anthropic also launched a way for AI agents to get their own short-lived logins instead of sharing one key. OpenAI gave its ChatGPT Dots their own email addresses, and the EU moved closer to permanent scanning of private messages.",
+  "tldr": "Donald Knuth gave his annual Christmas lecture on Claude and the art of computer programming. A security report says companies are still weeks behind AI attackers because nobody clearly owns the fixes. Nvidia, Microsoft, OpenAI and Notion agreed to build shared standards so agents can move between platforms. Google released an early tool that uses formal proofs to check Rust code for bugs. Coders on Hacker News are talking about burnout even as their tools keep getting better.",
   "articles": [
+    {
+      "title": "Report: companies trail AI-driven attackers by weeks on security fixes",
+      "url": "https://the-decoder.com/unclear-ownership-and-superficial-security-checks-leave-companies-weeks-behind-ai-driven-attackers-sacr-finds/",
+      "category": "policy",
+      "published": "2026-12-09",
+      "summary": "SACR traces the gap between AI-found flaws and patched systems to unclear ownership and shallow security checks."
+    },
+    {
+      "title": "Google open-sources Anneal, a Lean 4 verifier for Rust",
+      "url": "https://github.com/google/anneal",
+      "category": "ai_research",
+      "published": "2026-12-09",
+      "summary": "Anneal checks Rust code against a written spec and proof, and prints what is proven, assumed and wrong."
+    },
     {
       "title": "Nous Research ships Hermes Agent 1.0.0 with a redesigned desktop app",
       "url": "https://x.com/NousResearch/status/2130395444509323555",
@@ -24,6 +38,27 @@
       "category": "policy",
       "published": "2026-12-09",
       "summary": "He welcomes the shift to a 10^25 compute threshold and a revenue test, and expects serious Congressional movement starting next month."
+    },
+    {
+      "title": "Donald Knuth gives his Christmas lecture on Claude and programming",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "category": "anthropic",
+      "published": "2026-12-08",
+      "summary": "A write-up of Knuth's annual Christmas Lecture, titled \"Claude and The Art of Computer Programming\"."
+    },
+    {
+      "title": "Carmack asks what drives anti-AI sentiment",
+      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+      "category": "industry",
+      "published": "2026-12-08",
+      "summary": "The id Software founder opened a 200-plus comment thread asking why so many people are opposed to AI."
+    },
+    {
+      "title": "Engineers describe AI-era burnout on Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50808749",
+      "category": "industry",
+      "published": "2026-12-08",
+      "summary": "An Ask HN post on feeling more burnt out than ever, even while excited about agentic coding, drew a long thread."
     },
     {
       "title": "Anthropic bans using Claude to break cryptography, and says false positives are expected",
@@ -192,6 +227,13 @@
       "category": "hermes_nous",
       "published": "2026-12-08",
       "summary": "Teknium shouts out @Sahil_SS9's hermesagentradio.com, a live open-source radio station run entirely by AI. A cheap template for a public agent project."
+    },
+    {
+      "title": "Nvidia, Microsoft, OpenAI and Notion team up on shared agent standards",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "category": "agents_tooling",
+      "published": "2026-12-07",
+      "summary": "The group will adopt and extend MCP, AGENTS.md and Agent Skills so tools and instructions move between agents."
     },
     {
       "title": "EU edges toward permanent Chat Control, with device-side scanning still open",
@@ -381,48 +423,6 @@
       "category": "ai_research",
       "published": "2026-12-06",
       "summary": "The 2016 claim that AI would replace radiologists rested on one former PhD student, and it went around the world anyway."
-    },
-    {
-      "title": "About 10 percent of US Claude chats touched politics on Election Day",
-      "url": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/",
-      "category": "anthropic",
-      "published": "2026-12-06",
-      "summary": "Anthropic's highest-ever US election share. The less news a race got, the more people asked Claude how to vote."
-    },
-    {
-      "title": "Clay Institute calls an AI Riemann proof historic but won't pay until humans understand it",
-      "url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
-      "category": "ai_research",
-      "published": "2026-12-06",
-      "summary": "The $1M prize waits on mathematicians reading the formally verified proof by an Anthropic researcher."
-    },
-    {
-      "title": "Garry Tan: credentials plus an undetectable browser are the real unlock for agents",
-      "url": "https://x.com/garrytan/status/2129643145646547258",
-      "category": "agents_tooling",
-      "published": "2026-12-06",
-      "summary": "He quote-posted Aside's claim that agents get Apple Passwords and 1Password autofill with no setup, calling it the gate opener."
-    },
-    {
-      "title": "NVIDIA EdgeWise: a local model does the easy steps, the cloud only the hard ones",
-      "url": "https://research.nvidia.com/publication/2026-12_edgewise-bringing-long-horizon-agents-edge-selective-cloud-delegation",
-      "category": "ai_research",
-      "published": "2026-12-06",
-      "summary": "A learned policy decides when to delegate a step to a cloud model, cutting cost up to 62 percent on SWE-Rebench."
-    },
-    {
-      "title": "Modular launches a research arm spanning models, agents and inference",
-      "url": "https://www.modular.com/blog/announcing-modular-research",
-      "category": "industry",
-      "published": "2026-12-06",
-      "summary": "The Mojo and MAX company will publish papers and open-source code on agentic software engineering, compilers and kernels."
-    },
-    {
-      "title": "Ai2 trained a research agent on a $17.52 fake internet, and it beat models 100x bigger",
-      "url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
-      "category": "ai_research",
-      "published": "2026-12-06",
-      "summary": "DR Tulu 2 has 4 billion parameters, won 9 of 10 tests against larger open agents and finished just behind Qwen3.5-397B."
     }
   ],
   "tldrs": {
@@ -452,27 +452,27 @@
       ]
     },
     "evening": {
-      "at": "2026-12-08T21:15:00+08:00",
+      "at": "2026-12-09T21:15:00+08:00",
       "points": [
         {
-          "text": "Hugging Face now protects its code hosting with encryption built to survive quantum computers.",
-          "url": "https://huggingface.co/blog/ssh-post-quantum"
+          "text": "Donald Knuth gave his annual Christmas lecture on Claude and the art of computer programming.",
+          "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
         },
         {
-          "text": "Suno will start labelling AI music by how much of it a human made, but won't say how it measures that.",
-          "url": "https://the-decoder.com/suno-wants-to-label-ai-music-by-human-effort-but-wont-explain-how-it-measures-creativity/"
+          "text": "A security report says companies are still weeks behind AI attackers because nobody clearly owns the fixes.",
+          "url": "https://the-decoder.com/unclear-ownership-and-superficial-security-checks-leave-companies-weeks-behind-ai-driven-attackers-sacr-finds/"
         },
         {
-          "text": "A Chinese policy voice says Europe should fear American AI dominance, not Chinese overcapacity.",
-          "url": "https://the-decoder.com/a-chinese-policy-voice-wants-europe-to-see-american-ai-dominance-not-chinese-overcapacity-as-the-real-threat/"
+          "text": "Nvidia, Microsoft, OpenAI and Notion agreed to build shared standards so agents can move between platforms.",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
         },
         {
-          "text": "A claimed proof of the ABC conjecture drew hundreds of comments, the second big maths claim this week.",
-          "url": "https://news.ycombinator.com/item?id=50802204"
+          "text": "Google released an early tool that uses formal proofs to check Rust code for bugs.",
+          "url": "https://github.com/google/anneal"
         },
         {
-          "text": "A new paper says small teams can now afford to train terminal agents, which opens up reward-hacking research.",
-          "url": "https://huggingface.co/papers/2612.04874"
+          "text": "Coders on Hacker News are talking about burnout even as their tools keep getting better.",
+          "url": "https://news.ycombinator.com/item?id=50808749"
         }
       ]
     },
