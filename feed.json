@@ -1,9 +1,37 @@
 {
-  "updated_at": "2026-12-10T14:05:00+08:00",
+  "updated_at": "2026-12-10T21:15:00+08:00",
   "source": "hermes-ai-reporter",
   "article_count": 60,
-  "tldr": "Meta released one brain-reading model that works across five different scanning devices. OpenAI is testing Dots that phone businesses and wait on hold for you. Cloudflare open-sourced a security checker for code that runs on any top AI model. Anthropic's new Explore page lets people browse and copy the artifacts their coworkers made.",
+  "tldr": "Qwen showed off a model that writes images, video, text and sound as a single code file, but it published no weights. Ideogram released open image-editing models that are free to run and rank first at making small precise edits. A draft US law would let the government block releases of open-weight AI models. A new speech model, TranscribePsy2, handles many languages well from phone to GPU. Researchers trained a model directly on other models' weights, a new way to build AI.",
   "articles": [
+    {
+      "title": "Qwen-SVG writes image, video, text and audio as one code file",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "category": "chinese_ai",
+      "published": "2026-12-10",
+      "summary": "Qwen renders pictures, animation, subtitles and speech as a single SVG-style code file. Technical report only, no weights or API yet."
+    },
+    {
+      "title": "Ideogram 4.6 dev ships open image-edit weights you can run",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "category": "ai_models",
+      "published": "2026-12-10",
+      "summary": "9.3B open-weight editor, free to run under $1M revenue, first on Rapidata's multi-step edit leaderboard. Smallest build needs a 24 GB GPU."
+    },
+    {
+      "title": "US draft SAFE AI Act could restrict open-weight releases",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "category": "policy",
+      "published": "2026-12-10",
+      "summary": "Draft bill from Rep. Sara Jacobs that could restrict publication of open-weight AI models. Full text posted as a PDF."
+    },
+    {
+      "title": "QVAC TranscribePsy2 improves multilingual speech recognition",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "category": "ai_models",
+      "published": "2026-12-10",
+      "summary": "Hugging Face release of TranscribePsy2, a multilingual speech model that runs anywhere from a phone to a GPU with better accuracy."
+    },
     {
       "title": "Meta open-sources one brain model for five scanning devices",
       "url": "https://github.com/facebookresearch/universal-brain",
@@ -31,6 +59,13 @@
       "category": "anthropic",
       "published": "2026-12-10",
       "summary": "Anthropic shows pretraining data plants misalignment that post-training rarely removes; filtering the data works better."
+    },
+    {
+      "title": "Theta trains a foundation model directly on neural network weights",
+      "url": "https://weightspacelabs.ai/theta/",
+      "category": "ai_research",
+      "published": "2026-12-09",
+      "summary": "Weight Space Labs' Theta learns from other models' weights instead of raw data, a new route to building a foundation model."
     },
     {
       "title": "Cloudflare rebuilds and open-sources its security-audit skill",
@@ -388,41 +423,6 @@
       "category": "anthropic",
       "published": "2026-12-07",
       "summary": "TypeScript SDK reaches Claude Code 2.1.339 parity: blocked auto-mode checks now route to canUseTool, and partly streamed replies survive a dropped connection."
-    },
-    {
-      "title": "Dario Amodei restates five safety commitments for frontier training",
-      "url": "https://x.com/DarioAmodei/status/2129813875638100084",
-      "category": "policy",
-      "published": "2026-12-07",
-      "summary": "Internal risk assessments, mandatory audits, embedded evaluators, a waiting period on self-improvement, and safety-blocking-based pacing."
-    },
-    {
-      "title": "Nous pitches Hermes Agent as the agent you run on your own terms",
-      "url": "https://x.com/NousResearch/status/2130022577032790216",
-      "category": "hermes_nous",
-      "published": "2026-12-07",
-      "summary": "Nous positions Hermes Agent against walled-garden bots, arguing users want a powerful agent they control and self-host."
-    },
-    {
-      "title": "G42 CEO warns global AI rules will land after the first major incident",
-      "url": "https://the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident/",
-      "category": "policy",
-      "published": "2026-12-07",
-      "summary": "Peng Xiao says nothing can reliably contain autonomous AI systems, so a serious cyber or biotech incident is only a matter of time."
-    },
-    {
-      "title": "Amodei says an investor used mafia-style threats over California AI rules",
-      "url": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/",
-      "category": "anthropic",
-      "published": "2026-12-07",
-      "summary": "Amodei writes that a 2024 investor pushed Anthropic to oppose SB 1047 outright; the company sought a compromise and got hit from both sides."
-    },
-    {
-      "title": "Hugging Face shows how to train harness adapters for open models",
-      "url": "https://huggingface.co/blog/harness-adapters-for-all",
-      "category": "agents_tooling",
-      "published": "2026-12-07",
-      "summary": "A walkthrough of training GRPO adapters that make open-weight models work better inside six agent harnesses, plus task choices and pitfalls."
     }
   ],
   "tldrs": {
@@ -448,27 +448,27 @@
       ]
     },
     "evening": {
-      "at": "2026-12-09T21:15:00+08:00",
+      "at": "2026-12-10T21:15:00+08:00",
       "points": [
         {
-          "text": "Donald Knuth gave his annual Christmas lecture on Claude and the art of computer programming.",
-          "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
+          "text": "Qwen showed off a model that writes images, video, text and sound as a single code file, but it published no weights.",
+          "url": "https://github.com/QwenLM/Qwen-SVG"
         },
         {
-          "text": "A security report says companies are still weeks behind AI attackers because nobody clearly owns the fixes.",
-          "url": "https://the-decoder.com/unclear-ownership-and-superficial-security-checks-leave-companies-weeks-behind-ai-driven-attackers-sacr-finds/"
+          "text": "Ideogram released open image-editing models that are free to run and rank first at making small precise edits.",
+          "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev"
         },
         {
-          "text": "Nvidia, Microsoft, OpenAI and Notion agreed to build shared standards so agents can move between platforms.",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+          "text": "A draft US law would let the government block releases of open-weight AI models.",
+          "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf"
         },
         {
-          "text": "Google released an early tool that uses formal proofs to check Rust code for bugs.",
-          "url": "https://github.com/google/anneal"
+          "text": "A new speech model, TranscribePsy2, handles many languages well from phone to GPU.",
+          "url": "https://huggingface.co/blog/qvac/transcribepsy2"
         },
         {
-          "text": "Coders on Hacker News are talking about burnout even as their tools keep getting better.",
-          "url": "https://news.ycombinator.com/item?id=50808749"
+          "text": "Researchers trained a model directly on other models' weights, a new way to build AI.",
+          "url": "https://weightspacelabs.ai/theta/"
         }
       ]
     },
