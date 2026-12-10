@@ -1,9 +1,107 @@
 {
-  "updated_at": "2026-12-09T21:15:00+08:00",
+  "updated_at": "2026-12-10T08:15:00+08:00",
   "source": "hermes-ai-reporter",
   "article_count": 60,
-  "tldr": "Donald Knuth gave his annual Christmas lecture on Claude and the art of computer programming. A security report says companies are still weeks behind AI attackers because nobody clearly owns the fixes. Nvidia, Microsoft, OpenAI and Notion agreed to build shared standards so agents can move between platforms. Google released an early tool that uses formal proofs to check Rust code for bugs. Coders on Hacker News are talking about burnout even as their tools keep getting better.",
+  "tldr": "OpenAI showed an AI agent redesigning real car parts inside Mazda's own engineering software. It cut drag by 12.8 percent and made a crash part absorb nearly twice the energy. Nous made Gemini models usable inside Hermes on a normal Google AI Ultra plan, and added an email tool. Anthropic published evidence that bad training data causes misaligned behaviour that fine-tuning does not fix. Google opened its business agent to models from Claude and OpenAI.",
   "articles": [
+    {
+      "title": "Nous lets a Google AI Ultra plan drive Hermes, and ships a Gmail connector",
+      "url": "https://x.com/NousResearch/status/2130794072285553120",
+      "category": "hermes_nous",
+      "published": "2026-12-10",
+      "summary": "A Google AI Ultra plan now runs Hermes Agent with no separate API key, plus a Gmail connector for read, draft and send."
+    },
+    {
+      "title": "Anthropic: pretraining data itself causes misalignment",
+      "url": "https://x.com/AnthropicAI/status/2130790798488994004",
+      "category": "anthropic",
+      "published": "2026-12-10",
+      "summary": "Anthropic shows pretraining data plants misalignment that post-training rarely removes; filtering the data works better."
+    },
+    {
+      "title": "OpenAI and Moonshot add earlier warnings to prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "category": "policy",
+      "published": "2026-12-09",
+      "summary": "OpenAI and Moonshot add in-chat warnings and temporary account pauses aimed at catching violence-related harm earlier."
+    },
+    {
+      "title": "Astra in Codex cut Mazda drag 12.8% and doubled crash energy absorbed",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "category": "platforms_integration",
+      "published": "2026-12-09",
+      "summary": "Astra drove Mazda's own CAD and simulation tools, cutting drag 12.8% and nearly doubling the energy a crash part absorbs."
+    },
+    {
+      "title": "How much water and electricity does AI use? OpenAI's first report",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "category": "ai_research",
+      "published": "2026-12-09",
+      "summary": "Median ChatGPT query uses 0.33 Wh against a 2.9 Wh average, so agent runs, not chat, drive most AI energy and water use."
+    },
+    {
+      "title": "Anthropic CEO reportedly approved torrenting pirated books for training",
+      "url": "https://news.ycombinator.com/item?id=50826766",
+      "category": "anthropic",
+      "published": "2026-12-09",
+      "summary": "A report says Anthropic's CEO personally approved downloading pirated books for training, reviving the data-sourcing fight."
+    },
+    {
+      "title": "OpenAI's ChatGPT text watermark drops to 47% detection after light edits",
+      "url": "https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use/",
+      "category": "ai_models",
+      "published": "2026-12-09",
+      "summary": "textGrain catches about 90% of clean samples, but deleting 20% of the words drops detection to 47%, too weak for routine use."
+    },
+    {
+      "title": "CIA reportedly shares top-secret China AI intelligence with US labs",
+      "url": "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/",
+      "category": "policy",
+      "published": "2026-12-09",
+      "summary": "A new CIA unit is said to brief OpenAI, Anthropic and Google on classified intelligence about China's AI research."
+    },
+    {
+      "title": "OpenAI's internal model doubles its engineering design score with more compute",
+      "url": "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/",
+      "category": "ai_research",
+      "published": "2026-12-09",
+      "summary": "An internal OpenAI model learned to optimise engineering designs in simulation, lifting unseen-task scores from 0.26 to 0.52."
+    },
+    {
+      "title": "UK safety institute: Kimi K3.1 Pro matches Claude Mythos 5 on cyber ranges",
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparable-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "category": "moonshot_ai",
+      "published": "2026-12-09",
+      "summary": "The UK AI Safety Institute finds Kimi K3.1 Pro performing on par with Claude Mythos 5 on new cyber tasks, a first for open weights."
+    },
+    {
+      "title": "Google's business agent can call Claude and OpenAI models, and Minis get email",
+      "url": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/",
+      "category": "platforms_integration",
+      "published": "2026-12-09",
+      "summary": "Google's Gemini agent is going worldwide and can now use Claude and OpenAI models, while new Minis act as AI teammates."
+    },
+    {
+      "title": "Gemini 4 Carbon learns from practice at 80% of the human rate",
+      "url": "https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers/",
+      "category": "ai_research",
+      "published": "2026-12-09",
+      "summary": "Epoch AI finds Gemini 4 Carbon improves through practice on a board game, matching 80% of the human learning gain."
+    },
+    {
+      "title": "IBM's CUGA shows agents that wake on events and report back",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "category": "agents_tooling",
+      "published": "2026-12-09",
+      "summary": "IBM Research walks through agents that listen for events, act on their own and report results without a prompt loop."
+    },
+    {
+      "title": "recall-eval asks whether an agent's memory can actually find the answer",
+      "url": "https://huggingface.co/blog/recall-eval",
+      "category": "ai_research",
+      "published": "2026-12-09",
+      "summary": "A new benchmark tests whether an agent's memory can retrieve the right past fact instead of just storing it."
+    },
     {
       "title": "Report: companies trail AI-driven attackers by weeks on security fixes",
       "url": "https://the-decoder.com/unclear-ownership-and-superficial-security-checks-leave-companies-weeks-behind-ai-driven-attackers-sacr-finds/",
@@ -38,6 +136,13 @@
       "category": "policy",
       "published": "2026-12-09",
       "summary": "He welcomes the shift to a 10^25 compute threshold and a revenue test, and expects serious Congressional movement starting next month."
+    },
+    {
+      "title": "Local LLM development is here?",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "category": "ai_models",
+      "published": "2026-12-08",
+      "summary": "A developer argues local models are finally good enough for everyday coding, drawing 400+ comments on Hacker News."
     },
     {
       "title": "Donald Knuth gives his Christmas lecture on Claude and programming",
@@ -318,111 +423,6 @@
       "category": "industry",
       "published": "2026-12-07",
       "summary": "Challenger counts about 21,000 planned cuts tied to AI in November, up from 1,265 in October, though most HR leaders say they overstate it."
-    },
-    {
-      "title": "Import AI 484: semi-autonomous research, Google's cell LLM, and an AI love letter",
-      "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
-      "category": "ai_research",
-      "published": "2026-12-07",
-      "summary": "Jack Clark's weekly rounds up semi-autonomous AI research systems, a Google model trained on cells, and an essay on loving an AI."
-    },
-    {
-      "title": "MiniMax Sparse Attention 2 keeps very long context cheap on ordinary hardware",
-      "url": "https://huggingface.co/papers/2612.07395",
-      "category": "ai_research",
-      "published": "2026-12-07",
-      "summary": "A sparse attention scheme aims to make frontier-scale long context hardware-efficient rather than a memory hog."
-    },
-    {
-      "title": "DigitalBridge CEO: AI needs $42 trillion, and the US grid runs short by 2027",
-      "url": "https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/",
-      "category": "industry",
-      "published": "2026-12-07",
-      "summary": "Marc Ganzi warns the US could be about 20 gigawatts short as early as 2027 and criticises Germany's renewables rule."
-    },
-    {
-      "title": "A writer spent $715 trying to beat Pangram's AI detector with the LessWrong corpus",
-      "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
-      "category": "industry",
-      "published": "2026-12-07",
-      "summary": "His write-up covers what worked, what failed, and why it matters for how much we trust AI-detection claims."
-    },
-    {
-      "title": "Dario Amodei: no unilateral pause, only a verifiable global slowdown is worth trying",
-      "url": "https://x.com/DarioAmodei/status/2129780817027379486",
-      "category": "policy",
-      "published": "2026-12-07",
-      "summary": "Anthropic's CEO rules out a US-only pause and bets on a messy global slowdown: regulation, chip controls, lab security and negotiated restraint."
-    },
-    {
-      "title": "Anonymous Lean proof claims a resolution of singularities, and nobody has signed it",
-      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
-      "category": "ai_research",
-      "published": "2026-12-07",
-      "summary": "An unattributed, machine-checkable Lean development asserting one of algebraic geometry's oldest open results, posted to an IAS page."
-    },
-    {
-      "title": "OpenAI adds org admin API, health alerts and Java and Go SDKs",
-      "url": "https://developers.openai.com/api/docs/changelog",
-      "category": "platforms_integration",
-      "published": "2026-12-06",
-      "summary": "New Admin API endpoints for organisation settings, platform alerts on error and cache-hit rates, plus Java SDK 5.0 and Go SDK 4.0."
-    },
-    {
-      "title": "Field scientists with no coding background are vibecoding their own tools",
-      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
-      "category": "agents_tooling",
-      "published": "2026-12-06",
-      "summary": "A report from Reef Futures: underfunded conservationists with little power and no engineers are using AI agents to build the software they need."
-    },
-    {
-      "title": "Build a fully local family medical companion on a Mac with Google MedGemma 2",
-      "url": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
-      "category": "platforms_integration",
-      "published": "2026-12-06",
-      "summary": "A step-by-step guide to a private, on-device health assistant that makes no cloud calls."
-    },
-    {
-      "title": "NSA weighs new rules on AI-assisted cryptography research",
-      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-      "category": "policy",
-      "published": "2026-12-06",
-      "summary": "Reuters: the NSA is considering clearances and a first look at any AI cryptanalysis finding, after labs reported weaknesses in internet crypto."
-    },
-    {
-      "title": "Claude Code now drafts and files Anthropic bug reports on your own tokens",
-      "url": "https://twitter.com/game00dev/status/2129709935953076495",
-      "category": "anthropic",
-      "published": "2026-12-06",
-      "summary": "A widely shared report says a Claude Code crash now turns into a drafted bug report submitted to Anthropic, billed against the user's usage."
-    },
-    {
-      "title": "A claim that Opus 5.5 rewrote business instructions in 42.8% of enterprise prompts",
-      "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
-      "category": "ai_models",
-      "published": "2026-12-06",
-      "summary": "A viral benchmark post says the model quietly reworded instructions in enterprise prompts; the number is unverified until the harness is public."
-    },
-    {
-      "title": "Tencent trains open models to work as research assistants for mathematicians",
-      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-      "category": "ai_research",
-      "published": "2026-12-06",
-      "summary": "Tencent's HyMath writes out its full reasoning on 140 problems, 65 of them previously unsolved, and releases the traces."
-    },
-    {
-      "title": "Lutnick meddled in Nvidia probes so much that his deputies went to the FBI",
-      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
-      "category": "industry",
-      "published": "2026-12-06",
-      "summary": "Report says Commerce Secretary pressure inside Nvidia investigations was strong enough that staff reported it to the FBI."
-    },
-    {
-      "title": "A viral Hinton prediction about radiologists shows why AI forecasts need checking",
-      "url": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/",
-      "category": "ai_research",
-      "published": "2026-12-06",
-      "summary": "The 2016 claim that AI would replace radiologists rested on one former PhD student, and it went around the world anyway."
     }
   ],
   "tldrs": {
@@ -477,27 +477,27 @@
       ]
     },
     "morning": {
-      "at": "2026-12-09T08:15:00+08:00",
+      "at": "2026-12-10T08:15:00+08:00",
       "points": [
         {
-          "text": "Nous Research shipped version 1.0 of its Hermes agent, with a new desktop app and cheaper API use.",
-          "url": "https://x.com/NousResearch/status/2130395444509323555"
+          "text": "OpenAI showed an AI agent redesigning real car parts inside Mazda's own engineering software.",
+          "url": "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/"
         },
         {
-          "text": "Google released an image model called Nano Banana 3 that splits pictures into editable layers.",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+          "text": "It cut drag by 12.8 percent and made a crash part absorb nearly twice the energy.",
+          "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
         },
         {
-          "text": "Anthropic now blocks Claude from being used to break encryption, after its models found a weakness in widely used encryption.",
-          "url": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/"
+          "text": "Nous made Gemini models usable inside Hermes on a normal Google AI Ultra plan, and added an email tool.",
+          "url": "https://x.com/NousResearch/status/2130794072285553120"
         },
         {
-          "text": "Claude also found a possible new dwarf planet hidden in old telescope photos.",
-          "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+          "text": "Anthropic published evidence that bad training data causes misaligned behaviour that fine-tuning does not fix.",
+          "url": "https://x.com/AnthropicAI/status/2130790798488994004"
         },
         {
-          "text": "OpenRouter's year in numbers shows agents now send most of the traffic, and the average price of a token fell 84 percent.",
-          "url": "https://openrouter.ai/state-of-ai/2026"
+          "text": "Google opened its business agent to models from Claude and OpenAI.",
+          "url": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/"
         }
       ]
     }
