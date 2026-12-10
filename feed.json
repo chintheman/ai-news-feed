@@ -1,9 +1,23 @@
 {
-  "updated_at": "2026-12-10T08:15:00+08:00",
+  "updated_at": "2026-12-10T14:05:00+08:00",
   "source": "hermes-ai-reporter",
   "article_count": 60,
-  "tldr": "OpenAI showed an AI agent redesigning real car parts inside Mazda's own engineering software. It cut drag by 12.8 percent and made a crash part absorb nearly twice the energy. Nous made Gemini models usable inside Hermes on a normal Google AI Ultra plan, and added an email tool. Anthropic published evidence that bad training data causes misaligned behaviour that fine-tuning does not fix. Google opened its business agent to models from Claude and OpenAI.",
+  "tldr": "Meta released one brain-reading model that works across five different scanning devices. OpenAI is testing Dots that phone businesses and wait on hold for you. Cloudflare open-sourced a security checker for code that runs on any top AI model. Anthropic's new Explore page lets people browse and copy the artifacts their coworkers made.",
   "articles": [
+    {
+      "title": "Meta open-sources one brain model for five scanning devices",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "category": "ai_research",
+      "published": "2026-12-10",
+      "summary": "A single foundation model for EEG, MEG, iEEG, fMRI and fNIRS, instead of a separate model per device."
+    },
+    {
+      "title": "OpenAI tests Dots making outbound phone calls for you",
+      "url": "https://www.businesstimes.com.sg/companies-markets/openai-testing-ability-ai-tool-dots-make-outbound-calls",
+      "category": "platforms_integration",
+      "published": "2026-12-10",
+      "summary": "Small test group only. A Dot always says it is AI, and works through phone menus and long holds for you."
+    },
     {
       "title": "Nous lets a Google AI Ultra plan drive Hermes, and ships a Gmail connector",
       "url": "https://x.com/NousResearch/status/2130794072285553120",
@@ -17,6 +31,20 @@
       "category": "anthropic",
       "published": "2026-12-10",
       "summary": "Anthropic shows pretraining data plants misalignment that post-training rarely removes; filtering the data works better."
+    },
+    {
+      "title": "Cloudflare rebuilds and open-sources its security-audit skill",
+      "url": "https://blog.cloudflare.com/new-security-audit-skill/",
+      "category": "agents_tooling",
+      "published": "2026-12-09",
+      "summary": "Moves orchestration from prompts into code. Caught 7 of 10 real bugs in a blind test; about $19 a repo to run."
+    },
+    {
+      "title": "Anthropic opens Explore so you can borrow and adapt shared artifacts",
+      "url": "https://claude.com/changelog/explore-is-now-in-beta",
+      "category": "anthropic",
+      "published": "2026-12-09",
+      "summary": "Browse artifacts coworkers share, or a public page, then pick Make your own for a private copy to adapt by chat."
     },
     {
       "title": "OpenAI and Moonshot add earlier warnings to prevent violence-related harm",
@@ -395,59 +423,27 @@
       "category": "agents_tooling",
       "published": "2026-12-07",
       "summary": "A walkthrough of training GRPO adapters that make open-weight models work better inside six agent harnesses, plus task choices and pitfalls."
-    },
-    {
-      "title": "Cohere's Transcribe 2 takes the open speech recognition lead",
-      "url": "https://cohere.com/blog/transcribe-2",
-      "category": "ai_models",
-      "published": "2026-12-07",
-      "summary": "Cohere released Transcribe 2 and Transcribe 2 Nano, two open-weight ASR models it says top the open speech recognition benchmarks."
-    },
-    {
-      "title": "Sans AI font turns scraped web text into gibberish for AI bots",
-      "url": "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/",
-      "category": "ai_research",
-      "published": "2026-12-07",
-      "summary": "RMIT's Sans AI font stays readable to people but scrambles text for scrapers via a Chrome extension, though screenshots still leak it."
-    },
-    {
-      "title": "Burj Khalifa builder runs AI agents and warns labs they face lawsuits",
-      "url": "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/",
-      "category": "industry",
-      "published": "2026-12-07",
-      "summary": "Emaar founder Mohamed Alabbar uses agents for job interviews and cost checks, and says labs that cannot control models will be sued."
-    },
-    {
-      "title": "AI blamed for nearly 21,000 November layoffs, and HR admits inflation",
-      "url": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/",
-      "category": "industry",
-      "published": "2026-12-07",
-      "summary": "Challenger counts about 21,000 planned cuts tied to AI in November, up from 1,265 in October, though most HR leaders say they overstate it."
     }
   ],
   "tldrs": {
     "midday": {
-      "at": "2026-12-09T13:25:00+08:00",
+      "at": "2026-12-10T14:05:00+08:00",
       "points": [
         {
-          "text": "Anthropic now blocks Claude from working on ways to break encryption, and admits the rule may also catch some maths research.",
-          "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+          "text": "Meta released one brain-reading model that works across five different scanning devices.",
+          "url": "https://github.com/facebookresearch/universal-brain"
         },
         {
-          "text": "A Michigan cryptography professor warns that cutting researchers off from AI tools could hollow out the field.",
-          "url": "https://web.eecs.umich.edu/~paulgrub/essay.html"
+          "text": "OpenAI is testing Dots that phone businesses and wait on hold for you.",
+          "url": "https://www.businesstimes.com.sg/companies-markets/openai-testing-ability-ai-tool-dots-make-outbound-calls"
         },
         {
-          "text": "Microsoft asked Congress to pass an AI safety law by the middle of 2027, and set out five concrete steps.",
-          "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+          "text": "Cloudflare open-sourced a security checker for code that runs on any top AI model.",
+          "url": "https://blog.cloudflare.com/new-security-audit-skill/"
         },
         {
-          "text": "Anthropic also launched a way for AI agents to get their own short-lived logins instead of sharing one key.",
-          "url": "https://claude.com/resources/articles/workload-authorization-grant"
-        },
-        {
-          "text": "OpenAI gave its ChatGPT Dots their own email addresses, and the EU moved closer to permanent scanning of private messages.",
-          "url": "https://www.macrumors.com/2026/12/08/chatgpt-dots-email-addresses/"
+          "text": "Anthropic's new Explore page lets people browse and copy the artifacts their coworkers made.",
+          "url": "https://claude.com/changelog/explore-is-now-in-beta"
         }
       ]
     },
