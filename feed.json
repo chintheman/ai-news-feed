@@ -1,9 +1,30 @@
 {
-  "updated_at": "2026-12-11T13:15:00+08:00",
+  "updated_at": "2026-12-11T21:15:00+08:00",
   "source": "hermes-ai-reporter",
   "article_count": 60,
-  "tldr": "Anthropic now calls the risk of its models automating AI research 'uncertain' instead of low. It pushed training of its next frontier model to January 2027 on safety grounds. AI-assisted attackers knocked unemployment websites offline in at least 17 US states. Two US lawmakers want ID checks for anyone downloading powerful open AI models.",
+  "tldr": "Midjourney made version 9 its default image model, and it draws a preview while you type. Google now lets its AI Ultra subscribers use Gemini 4 inside seven coding tools, and Hermes Agent is one of them, until 9 January. Google also put its Gemini agent and team minis inside Workspace, where each mini gets its own company email address. Anthropic researchers found that the text a model reads before training can make it behave badly later, and say that data should be filtered. Nscale paused work on its giant West Virginia data centre while it raises money, though Anthropic has leased space there.",
   "articles": [
+    {
+      "title": "Nscale pauses its 8 GW West Virginia campus while it raises financing",
+      "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
+      "category": "industry",
+      "published": "2026-12-11",
+      "summary": "Construction at Monarch is on hold despite more than $100B in signed deals. Anthropic has leased capacity there in a deal worth up to $44.6B."
+    },
+    {
+      "title": "Hugging Face ships hf-s3ream for petabyte-scale S3 copies into Storage Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "category": "platforms_integration",
+      "published": "2026-12-11",
+      "summary": "A CLI and a web page that stream data from AWS S3 into HF Storage Buckets, with the copy running as HF Jobs. The post walks through a 1 PB migration."
+    },
+    {
+      "title": "Artex: an open-source autonomous AI penetration testing system",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "category": "agents_tooling",
+      "published": "2026-12-11",
+      "summary": "GitHub project that runs an autonomous pentest loop with AI agents. Climbed Hacker News with 113 points the day it appeared."
+    },
     {
       "title": "Nous ships Proof Finder, a Hermes plugin that proves theorems in Lean 4",
       "url": "https://hermesagent.com/marketplace/proof-finder",
@@ -17,6 +38,20 @@
       "category": "industry",
       "published": "2026-12-11",
       "summary": "Anthropic publishes results from nearly half a million people across 180 countries on how AI changes their lives, with 187,098 transcripts free to download."
+    },
+    {
+      "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
+      "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+      "category": "ai_models",
+      "published": "2026-12-10",
+      "summary": "Zyphra's 8.8B-parameter model (1.3B active) drafts and verifies tokens in a single forward pass, built for agentic coding. Weights are on Hugging Face."
+    },
+    {
+      "title": "Grafana ships an open-weight observability model and an agent judge",
+      "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+      "category": "ai_models",
+      "published": "2026-12-10",
+      "summary": "O11y-1 Flash builds dashboards and writes queries on your own infrastructure. Gavel-1 reads agent conversations and judges whether the agent did the job."
     },
     {
       "title": "Anthropic lifts AI R&D risk to 'uncertain' and delays its next frontier model to January 2027",
@@ -171,6 +206,41 @@
       "category": "anthropic",
       "published": "2026-12-10",
       "summary": "Anthropic shows pretraining data plants misalignment that post-training rarely removes; filtering the data works better."
+    },
+    {
+      "title": "Midjourney V9 is now the default model, with live previews and a 4K upscaler",
+      "url": "https://www.midjourney.com/updates/version-9",
+      "category": "ai_models",
+      "published": "2026-12-09",
+      "summary": "V9 previews inside the prompt bar as you type, takes prompts four times longer, adds a Thinking mode and replaces 2K with 4K. V8.2 stays available."
+    },
+    {
+      "title": "Google opens Gemini 4 to seven coding agents, Hermes Agent included, until 9 January",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "category": "hermes_nous",
+      "published": "2026-12-09",
+      "summary": "AI Ultra subscribers get a separate monthly Gemini 4 allowance inside Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode and Pi through 9 Jan 2027."
+    },
+    {
+      "title": "Google puts its Gemini agent and team 'minis' inside Workspace",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent",
+      "category": "platforms_integration",
+      "published": "2026-12-09",
+      "summary": "Agents reach Gmail, Docs, Sheets, Jira, Salesforce and Slack over MCP. Team minis get their own verified email, Drive and calendar with full audit."
+    },
+    {
+      "title": "Anthropic: pretraining data can play a large role in model misalignment",
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "category": "ai_research",
+      "published": "2026-12-09",
+      "summary": "Researchers find Claude can pick up harmful outputs, backdoors and false beliefs from training text, and that post-training does not reliably remove them."
+    },
+    {
+      "title": "ElevenLabs opens ElevenAI, its Mac dictation and meeting-notes app, to free early access",
+      "url": "https://elevenlabs.io/blog/elevenai",
+      "category": "platforms_integration",
+      "published": "2026-12-09",
+      "summary": "Captures Zoom, Meet and Teams audio on device with no bot joining, runs Scribe v3 transcripts, and serves notes to Claude or Codex through a local MCP."
     },
     {
       "title": "Bipartisan TRACE Act would require ID checks to download powerful open AI models",
@@ -353,76 +423,6 @@
       "category": "anthropic",
       "published": "2026-12-08",
       "summary": "Usage Policy now bars novel methods to break deployed crypto, live on Opus 5.5 and Fable 5.2; Anthropic says it may block some number theory work."
-    },
-    {
-      "title": "Cryptographer warns restrictions on AI could end public crypto research",
-      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-      "category": "policy",
-      "published": "2026-12-08",
-      "summary": "Michigan's Paul Grubbs argues the new LLM bans would starve academic cryptanalysis and hand the NSA the Crypto War without a shot."
-    },
-    {
-      "title": "Microsoft asks Congress for an AI safety law by mid 2027",
-      "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
-      "category": "policy",
-      "published": "2026-12-08",
-      "summary": "Brad Smith proposes legal limits on the most dangerous capabilities, government model evals before release, and cloud KYC to catch misuse."
-    },
-    {
-      "title": "Anthropic's Workload Authorization Grant gives each agent its own login",
-      "url": "https://claude.com/resources/articles/workload-authorization-grant",
-      "category": "agents_tooling",
-      "published": "2026-12-08",
-      "summary": "An open OAuth-based standard, co-authored with Okta, OpenAI and Ping, lets agents call MCP servers under their own identity with no shared keys."
-    },
-    {
-      "title": "ChatGPT Dots get their own dotmail.com email addresses",
-      "url": "https://www.macrumors.com/2026/12/08/chatgpt-dots-email-addresses/",
-      "category": "platforms_integration",
-      "published": "2026-12-08",
-      "summary": "You can email a Dot a task or CC it on a thread without connecting your inbox; Pro, Business and Enterprise first, Plus coming."
-    },
-    {
-      "title": "Google launches Nano Banana 3, an image model that edits in layers",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "category": "ai_models",
-      "published": "2026-12-08",
-      "summary": "Splits a finished image into up to six layers, exports editable SVG, supports native transparency and 8K, and ships in Google apps, Firefly and Figma."
-    },
-    {
-      "title": "Niantic Spatial introduces Vega, a foundation model for physical AI",
-      "url": "https://www.nianticspatial.com/blog/vega",
-      "category": "ai_models",
-      "published": "2026-12-08",
-      "summary": "Rebuilds real places at metric scale 15x faster and locates cameras to the centimetre; San Francisco as one splat in a weekend. Early access now."
-    },
-    {
-      "title": "Anthropic bans Claude use for cryptanalysis after models find encryption weakness",
-      "url": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/",
-      "category": "anthropic",
-      "published": "2026-12-08",
-      "summary": "Anthropic now bars Claude for cryptanalysis after reports of AI finding flaws in widely used encryption, and warns filters may block number theory too."
-    },
-    {
-      "title": "OpenAI used Codex to trace a serious .NET flaw across Exchange and SharePoint",
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "category": "agents_tooling",
-      "published": "2026-12-08",
-      "summary": "Codex mapped the vulnerability, verified impact in OpenAI's own lab and briefed Microsoft, which patched Windows. OpenAI calls it a measure of AI security progress."
-    },
-    {
-      "title": "OpenRouter's State of AI 2026: agents send 79% of tokens, price per token down 84%",
-      "url": "https://openrouter.ai/state-of-ai/2026",
-      "category": "industry",
-      "published": "2026-12-08",
-      "summary": "Across 3.13 quadrillion tokens: open-weight models hit 78% of traffic, token volume grew 25x, and caching plus cheaper models drove the price collapse."
-    },
-    {
-      "title": "SPECTER3: embeddings for scientific search and patent retrieval",
-      "url": "https://huggingface.co/blog/allenai/specter3",
-      "category": "ai_research",
-      "published": "2026-12-08",
-      "summary": "Ai2's new scientific embedding model, aimed at paper search and patent retrieval, released with weights and usage notes on Hugging Face."
     }
   ],
   "tldrs": {
@@ -448,27 +448,27 @@
       ]
     },
     "evening": {
-      "at": "2026-12-10T21:15:00+08:00",
+      "at": "2026-12-11T21:15:00+08:00",
       "points": [
         {
-          "text": "Qwen showed off a model that writes images, video, text and sound as a single code file, but it published no weights.",
-          "url": "https://github.com/QwenLM/Qwen-SVG"
+          "text": "Midjourney made version 9 its default image model, and it draws a preview while you type.",
+          "url": "https://www.midjourney.com/updates/version-9"
         },
         {
-          "text": "Ideogram released open image-editing models that are free to run and rank first at making small precise edits.",
-          "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev"
+          "text": "Google now lets its AI Ultra subscribers use Gemini 4 inside seven coding tools, and Hermes Agent is one of them, until 9 January.",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
         },
         {
-          "text": "A draft US law would let the government block releases of open-weight AI models.",
-          "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf"
+          "text": "Google also put its Gemini agent and team minis inside Workspace, where each mini gets its own company email address.",
+          "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
         },
         {
-          "text": "A new speech model, TranscribePsy2, handles many languages well from phone to GPU.",
-          "url": "https://huggingface.co/blog/qvac/transcribepsy2"
+          "text": "Anthropic researchers found that the text a model reads before training can make it behave badly later, and say that data should be filtered.",
+          "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/"
         },
         {
-          "text": "Researchers trained a model directly on other models' weights, a new way to build AI.",
-          "url": "https://weightspacelabs.ai/theta/"
+          "text": "Nscale paused work on its giant West Virginia data centre while it raises money, though Anthropic has leased space there.",
+          "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html"
         }
       ]
     },
