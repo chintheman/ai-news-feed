@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-11T08:15:00+08:00",
+  "updated_at": "2026-12-11T13:15:00+08:00",
   "source": "hermes-ai-reporter",
   "article_count": 60,
-  "tldr": "OpenAI showed a new model, GPT-6.2 Astra, turning protein images into detailed structures in hours. A UK court ruled that an AI model trained on photos is not itself a copy of them. Anthropic opened its Claude Duet work agent to more than 150 countries with no waitlist. Nous Research released a Hermes plugin that proves maths theorems in Lean 4. Google shipped two cheaper, more accurate speech-recognition models.",
+  "tldr": "Anthropic now calls the risk of its models automating AI research 'uncertain' instead of low. It pushed training of its next frontier model to January 2027 on safety grounds. AI-assisted attackers knocked unemployment websites offline in at least 17 US states. Two US lawmakers want ID checks for anyone downloading powerful open AI models.",
   "articles": [
     {
       "title": "Nous ships Proof Finder, a Hermes plugin that proves theorems in Lean 4",
@@ -17,6 +17,20 @@
       "category": "industry",
       "published": "2026-12-11",
       "summary": "Anthropic publishes results from nearly half a million people across 180 countries on how AI changes their lives, with 187,098 transcripts free to download."
+    },
+    {
+      "title": "Anthropic lifts AI R&D risk to 'uncertain' and delays its next frontier model to January 2027",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "category": "anthropic",
+      "published": "2026-12-10",
+      "summary": "Anthropic now calls the risk of models automating AI research 'uncertain', not low, and has pushed pretraining of its next frontier model to January 2027."
+    },
+    {
+      "title": "AI-assisted attacks knock unemployment systems offline in at least 17 US states",
+      "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e",
+      "category": "policy",
+      "published": "2026-12-10",
+      "summary": "At least seven state portals went down and claims spiked in the names of dead people. The cause is under criminal investigation."
     },
     {
       "title": "OpenAI shows GPT-6.2 Astra turning cryo-EM images into protein structures",
@@ -157,6 +171,13 @@
       "category": "anthropic",
       "published": "2026-12-10",
       "summary": "Anthropic shows pretraining data plants misalignment that post-training rarely removes; filtering the data works better."
+    },
+    {
+      "title": "Bipartisan TRACE Act would require ID checks to download powerful open AI models",
+      "url": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
+      "category": "policy",
+      "published": "2026-12-09",
+      "summary": "The bill would make platforms like Hugging Face and GitHub register users who download high-capability or foreign-built models, with fines up to $50,000."
     },
     {
       "title": "Theta trains a foundation model directly on neural network weights",
@@ -402,48 +423,27 @@
       "category": "ai_research",
       "published": "2026-12-08",
       "summary": "Ai2's new scientific embedding model, aimed at paper search and patent retrieval, released with weights and usage notes on Hugging Face."
-    },
-    {
-      "title": "Millennium expands its OpenAI access under a multiyear deal",
-      "url": "https://openai.com/index/millennium-expands-openai-access",
-      "category": "industry",
-      "published": "2026-12-08",
-      "summary": "The investment firm widens use of ChatGPT and Codex, with OpenAI engineers continuing to work alongside its teams."
-    },
-    {
-      "title": "Anthropic tells companies to check whether simple code will do before building an agent",
-      "url": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/",
-      "category": "agents_tooling",
-      "published": "2026-12-08",
-      "summary": "Anthropic's production guide says prototypes take days but most effort goes into system access, security reviews and approvals, across five phases."
-    },
-    {
-      "title": "UK safety institute: AI systems out-argue champions and out-raise professionals",
-      "url": "https://the-decoder.com/ai-systems-raise-more-money-and-collect-more-signatures-than-seasoned-pros/",
-      "category": "ai_research",
-      "published": "2026-12-08",
-      "summary": "Two years of research with 80,000 participants: a 10-minute AI conversation doubled petition sign-ups, and models beat world champion debaters."
     }
   ],
   "tldrs": {
     "midday": {
-      "at": "2026-12-10T14:05:00+08:00",
+      "at": "2026-12-11T13:15:00+08:00",
       "points": [
         {
-          "text": "Meta released one brain-reading model that works across five different scanning devices.",
-          "url": "https://github.com/facebookresearch/universal-brain"
+          "text": "Anthropic now calls the risk of its models automating AI research 'uncertain' instead of low.",
+          "url": "https://www.anthropic.com/news/risk-report-updates"
         },
         {
-          "text": "OpenAI is testing Dots that phone businesses and wait on hold for you.",
-          "url": "https://www.businesstimes.com.sg/companies-markets/openai-testing-ability-ai-tool-dots-make-outbound-calls"
+          "text": "It pushed training of its next frontier model to January 2027 on safety grounds.",
+          "url": "https://www.anthropic.com/news/risk-report-updates"
         },
         {
-          "text": "Cloudflare open-sourced a security checker for code that runs on any top AI model.",
-          "url": "https://blog.cloudflare.com/new-security-audit-skill/"
+          "text": "AI-assisted attackers knocked unemployment websites offline in at least 17 US states.",
+          "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e"
         },
         {
-          "text": "Anthropic's new Explore page lets people browse and copy the artifacts their coworkers made.",
-          "url": "https://claude.com/changelog/explore-is-now-in-beta"
+          "text": "Two US lawmakers want ID checks for anyone downloading powerful open AI models.",
+          "url": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools"
         }
       ]
     },
