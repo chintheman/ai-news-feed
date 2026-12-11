@@ -1,9 +1,107 @@
 {
-  "updated_at": "2026-12-10T21:15:00+08:00",
+  "updated_at": "2026-12-11T08:15:00+08:00",
   "source": "hermes-ai-reporter",
   "article_count": 60,
-  "tldr": "Qwen showed off a model that writes images, video, text and sound as a single code file, but it published no weights. Ideogram released open image-editing models that are free to run and rank first at making small precise edits. A draft US law would let the government block releases of open-weight AI models. A new speech model, TranscribePsy2, handles many languages well from phone to GPU. Researchers trained a model directly on other models' weights, a new way to build AI.",
+  "tldr": "OpenAI showed a new model, GPT-6.2 Astra, turning protein images into detailed structures in hours. A UK court ruled that an AI model trained on photos is not itself a copy of them. Anthropic opened its Claude Duet work agent to more than 150 countries with no waitlist. Nous Research released a Hermes plugin that proves maths theorems in Lean 4. Google shipped two cheaper, more accurate speech-recognition models.",
   "articles": [
+    {
+      "title": "Nous ships Proof Finder, a Hermes plugin that proves theorems in Lean 4",
+      "url": "https://hermesagent.com/marketplace/proof-finder",
+      "category": "hermes_nous",
+      "published": "2026-12-11",
+      "summary": "Nous Research releases Proof Finder, a Hermes plugin that runs autonomous Lean 4 proving campaigns and open-sourced ten formally verified papers."
+    },
+    {
+      "title": "Anthropic releases a 500,000-person, 180-country AI survey with open transcripts",
+      "url": "https://x.com/AnthropicAI/status/2131077830750732795",
+      "category": "industry",
+      "published": "2026-12-11",
+      "summary": "Anthropic publishes results from nearly half a million people across 180 countries on how AI changes their lives, with 187,098 transcripts free to download."
+    },
+    {
+      "title": "OpenAI shows GPT-6.2 Astra turning cryo-EM images into protein structures",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "category": "ai_models",
+      "published": "2026-12-10",
+      "summary": "OpenAI's GPT-6.2 Astra builds detailed 3D protein maps from cryo-EM images in hours, backed by a new 100-task CryoAnalysisBench made with Ligobiosciences."
+    },
+    {
+      "title": "UK court rules AI model weights are not an infringing copy",
+      "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
+      "category": "policy",
+      "published": "2026-12-10",
+      "summary": "Getty loses its UK appeal against Stability AI: the appeals court ruled the model weights contain no copies of the training images, so nothing is infringed."
+    },
+    {
+      "title": "Claude helped a researcher find a dwarf planet candidate hiding in public data",
+      "url": "https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/",
+      "category": "anthropic",
+      "published": "2026-12-10",
+      "summary": "A researcher used Claude Fable 5.2 to spot a dwarf planet candidate, roughly a third of Pluto's size, in public astronomy archives in under five hours."
+    },
+    {
+      "title": "Anthropic launches Claude Duet in more than 150 countries without a waitlist",
+      "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
+      "category": "anthropic",
+      "published": "2026-12-10",
+      "summary": "Anthropic drops the Claude Duet waitlist, launching its proactive AI work agent on Opus 5.5 in 150+ countries with its own browser and 15,000 integrations."
+    },
+    {
+      "title": "Google releases Gemini Transcribe 1 and Transcribe Live 1, cheaper and more accurate",
+      "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
+      "category": "ai_models",
+      "published": "2026-12-10",
+      "summary": "Google ships Gemini Transcribe 1 and Live 1: faster, more accurate speech models up to 36 percent cheaper than their predecessors."
+    },
+    {
+      "title": "Black Forest Labs releases Flung 8B, its first language model",
+      "url": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/",
+      "category": "ai_models",
+      "published": "2026-12-10",
+      "summary": "Black Forest Labs releases Flung 8B, its first language model, generating text from noise like its Flux image models at up to 6.5 tokens per pass."
+    },
+    {
+      "title": "The Open Data Behind NVIDIA's Nemotron Models",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "category": "ai_models",
+      "published": "2026-12-10",
+      "summary": "Hugging Face details the open data effort behind NVIDIA's Nemotron models, what is public and how the sets were assembled."
+    },
+    {
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "category": "ai_research",
+      "published": "2026-12-10",
+      "summary": "Allen AI trains the next Olmo model on Google Cloud TPUs, sharing the NeurIPS results and open training recipe."
+    },
+    {
+      "title": "Phonon TTS now speaks 15 languages",
+      "url": "https://huggingface.co/blog/phonon-15-languages",
+      "category": "ai_models",
+      "published": "2026-12-10",
+      "summary": "Phonon TTS expands to 15 languages with one open text-to-speech model."
+    },
+    {
+      "title": "GitLab pushes a prompt injection to every instance",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "category": "agents_tooling",
+      "published": "2026-12-10",
+      "summary": "A security writeup shows how a prompt injection was pushed to every GitLab instance, a real-world test of trust in agent tooling."
+    },
+    {
+      "title": "Attention (Really) Is All You Need",
+      "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
+      "category": "ai_research",
+      "published": "2026-12-10",
+      "summary": "A new essay revisits the transformer's core idea and argues attention really is all you need."
+    },
+    {
+      "title": "OpenAI commits $100M to San Francisco housing",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "category": "industry",
+      "published": "2026-12-10",
+      "summary": "OpenAI commits up to $100 million in loans to the Housing Accelerator Fund to help stalled San Francisco projects break ground."
+    },
     {
       "title": "Qwen-SVG writes image, video, text and audio as one code file",
       "url": "https://github.com/QwenLM/Qwen-SVG",
@@ -325,104 +423,6 @@
       "category": "ai_research",
       "published": "2026-12-08",
       "summary": "Two years of research with 80,000 participants: a 10-minute AI conversation doubled petition sign-ups, and models beat world champion debaters."
-    },
-    {
-      "title": "AI turns the hunt for anti-aging drugs into a cheaper, faster race",
-      "url": "https://the-decoder.com/ai-is-turning-the-search-for-anti-aging-pills-into-a-faster-cheaper-race-though-proof-remains-elusive/",
-      "category": "ai_research",
-      "published": "2026-12-08",
-      "summary": "David Sinclair's lab screened 65 billion virtual molecules in weeks instead of 160 years, though peers question the claims and his conflicts of interest."
-    },
-    {
-      "title": "Perplexity builds and secures its AI search with Codex and Daybreak",
-      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "category": "platforms_integration",
-      "published": "2026-12-08",
-      "summary": "A customer story on Perplexity running GPT-6 Astra and Sol for users while engineers build and secure the product with Codex and Daybreak."
-    },
-    {
-      "title": "Hugging Face moves its SSH service to post-quantum encryption",
-      "url": "https://huggingface.co/blog/ssh-post-quantum",
-      "category": "platforms_integration",
-      "published": "2026-12-08",
-      "summary": "Hugging Face moved its Git-over-SSH hosting to post-quantum key exchange, protecting model and dataset transfers against future quantum decryption."
-    },
-    {
-      "title": "Neural Deformable Optimizer: a learned solver for cloth simulation",
-      "url": "https://zhoujingyu.com/nedo/",
-      "category": "ai_research",
-      "published": "2026-12-08",
-      "summary": "A learned iterative solver for cloth simulation, where a neural net stands in for the hand-tuned solver that cloth and soft-body physics usually rely on."
-    },
-    {
-      "title": "Suno will label AI music by human effort, without saying how it measures it",
-      "url": "https://the-decoder.com/suno-wants-to-label-ai-music-by-human-effort-but-wont-explain-how-it-measures-creativity/",
-      "category": "industry",
-      "published": "2026-12-08",
-      "summary": "Suno is rolling out transparency labels for AI-generated music over the coming weeks, but won't explain how it measures how much a human contributed to a track."
-    },
-    {
-      "title": "Chinese analyst tells Europe the real threat is US AI dominance",
-      "url": "https://the-decoder.com/a-chinese-policy-voice-wants-europe-to-see-american-ai-dominance-not-chinese-overcapacity-as-the-real-threat/",
-      "category": "policy",
-      "published": "2026-12-08",
-      "summary": "Victor Gao argues open-source AI is the defence against American tech dominance, and that outsourcing AI costs a country sovereignty and cultural identity."
-    },
-    {
-      "title": "Alpoge claims proofs for ABC, Vojta and other number theory conjectures",
-      "url": "https://news.ycombinator.com/item?id=50802204",
-      "category": "ai_research",
-      "published": "2026-12-08",
-      "summary": "A claimed proof of the ABC and Vojta conjectures drew 369 points and nearly 300 comments, the second big number theory claim in a week."
-    },
-    {
-      "title": "TMin shows terminal agents can be post-trained on academic compute",
-      "url": "https://huggingface.co/papers/2612.04874",
-      "category": "ai_research",
-      "published": "2026-12-08",
-      "summary": "A paper post-trains terminal agents cheaply enough for a university budget, which puts reward-hacking research within reach of small teams."
-    },
-    {
-      "title": "Google: Gemini 4 Neon runs agent tasks 50 to 80 percent cheaper",
-      "url": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud",
-      "category": "ai_models",
-      "published": "2026-12-08",
-      "summary": "Enterprise adoption numbers for Gemini 4 Hydrogen and Neon, with tools on 75 to 80 percent of requests and Neon at 50-80 percent lower cost per task."
-    },
-    {
-      "title": "Community member ships Hermes Radio, a 24-hour AI-made station",
-      "url": "https://x.com/Teknium/status/2130146411933237523",
-      "category": "hermes_nous",
-      "published": "2026-12-08",
-      "summary": "Teknium shouts out @Sahil_SS9's hermesagentradio.com, a live open-source radio station run entirely by AI. A cheap template for a public agent project."
-    },
-    {
-      "title": "Nvidia, Microsoft, OpenAI and Notion team up on shared agent standards",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-      "category": "agents_tooling",
-      "published": "2026-12-07",
-      "summary": "The group will adopt and extend MCP, AGENTS.md and Agent Skills so tools and instructions move between agents."
-    },
-    {
-      "title": "EU edges toward permanent Chat Control, with device-side scanning still open",
-      "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
-      "category": "policy",
-      "published": "2026-12-07",
-      "summary": "A leaked deal would let an administrative authority order scanning of everyone's messages without a court order, client-side scans included."
-    },
-    {
-      "title": "GitHub Copilot Fusion goes GA, picks its own model per turn",
-      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-      "category": "agents_tooling",
-      "published": "2026-12-07",
-      "summary": "Live on all Copilot plans: single, cascade and critique patterns, first on the Coding Agent Index at about a third of Opus 5.5 cost per task."
-    },
-    {
-      "title": "Claude Agent SDK v0.3.339 adds askWhenAutoModeCannotCheck",
-      "url": "https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.339",
-      "category": "anthropic",
-      "published": "2026-12-07",
-      "summary": "TypeScript SDK reaches Claude Code 2.1.339 parity: blocked auto-mode checks now route to canUseTool, and partly streamed replies survive a dropped connection."
     }
   ],
   "tldrs": {
@@ -473,27 +473,27 @@
       ]
     },
     "morning": {
-      "at": "2026-12-10T08:15:00+08:00",
+      "at": "2026-12-11T08:15:00+08:00",
       "points": [
         {
-          "text": "OpenAI showed an AI agent redesigning real car parts inside Mazda's own engineering software.",
-          "url": "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/"
+          "text": "OpenAI showed a new model, GPT-6.2 Astra, turning protein images into detailed structures in hours.",
+          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
         },
         {
-          "text": "It cut drag by 12.8 percent and made a crash part absorb nearly twice the energy.",
-          "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+          "text": "A UK court ruled that an AI model trained on photos is not itself a copy of them.",
+          "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/"
         },
         {
-          "text": "Nous made Gemini models usable inside Hermes on a normal Google AI Ultra plan, and added an email tool.",
-          "url": "https://x.com/NousResearch/status/2130794072285553120"
+          "text": "Anthropic opened its Claude Duet work agent to more than 150 countries with no waitlist.",
+          "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/"
         },
         {
-          "text": "Anthropic published evidence that bad training data causes misaligned behaviour that fine-tuning does not fix.",
-          "url": "https://x.com/AnthropicAI/status/2130790798488994004"
+          "text": "Nous Research released a Hermes plugin that proves maths theorems in Lean 4.",
+          "url": "https://hermesagent.com/marketplace/proof-finder"
         },
         {
-          "text": "Google opened its business agent to models from Claude and OpenAI.",
-          "url": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/"
+          "text": "Google shipped two cheaper, more accurate speech-recognition models.",
+          "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/"
         }
       ]
     }
