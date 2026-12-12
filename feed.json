@@ -1,9 +1,79 @@
 {
-  "updated_at": "2026-12-11T21:15:00+08:00",
+  "updated_at": "2026-12-12T08:15:00+08:00",
   "source": "hermes-ai-reporter",
   "article_count": 60,
-  "tldr": "Midjourney made version 9 its default image model, and it draws a preview while you type. Google now lets its AI Ultra subscribers use Gemini 4 inside seven coding tools, and Hermes Agent is one of them, until 9 January. Google also put its Gemini agent and team minis inside Workspace, where each mini gets its own company email address. Anthropic researchers found that the text a model reads before training can make it behave badly later, and say that data should be filtered. Nscale paused work on its giant West Virginia data centre while it raises money, though Anthropic has leased space there.",
+  "tldr": "OpenAI released GPT-6.3 Astra, a new top model that can watch video and listen to audio directly. It costs less per finished task than Claude's top models, and Hermes could use it within an hour of launch. Anthropic published a paper that says AI could pass the best human experts by 2029. Anthropic also raised its internal warning level for AI that improves itself. Moonshot is reportedly building a cheap, fast Kimi model that runs on Chinese-made chips.",
   "articles": [
+    {
+      "title": "GPT-6.3 Astra is already available in Hermes",
+      "url": "https://x.com/Teknium/status/2131482994213052462",
+      "category": "hermes_nous",
+      "published": "2026-12-12",
+      "summary": "Nous Research wired the new OpenAI model into Hermes within an hour of launch, so trying it is a model picker change, not a migration."
+    },
+    {
+      "title": "Nous Research ships a redesigned Hermes Desktop app",
+      "url": "https://x.com/NousResearch/status/2131501817972580595",
+      "category": "hermes_nous",
+      "published": "2026-12-12",
+      "summary": "New features, more customisation and performance work, six days after the 1.0 release."
+    },
+    {
+      "title": "Anthropic: the Claude Code sandbox is a safety net, not a security boundary",
+      "url": "https://x.com/lydiahallie/status/2131464844360716666",
+      "category": "anthropic",
+      "published": "2026-12-12",
+      "summary": "Rewritten docs say hooks, MCP servers and the file tools run outside the Bash sandbox, and auto mode can approve an unsandboxed rerun."
+    },
+    {
+      "title": "OpenAI launches GPT-6.3 Astra with native audio and video understanding",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "category": "ai_models",
+      "published": "2026-12-11",
+      "summary": "New OpenAI flagship reads audio and video directly and can run a day-long persistent mode; 67.3% on Terminal-Bench 4.1 at about $4.40 per task."
+    },
+    {
+      "title": "Mozilla found 146 Firefox bugs in three weeks with a GPT-6 Cyber pipeline",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "category": "ai_models",
+      "published": "2026-12-11",
+      "summary": "Mozilla's engineers triaged and reviewed every fix before release; the agentic security model surfaced the bugs in about three weeks of testing."
+    },
+    {
+      "title": "Anthropic paper: almost every scenario puts AI past top human experts by 2029",
+      "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
+      "category": "ai_research",
+      "published": "2026-12-11",
+      "summary": "Anthropic economists and a Stanford professor model the recent speed-up and find most paths end in an intelligence explosion by 2029."
+    },
+    {
+      "title": "Anthropic raises automated AI research risk to uncertain after Model 7 crosses a threshold",
+      "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
+      "category": "policy",
+      "published": "2026-12-11",
+      "summary": "Anthropic says its internal Model 7 crossed the warning line for AI doing its own research, and is delaying parts of its plan as a result."
+    },
+    {
+      "title": "Hugging Face: when does it help to let a swarm of agents talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "category": "ai_research",
+      "published": "2026-12-11",
+      "summary": "Second part of Hugging Face's training-swarms series, on when many small agents talking to each other beats one solo agent."
+    },
+    {
+      "title": "Crush v1.0.0",
+      "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+      "category": "agents_tooling",
+      "published": "2026-12-11",
+      "summary": "Charmbracelet's terminal coding agent reaches its first stable release."
+    },
+    {
+      "title": "Moonshot reportedly prepares a cheap, fast Kimi Flash model on Chinese chips",
+      "url": "https://technode.com/2026/12/11/kimi-reportedly-prepares-first-flash-model-with-support-for-chinese-chips/",
+      "category": "moonshot_ai",
+      "published": "2026-12-11",
+      "summary": "A trial build exists and targets DeepSeek-level speed and price; no confirmed name, price or launch date yet."
+    },
     {
       "title": "Nscale pauses its 8 GW West Virginia campus while it raises financing",
       "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
@@ -353,76 +423,6 @@
       "category": "ai_research",
       "published": "2026-12-09",
       "summary": "A new benchmark tests whether an agent's memory can retrieve the right past fact instead of just storing it."
-    },
-    {
-      "title": "Report: companies trail AI-driven attackers by weeks on security fixes",
-      "url": "https://the-decoder.com/unclear-ownership-and-superficial-security-checks-leave-companies-weeks-behind-ai-driven-attackers-sacr-finds/",
-      "category": "policy",
-      "published": "2026-12-09",
-      "summary": "SACR traces the gap between AI-found flaws and patched systems to unclear ownership and shallow security checks."
-    },
-    {
-      "title": "Google open-sources Anneal, a Lean 4 verifier for Rust",
-      "url": "https://github.com/google/anneal",
-      "category": "ai_research",
-      "published": "2026-12-09",
-      "summary": "Anneal checks Rust code against a written spec and proof, and prints what is proven, assumed and wrong."
-    },
-    {
-      "title": "Nous Research ships Hermes Agent 1.0.0 with a redesigned desktop app",
-      "url": "https://x.com/NousResearch/status/2130395444509323555",
-      "category": "hermes_nous",
-      "published": "2026-12-09",
-      "summary": "Out of beta: one ecosystem across local machines, servers and Hermes Cloud, prompt caching for about 15% lower API spend, and 50x faster updates."
-    },
-    {
-      "title": "Claude Fable 5.2 finds a dwarf planet candidate hidden in public telescope data",
-      "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
-      "category": "anthropic",
-      "published": "2026-12-09",
-      "summary": "A PhD student asked Claude to look for a ninth planet; Claude wrote its own image-stacking code and surfaced an object 700 to 900 km across."
-    },
-    {
-      "title": "Dario Amodei backs parts of California's new AI safety bills",
-      "url": "https://x.com/DarioAmodei/status/2130409054237298715",
-      "category": "policy",
-      "published": "2026-12-09",
-      "summary": "He welcomes the shift to a 10^25 compute threshold and a revenue test, and expects serious Congressional movement starting next month."
-    },
-    {
-      "title": "Local LLM development is here?",
-      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-      "category": "ai_models",
-      "published": "2026-12-08",
-      "summary": "A developer argues local models are finally good enough for everyday coding, drawing 400+ comments on Hacker News."
-    },
-    {
-      "title": "Donald Knuth gives his Christmas lecture on Claude and programming",
-      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-      "category": "anthropic",
-      "published": "2026-12-08",
-      "summary": "A write-up of Knuth's annual Christmas Lecture, titled \"Claude and The Art of Computer Programming\"."
-    },
-    {
-      "title": "Carmack asks what drives anti-AI sentiment",
-      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
-      "category": "industry",
-      "published": "2026-12-08",
-      "summary": "The id Software founder opened a 200-plus comment thread asking why so many people are opposed to AI."
-    },
-    {
-      "title": "Engineers describe AI-era burnout on Hacker News",
-      "url": "https://news.ycombinator.com/item?id=50808749",
-      "category": "industry",
-      "published": "2026-12-08",
-      "summary": "An Ask HN post on feeling more burnt out than ever, even while excited about agentic coding, drew a long thread."
-    },
-    {
-      "title": "Anthropic bans using Claude to break cryptography, and says false positives are expected",
-      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
-      "category": "anthropic",
-      "published": "2026-12-08",
-      "summary": "Usage Policy now bars novel methods to break deployed crypto, live on Opus 5.5 and Fable 5.2; Anthropic says it may block some number theory work."
     }
   ],
   "tldrs": {
@@ -473,27 +473,27 @@
       ]
     },
     "morning": {
-      "at": "2026-12-11T08:15:00+08:00",
+      "at": "2026-12-12T08:15:00+08:00",
       "points": [
         {
-          "text": "OpenAI showed a new model, GPT-6.2 Astra, turning protein images into detailed structures in hours.",
-          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+          "text": "OpenAI released GPT-6.3 Astra, a new top model that can watch video and listen to audio directly.",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
         },
         {
-          "text": "A UK court ruled that an AI model trained on photos is not itself a copy of them.",
-          "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/"
+          "text": "It costs less per finished task than Claude's top models, and Hermes could use it within an hour of launch.",
+          "url": "https://x.com/Teknium/status/2131482994213052462"
         },
         {
-          "text": "Anthropic opened its Claude Duet work agent to more than 150 countries with no waitlist.",
-          "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/"
+          "text": "Anthropic published a paper that says AI could pass the best human experts by 2029.",
+          "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/"
         },
         {
-          "text": "Nous Research released a Hermes plugin that proves maths theorems in Lean 4.",
-          "url": "https://hermesagent.com/marketplace/proof-finder"
+          "text": "Anthropic also raised its internal warning level for AI that improves itself.",
+          "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/"
         },
         {
-          "text": "Google shipped two cheaper, more accurate speech-recognition models.",
-          "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/"
+          "text": "Moonshot is reportedly building a cheap, fast Kimi model that runs on Chinese-made chips.",
+          "url": "https://technode.com/2026/12/11/kimi-reportedly-prepares-first-flash-model-with-support-for-chinese-chips/"
         }
       ]
     }
