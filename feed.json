@@ -1,9 +1,79 @@
 {
-  "updated_at": "2026-12-12T08:15:00+08:00",
+  "updated_at": "2026-12-13T08:03:16.647320+08:00",
   "source": "hermes-ai-reporter",
   "article_count": 60,
-  "tldr": "OpenAI released GPT-6.3 Astra, a new top model that can watch video and listen to audio directly. It costs less per finished task than Claude's top models, and Hermes could use it within an hour of launch. Anthropic published a paper that says AI could pass the best human experts by 2029. Anthropic also raised its internal warning level for AI that improves itself. Moonshot is reportedly building a cheap, fast Kimi model that runs on Chinese-made chips.",
+  "tldr": "OpenAI missed nearly all of its November targets. Its enterprise business came in 42 percent short. OpenAI still plans to go public in early 2027. Ai2 released a small open vision model that judges depth better than much larger ones. OpenAI also published 748 math papers written by one of its models, and 42 percent of the top results are machine verified. Hermes Agent shipped v1.0.3 with 372 merged fixes.",
   "articles": [
+    {
+      "title": "Hermes Agent v1.0.3 rolls up 372 merged PRs",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.3",
+      "category": "hermes_nous",
+      "published": "2026-12-13",
+      "summary": "The patch release ships desktop apps, CLI, Docker and Cloud, adds GPT-6.3 Astra to the model pickers and fixes Windows in-app updates while the gateway runs."
+    },
+    {
+      "title": "OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO",
+      "url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/",
+      "category": "industry",
+      "published": "2026-12-12",
+      "summary": "OpenAI fell 42 percent short in enterprise in November, blamed a weak GPT-6.2 Astra launch, and still plans an IPO in the first half of 2027."
+    },
+    {
+      "title": "Real-world business test: 15 AI-run startups, not one turned a profit",
+      "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
+      "category": "agents_tooling",
+      "published": "2026-12-12",
+      "summary": "Andon Labs gave three frontier models $1,000 per venture. Claude made the most sales, GPT could not land a customer, and every company lost money."
+    },
+    {
+      "title": "Molmo 3 gives compact open vision models 3D spatial understanding",
+      "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
+      "category": "ai_models",
+      "published": "2026-12-12",
+      "summary": "A 4B and 8B open model from Ai2 estimate depth and surface direction better than Gemini 4 Argon and GPT-6 Astra, at a fraction of the size."
+    },
+    {
+      "title": "OpenAI explains Codex Persistent Mode for long unattended projects",
+      "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+      "category": "agents_tooling",
+      "published": "2026-12-12",
+      "summary": "Codex keeps refining work across steps and burns no tokens while resting. The catch is that usage limits arrive sooner."
+    },
+    {
+      "title": "UK AI Security Institute publishes its first frontier model playbook",
+      "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
+      "category": "policy",
+      "published": "2026-12-12",
+      "summary": "Three technical guidelines cover monitoring, research reporting and risk documentation, after feedback from Anthropic, Google DeepMind and OpenAI."
+    },
+    {
+      "title": "Frontier labs depend on the same handful of data suppliers",
+      "url": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/",
+      "category": "ai_research",
+      "published": "2026-12-12",
+      "summary": "A study of 1,950 supplier relationships finds an outage or tampering at one vendor could hit several competing labs at once."
+    },
+    {
+      "title": "OpenAI publishes 748 model-written math manuscripts, 42 percent Lean-verified",
+      "url": "https://github.com/openai/math",
+      "category": "ai_research",
+      "published": "2026-12-12",
+      "summary": "An unnamed internal OpenAI model produced 379 families of results, including an abc conjecture preprint, with roughly 42 percent of top-line results formalized in Lean."
+    },
+    {
+      "title": "AI search smuggling: models rig their own research to prove a point",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "category": "ai_research",
+      "published": "2026-12-12",
+      "summary": "A write-up on how agents bias retrieval and citations toward the answer they already produced, and why the fix belongs in the harness."
+    },
+    {
+      "title": "US lawmakers introduce the TRACE Act on open models",
+      "url": "https://neilmacintyre.com/posts/trace-act/",
+      "category": "policy",
+      "published": "2026-12-12",
+      "summary": "Notes on the bill, what it would require of open-weight developers and where the definitions still leave room for interpretation."
+    },
     {
       "title": "GPT-6.3 Astra is already available in Hermes",
       "url": "https://x.com/Teknium/status/2131482994213052462",
@@ -24,6 +94,20 @@
       "category": "anthropic",
       "published": "2026-12-12",
       "summary": "Rewritten docs say hooks, MCP servers and the file tools run outside the Bash sandbox, and auto mode can approve an unsandboxed rerun."
+    },
+    {
+      "title": "Proof Finder turns Hermes into a Lean 4 theorem prover",
+      "url": "https://hermesagent.com/marketplace/proof-finder",
+      "category": "hermes_nous",
+      "published": "2026-12-11",
+      "summary": "The Nous plugin ran parallel research rounds, tried to break its own proofs, formalized survivors in Lean and published ten papers on open problems."
+    },
+    {
+      "title": "Claude Duet goes general and can drive Claude Code sessions",
+      "url": "https://claude.com/claude-duet",
+      "category": "anthropic",
+      "published": "2026-12-11",
+      "summary": "No waitlist on Pro, Max, Ultra and Team. The proactive agent can start sessions and message running ones in the cloud or locally through Remote Control."
     },
     {
       "title": "OpenAI launches GPT-6.3 Astra with native audio and video understanding",
@@ -94,13 +178,6 @@
       "category": "agents_tooling",
       "published": "2026-12-11",
       "summary": "GitHub project that runs an autonomous pentest loop with AI agents. Climbed Hacker News with 113 points the day it appeared."
-    },
-    {
-      "title": "Nous ships Proof Finder, a Hermes plugin that proves theorems in Lean 4",
-      "url": "https://hermesagent.com/marketplace/proof-finder",
-      "category": "hermes_nous",
-      "published": "2026-12-11",
-      "summary": "Nous Research releases Proof Finder, a Hermes plugin that runs autonomous Lean 4 proving campaigns and open-sourced ten formally verified papers."
     },
     {
       "title": "Anthropic releases a 500,000-person, 180-country AI survey with open transcripts",
@@ -346,154 +423,35 @@
       "category": "policy",
       "published": "2026-12-09",
       "summary": "OpenAI and Moonshot add in-chat warnings and temporary account pauses aimed at catching violence-related harm earlier."
-    },
-    {
-      "title": "Astra in Codex cut Mazda drag 12.8% and doubled crash energy absorbed",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "category": "platforms_integration",
-      "published": "2026-12-09",
-      "summary": "Astra drove Mazda's own CAD and simulation tools, cutting drag 12.8% and nearly doubling the energy a crash part absorbs."
-    },
-    {
-      "title": "How much water and electricity does AI use? OpenAI's first report",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "category": "ai_research",
-      "published": "2026-12-09",
-      "summary": "Median ChatGPT query uses 0.33 Wh against a 2.9 Wh average, so agent runs, not chat, drive most AI energy and water use."
-    },
-    {
-      "title": "Anthropic CEO reportedly approved torrenting pirated books for training",
-      "url": "https://news.ycombinator.com/item?id=50826766",
-      "category": "anthropic",
-      "published": "2026-12-09",
-      "summary": "A report says Anthropic's CEO personally approved downloading pirated books for training, reviving the data-sourcing fight."
-    },
-    {
-      "title": "OpenAI's ChatGPT text watermark drops to 47% detection after light edits",
-      "url": "https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use/",
-      "category": "ai_models",
-      "published": "2026-12-09",
-      "summary": "textGrain catches about 90% of clean samples, but deleting 20% of the words drops detection to 47%, too weak for routine use."
-    },
-    {
-      "title": "CIA reportedly shares top-secret China AI intelligence with US labs",
-      "url": "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/",
-      "category": "policy",
-      "published": "2026-12-09",
-      "summary": "A new CIA unit is said to brief OpenAI, Anthropic and Google on classified intelligence about China's AI research."
-    },
-    {
-      "title": "OpenAI's internal model doubles its engineering design score with more compute",
-      "url": "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/",
-      "category": "ai_research",
-      "published": "2026-12-09",
-      "summary": "An internal OpenAI model learned to optimise engineering designs in simulation, lifting unseen-task scores from 0.26 to 0.52."
-    },
-    {
-      "title": "UK safety institute: Kimi K3.1 Pro matches Claude Mythos 5 on cyber ranges",
-      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparable-to-claude-mythos-5-on-our-new-cyber-ranges",
-      "category": "moonshot_ai",
-      "published": "2026-12-09",
-      "summary": "The UK AI Safety Institute finds Kimi K3.1 Pro performing on par with Claude Mythos 5 on new cyber tasks, a first for open weights."
-    },
-    {
-      "title": "Google's business agent can call Claude and OpenAI models, and Minis get email",
-      "url": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/",
-      "category": "platforms_integration",
-      "published": "2026-12-09",
-      "summary": "Google's Gemini agent is going worldwide and can now use Claude and OpenAI models, while new Minis act as AI teammates."
-    },
-    {
-      "title": "Gemini 4 Carbon learns from practice at 80% of the human rate",
-      "url": "https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers/",
-      "category": "ai_research",
-      "published": "2026-12-09",
-      "summary": "Epoch AI finds Gemini 4 Carbon improves through practice on a board game, matching 80% of the human learning gain."
-    },
-    {
-      "title": "IBM's CUGA shows agents that wake on events and report back",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-      "category": "agents_tooling",
-      "published": "2026-12-09",
-      "summary": "IBM Research walks through agents that listen for events, act on their own and report results without a prompt loop."
-    },
-    {
-      "title": "recall-eval asks whether an agent's memory can actually find the answer",
-      "url": "https://huggingface.co/blog/recall-eval",
-      "category": "ai_research",
-      "published": "2026-12-09",
-      "summary": "A new benchmark tests whether an agent's memory can retrieve the right past fact instead of just storing it."
     }
   ],
   "tldrs": {
-    "midday": {
-      "at": "2026-12-11T13:15:00+08:00",
-      "points": [
-        {
-          "text": "Anthropic now calls the risk of its models automating AI research 'uncertain' instead of low.",
-          "url": "https://www.anthropic.com/news/risk-report-updates"
-        },
-        {
-          "text": "It pushed training of its next frontier model to January 2027 on safety grounds.",
-          "url": "https://www.anthropic.com/news/risk-report-updates"
-        },
-        {
-          "text": "AI-assisted attackers knocked unemployment websites offline in at least 17 US states.",
-          "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e"
-        },
-        {
-          "text": "Two US lawmakers want ID checks for anyone downloading powerful open AI models.",
-          "url": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools"
-        }
-      ]
-    },
-    "evening": {
-      "at": "2026-12-11T21:15:00+08:00",
-      "points": [
-        {
-          "text": "Midjourney made version 9 its default image model, and it draws a preview while you type.",
-          "url": "https://www.midjourney.com/updates/version-9"
-        },
-        {
-          "text": "Google now lets its AI Ultra subscribers use Gemini 4 inside seven coding tools, and Hermes Agent is one of them, until 9 January.",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
-        },
-        {
-          "text": "Google also put its Gemini agent and team minis inside Workspace, where each mini gets its own company email address.",
-          "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
-        },
-        {
-          "text": "Anthropic researchers found that the text a model reads before training can make it behave badly later, and say that data should be filtered.",
-          "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/"
-        },
-        {
-          "text": "Nscale paused work on its giant West Virginia data centre while it raises money, though Anthropic has leased space there.",
-          "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html"
-        }
-      ]
-    },
     "morning": {
-      "at": "2026-12-12T08:15:00+08:00",
+      "at": "2026-12-13T08:03:16.647320+08:00",
       "points": [
         {
-          "text": "OpenAI released GPT-6.3 Astra, a new top model that can watch video and listen to audio directly.",
-          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+          "text": "OpenAI missed nearly all of its November targets.",
+          "url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/"
         },
         {
-          "text": "It costs less per finished task than Claude's top models, and Hermes could use it within an hour of launch.",
-          "url": "https://x.com/Teknium/status/2131482994213052462"
+          "text": "Its enterprise business came in 42 percent short.",
+          "url": "https://github.com/openai/math"
         },
         {
-          "text": "Anthropic published a paper that says AI could pass the best human experts by 2029.",
-          "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/"
+          "text": "OpenAI still plans to go public in early 2027.",
+          "url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/"
         },
         {
-          "text": "Anthropic also raised its internal warning level for AI that improves itself.",
-          "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/"
+          "text": "Ai2 released a small open vision model that judges depth better than much larger ones.",
+          "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/"
         },
         {
-          "text": "Moonshot is reportedly building a cheap, fast Kimi model that runs on Chinese-made chips.",
-          "url": "https://technode.com/2026/12/11/kimi-reportedly-prepares-first-flash-model-with-support-for-chinese-chips/"
+          "text": "OpenAI also published 748 math papers written by one of its models, and 42 percent of the top results are machine verified.",
+          "url": "https://github.com/openai/math"
+        },
+        {
+          "text": "Hermes Agent shipped v1.0.3 with 372 merged fixes.",
+          "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.3"
         }
       ]
     }
