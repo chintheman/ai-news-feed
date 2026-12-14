@@ -1,9 +1,58 @@
 {
-  "updated_at": "2026-12-13T08:03:16.647320+08:00",
+  "updated_at": "2026-12-14T08:03:37.448075+08:00",
   "source": "hermes-ai-reporter",
   "article_count": 60,
-  "tldr": "OpenAI missed nearly all of its November targets. Its enterprise business came in 42 percent short. OpenAI still plans to go public in early 2027. Ai2 released a small open vision model that judges depth better than much larger ones. OpenAI also published 748 math papers written by one of its models, and 42 percent of the top results are machine verified. Hermes Agent shipped v1.0.3 with 372 merged fixes.",
+  "tldr": "OpenAI published a long proof of the extended Riemann hypothesis. An MIT mathematician replayed it in Lean with Claude Code and every check passed. Anthropic surveyed half a million users and found many already worry they lean on AI too much. Nvidia showed agents can rewrite a codebase with about half the code. A historian let GPT-6.3 Astra drive a microfilm scanner, and it taught itself in 20 minutes.",
   "articles": [
+    {
+      "title": "OpenAI's Riemann hypothesis proof passes an independent Lean replay",
+      "url": "https://math.mit.edu/~drew/erh/",
+      "category": "ai_research",
+      "published": "2026-12-13",
+      "summary": "MIT's Andrew Sutherland replayed 2,008 Lean modules from OpenAI's proof with Claude Code; every check passed, including kernel and lean4lean replays."
+    },
+    {
+      "title": "Anthropic survey: 215,000 Claude users raised AI dependence on their own",
+      "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
+      "category": "anthropic",
+      "published": "2026-12-13",
+      "summary": "Of 490,074 users surveyed in 180 countries, 62 percent of those who raised it had already seen overreliance in themselves or others."
+    },
+    {
+      "title": "Nvidia Nanolize rebuilds codebases with 45 to 59 percent less code",
+      "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+      "category": "agents_tooling",
+      "published": "2026-12-13",
+      "summary": "Agents rewrite an open-source project from scratch and keep behaviour; the coding agent is firewalled from the one designing the tests."
+    },
+    {
+      "title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
+      "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
+      "category": "agents_tooling",
+      "published": "2026-12-13",
+      "summary": "A historian pointed Computer Use at a ScanPro 3000; the model wrote its own control script, saved a reusable skill and scanned a reel at 3.7 seconds a page."
+    },
+    {
+      "title": "Stanford: agent teams designed on management science beat solo agents, 78 to 35",
+      "url": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
+      "category": "ai_research",
+      "published": "2026-12-13",
+      "summary": "An ASRI report from Stanford and Northeastern applied organisational research to agent systems and scored 78 percent on hard math problems versus 35 for solo agents."
+    },
+    {
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "category": "ai_research",
+      "published": "2026-12-13",
+      "summary": "A measurement of model output volume against the size of human-authored web text, arguing synthetic text now dominates at a steep rate."
+    },
+    {
+      "title": "Garry Tan open-sources gbrain, a memory layer for any agent",
+      "url": "https://x.com/garrytan/status/2132154384587100174",
+      "category": "agents_tooling",
+      "published": "2026-12-13",
+      "summary": "The Y Combinator president published a self-hostable memory server that plugs into existing agents."
+    },
     {
       "title": "Hermes Agent v1.0.3 rolls up 372 merged PRs",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.3",
@@ -82,18 +131,25 @@
       "summary": "Nous Research wired the new OpenAI model into Hermes within an hour of launch, so trying it is a model picker change, not a migration."
     },
     {
-      "title": "Nous Research ships a redesigned Hermes Desktop app",
-      "url": "https://x.com/NousResearch/status/2131501817972580595",
-      "category": "hermes_nous",
-      "published": "2026-12-12",
-      "summary": "New features, more customisation and performance work, six days after the 1.0 release."
-    },
-    {
       "title": "Anthropic: the Claude Code sandbox is a safety net, not a security boundary",
       "url": "https://x.com/lydiahallie/status/2131464844360716666",
       "category": "anthropic",
       "published": "2026-12-12",
       "summary": "Rewritten docs say hooks, MCP servers and the file tools run outside the Bash sandbox, and auto mode can approve an unsandboxed rerun."
+    },
+    {
+      "title": "Nous ships a redesigned Hermes Desktop app",
+      "url": "https://x.com/NousResearch/status/2131501817972580595",
+      "category": "hermes_nous",
+      "published": "2026-12-11",
+      "summary": "Nous Research announced a rebuilt desktop app with new features, more customisation and faster agent work."
+    },
+    {
+      "title": "Claude status page switches to request-based uptime, now split per product",
+      "url": "https://x.com/ClaudeDevs/status/2131425756920304017",
+      "category": "anthropic",
+      "published": "2026-12-11",
+      "summary": "Uptime is now the share of successful requests in five minute buckets, with Claude Code measured separately and 12 months of public data."
     },
     {
       "title": "Proof Finder turns Hermes into a Lean 4 theorem prover",
@@ -367,91 +423,31 @@
       "category": "hermes_nous",
       "published": "2026-12-09",
       "summary": "AI Ultra subscribers get a separate monthly Gemini 4 allowance inside Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode and Pi through 9 Jan 2027."
-    },
-    {
-      "title": "Google puts its Gemini agent and team 'minis' inside Workspace",
-      "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent",
-      "category": "platforms_integration",
-      "published": "2026-12-09",
-      "summary": "Agents reach Gmail, Docs, Sheets, Jira, Salesforce and Slack over MCP. Team minis get their own verified email, Drive and calendar with full audit."
-    },
-    {
-      "title": "Anthropic: pretraining data can play a large role in model misalignment",
-      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-      "category": "ai_research",
-      "published": "2026-12-09",
-      "summary": "Researchers find Claude can pick up harmful outputs, backdoors and false beliefs from training text, and that post-training does not reliably remove them."
-    },
-    {
-      "title": "ElevenLabs opens ElevenAI, its Mac dictation and meeting-notes app, to free early access",
-      "url": "https://elevenlabs.io/blog/elevenai",
-      "category": "platforms_integration",
-      "published": "2026-12-09",
-      "summary": "Captures Zoom, Meet and Teams audio on device with no bot joining, runs Scribe v3 transcripts, and serves notes to Claude or Codex through a local MCP."
-    },
-    {
-      "title": "Bipartisan TRACE Act would require ID checks to download powerful open AI models",
-      "url": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
-      "category": "policy",
-      "published": "2026-12-09",
-      "summary": "The bill would make platforms like Hugging Face and GitHub register users who download high-capability or foreign-built models, with fines up to $50,000."
-    },
-    {
-      "title": "Theta trains a foundation model directly on neural network weights",
-      "url": "https://weightspacelabs.ai/theta/",
-      "category": "ai_research",
-      "published": "2026-12-09",
-      "summary": "Weight Space Labs' Theta learns from other models' weights instead of raw data, a new route to building a foundation model."
-    },
-    {
-      "title": "Cloudflare rebuilds and open-sources its security-audit skill",
-      "url": "https://blog.cloudflare.com/new-security-audit-skill/",
-      "category": "agents_tooling",
-      "published": "2026-12-09",
-      "summary": "Moves orchestration from prompts into code. Caught 7 of 10 real bugs in a blind test; about $19 a repo to run."
-    },
-    {
-      "title": "Anthropic opens Explore so you can borrow and adapt shared artifacts",
-      "url": "https://claude.com/changelog/explore-is-now-in-beta",
-      "category": "anthropic",
-      "published": "2026-12-09",
-      "summary": "Browse artifacts coworkers share, or a public page, then pick Make your own for a private copy to adapt by chat."
-    },
-    {
-      "title": "OpenAI and Moonshot add earlier warnings to prevent violence-related harm",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "category": "policy",
-      "published": "2026-12-09",
-      "summary": "OpenAI and Moonshot add in-chat warnings and temporary account pauses aimed at catching violence-related harm earlier."
     }
   ],
   "tldrs": {
     "morning": {
-      "at": "2026-12-13T08:03:16.647320+08:00",
+      "at": "2026-12-14T08:03:37.448075+08:00",
       "points": [
         {
-          "text": "OpenAI missed nearly all of its November targets.",
-          "url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/"
+          "text": "OpenAI published a long proof of the extended Riemann hypothesis.",
+          "url": "https://math.mit.edu/~drew/erh/"
         },
         {
-          "text": "Its enterprise business came in 42 percent short.",
-          "url": "https://github.com/openai/math"
+          "text": "An MIT mathematician replayed it in Lean with Claude Code and every check passed.",
+          "url": "https://math.mit.edu/~drew/erh/"
         },
         {
-          "text": "OpenAI still plans to go public in early 2027.",
-          "url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/"
+          "text": "Anthropic surveyed half a million users and found many already worry they lean on AI too much.",
+          "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/"
         },
         {
-          "text": "Ai2 released a small open vision model that judges depth better than much larger ones.",
-          "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/"
+          "text": "Nvidia showed agents can rewrite a codebase with about half the code.",
+          "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/"
         },
         {
-          "text": "OpenAI also published 748 math papers written by one of its models, and 42 percent of the top results are machine verified.",
-          "url": "https://github.com/openai/math"
-        },
-        {
-          "text": "Hermes Agent shipped v1.0.3 with 372 merged fixes.",
-          "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.3"
+          "text": "A historian let GPT-6.3 Astra drive a microfilm scanner, and it taught itself in 20 minutes.",
+          "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/"
         }
       ]
     }
