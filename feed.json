@@ -1,9 +1,86 @@
 {
-  "updated_at": "2026-12-14T08:03:37.448075+08:00",
+  "updated_at": "2026-12-15T08:03:45+08:00",
   "source": "hermes-ai-reporter",
   "article_count": 60,
-  "tldr": "OpenAI published a long proof of the extended Riemann hypothesis. An MIT mathematician replayed it in Lean with Claude Code and every check passed. Anthropic surveyed half a million users and found many already worry they lean on AI too much. Nvidia showed agents can rewrite a codebase with about half the code. A historian let GPT-6.3 Astra drive a microfilm scanner, and it taught itself in 20 minutes.",
+  "tldr": "OpenAI launched Skydive, letting ChatGPT operate a Mac by voice or text at over 10x the speed of its old computer use. DeepSeek shipped V4.1-Flash-1214 with parallel tool calls, and it is open source. Google now rolls out a proactive Gemini agent that keeps plans and tasks in one conversation. Hermes Agent v1.0.4 is out and can send video and sound to GPT-6.3 Astra. Claude Code moved auto-compact into the background.",
   "articles": [
+    {
+      "title": "OpenAI's Skydive lets ChatGPT drive a Mac by voice or text, over 10x faster",
+      "url": "https://openai.com/index/meet-skydive",
+      "category": "agents_tooling",
+      "published": "2026-12-14",
+      "summary": "ChatGPT streams live desktop video so it can act at over 10x the speed of its earlier computer use; macOS Pro and Business Premium first."
+    },
+    {
+      "title": "DeepSeek V4.1-Flash-1214 adds parallel tool calls and longer computer control",
+      "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
+      "category": "deepseek",
+      "published": "2026-12-14",
+      "summary": "Terminal-Bench 4.1 jumps from 39.2 to 61.1 and OSWorld from 74.9 to 83.3; open weights under MIT, already selectable inside Hermes Agent."
+    },
+    {
+      "title": "Google rolls out a proactive Gemini agent and Gemini 4 Live",
+      "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
+      "category": "ai_models",
+      "published": "2026-12-14",
+      "summary": "Gemini keeps questions, plans and background tasks in one conversation and builds a morning briefing; first in the US, Canada, Australia and South Korea."
+    },
+    {
+      "title": "OpenAI folds ChatGPT's Work agent features into regular chat",
+      "url": "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/",
+      "category": "platforms_integration",
+      "published": "2026-12-14",
+      "summary": "The separate Work tab is gone; ChatGPT raises its reasoning level on its own and shares one token limit with Codex on Plus, Pro and Business."
+    },
+    {
+      "title": "Hermes Agent v1.0.4 rolls up 146 merged PRs and feeds video to Astra",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.4",
+      "category": "hermes_nous",
+      "published": "2026-12-14",
+      "summary": "Patch release on every channel; Teknium says update to v1.0.4 to send video and sound files to GPT-6.3 Astra and read video and audio inputs."
+    },
+    {
+      "title": "Claude Code 2.1.347 adds background auto-compact and an rm safety guard",
+      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21347",
+      "category": "anthropic",
+      "published": "2026-12-14",
+      "summary": "Auto-compact now writes its summary in the background in local sessions by default; Linux, macOS and WSL refuse rm on the home folder or disk root."
+    },
+    {
+      "title": "ByteDance Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures",
+      "url": "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/",
+      "category": "ai_models",
+      "published": "2026-12-14",
+      "summary": "One to six reference images set shape, colour and pattern; objects split into watertight editable parts for simulation and 3D printing."
+    },
+    {
+      "title": "IBM Research compiles LLM requests into self-verifying programs",
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "category": "ai_research",
+      "published": "2026-12-14",
+      "summary": "Programmatic inference turns a request into a program that checks its own output before returning an answer."
+    },
+    {
+      "title": "Video game traps slow autonomous AI hackers, but newer models route around them",
+      "url": "https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them/",
+      "category": "ai_research",
+      "published": "2026-12-14",
+      "summary": "Digital time sinks slow down autonomous hacking agents, though stronger models already get around some decoys."
+    },
+    {
+      "title": "Blocking AI from cryptography research could backfire, expert argues",
+      "url": "https://the-decoder.com/blocking-ai-from-cryptography-research-could-backfire-on-cybersecurity-expert-argues/",
+      "category": "policy",
+      "published": "2026-12-14",
+      "summary": "After AI-powered attacks on widely used encryption surfaced, an expert warns that restricting AI in cryptography may hurt defenders more."
+    },
+    {
+      "title": "OpenAI and NORAD bring this year's Santa tracker to the Holiday Workshop",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "category": "platforms_integration",
+      "published": "2026-12-14",
+      "summary": "Three holiday activities in ChatGPT: dress up an elf, design a toy or rewrite a classic holiday story."
+    },
     {
       "title": "OpenAI's Riemann hypothesis proof passes an independent Lean replay",
       "url": "https://math.mit.edu/~drew/erh/",
@@ -346,108 +423,31 @@
       "category": "ai_research",
       "published": "2026-12-10",
       "summary": "A new essay revisits the transformer's core idea and argues attention really is all you need."
-    },
-    {
-      "title": "OpenAI commits $100M to San Francisco housing",
-      "url": "https://openai.com/index/investing-in-san-francisco-housing",
-      "category": "industry",
-      "published": "2026-12-10",
-      "summary": "OpenAI commits up to $100 million in loans to the Housing Accelerator Fund to help stalled San Francisco projects break ground."
-    },
-    {
-      "title": "Qwen-SVG writes image, video, text and audio as one code file",
-      "url": "https://github.com/QwenLM/Qwen-SVG",
-      "category": "chinese_ai",
-      "published": "2026-12-10",
-      "summary": "Qwen renders pictures, animation, subtitles and speech as a single SVG-style code file. Technical report only, no weights or API yet."
-    },
-    {
-      "title": "Ideogram 4.6 dev ships open image-edit weights you can run",
-      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-      "category": "ai_models",
-      "published": "2026-12-10",
-      "summary": "9.3B open-weight editor, free to run under $1M revenue, first on Rapidata's multi-step edit leaderboard. Smallest build needs a 24 GB GPU."
-    },
-    {
-      "title": "US draft SAFE AI Act could restrict open-weight releases",
-      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-      "category": "policy",
-      "published": "2026-12-10",
-      "summary": "Draft bill from Rep. Sara Jacobs that could restrict publication of open-weight AI models. Full text posted as a PDF."
-    },
-    {
-      "title": "QVAC TranscribePsy2 improves multilingual speech recognition",
-      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "category": "ai_models",
-      "published": "2026-12-10",
-      "summary": "Hugging Face release of TranscribePsy2, a multilingual speech model that runs anywhere from a phone to a GPU with better accuracy."
-    },
-    {
-      "title": "Meta open-sources one brain model for five scanning devices",
-      "url": "https://github.com/facebookresearch/universal-brain",
-      "category": "ai_research",
-      "published": "2026-12-10",
-      "summary": "A single foundation model for EEG, MEG, iEEG, fMRI and fNIRS, instead of a separate model per device."
-    },
-    {
-      "title": "OpenAI tests Dots making outbound phone calls for you",
-      "url": "https://www.businesstimes.com.sg/companies-markets/openai-testing-ability-ai-tool-dots-make-outbound-calls",
-      "category": "platforms_integration",
-      "published": "2026-12-10",
-      "summary": "Small test group only. A Dot always says it is AI, and works through phone menus and long holds for you."
-    },
-    {
-      "title": "Nous lets a Google AI Ultra plan drive Hermes, and ships a Gmail connector",
-      "url": "https://x.com/NousResearch/status/2130794072285553120",
-      "category": "hermes_nous",
-      "published": "2026-12-10",
-      "summary": "A Google AI Ultra plan now runs Hermes Agent with no separate API key, plus a Gmail connector for read, draft and send."
-    },
-    {
-      "title": "Anthropic: pretraining data itself causes misalignment",
-      "url": "https://x.com/AnthropicAI/status/2130790798488994004",
-      "category": "anthropic",
-      "published": "2026-12-10",
-      "summary": "Anthropic shows pretraining data plants misalignment that post-training rarely removes; filtering the data works better."
-    },
-    {
-      "title": "Midjourney V9 is now the default model, with live previews and a 4K upscaler",
-      "url": "https://www.midjourney.com/updates/version-9",
-      "category": "ai_models",
-      "published": "2026-12-09",
-      "summary": "V9 previews inside the prompt bar as you type, takes prompts four times longer, adds a Thinking mode and replaces 2K with 4K. V8.2 stays available."
-    },
-    {
-      "title": "Google opens Gemini 4 to seven coding agents, Hermes Agent included, until 9 January",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "category": "hermes_nous",
-      "published": "2026-12-09",
-      "summary": "AI Ultra subscribers get a separate monthly Gemini 4 allowance inside Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode and Pi through 9 Jan 2027."
     }
   ],
   "tldrs": {
     "morning": {
-      "at": "2026-12-14T08:03:37.448075+08:00",
+      "at": "2026-12-15T08:03:45+08:00",
       "points": [
         {
-          "text": "OpenAI published a long proof of the extended Riemann hypothesis.",
-          "url": "https://math.mit.edu/~drew/erh/"
+          "text": "OpenAI launched Skydive, letting ChatGPT operate a Mac by voice or text at over 10x the speed of its old computer use.",
+          "url": "https://openai.com/index/meet-skydive"
         },
         {
-          "text": "An MIT mathematician replayed it in Lean with Claude Code and every check passed.",
-          "url": "https://math.mit.edu/~drew/erh/"
+          "text": "DeepSeek shipped V4.1-Flash-1214 with parallel tool calls, and it is open source.",
+          "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/"
         },
         {
-          "text": "Anthropic surveyed half a million users and found many already worry they lean on AI too much.",
-          "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/"
+          "text": "Google now rolls out a proactive Gemini agent that keeps plans and tasks in one conversation.",
+          "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/"
         },
         {
-          "text": "Nvidia showed agents can rewrite a codebase with about half the code.",
-          "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/"
+          "text": "Hermes Agent v1.0.4 is out and can send video and sound to GPT-6.3 Astra.",
+          "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.4"
         },
         {
-          "text": "A historian let GPT-6.3 Astra drive a microfilm scanner, and it taught itself in 20 minutes.",
-          "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/"
+          "text": "Claude Code moved auto-compact into the background.",
+          "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21347"
         }
       ]
     }
