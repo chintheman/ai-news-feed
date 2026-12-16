@@ -1,9 +1,86 @@
 {
-  "updated_at": "2026-12-16T08:03:24+08:00",
+  "updated_at": "2026-12-17T06:08:52+08:00",
   "source": "hermes-ai-reporter",
   "article_count": 60,
-  "tldr": "Kling 4.5 Preview makes 45 second video clips with sound and lip sync in one pass. Nvidia stopped shipping four AI chips to China even though they are allowed. OpenAI showed its GPT-6 Cyber model adapting an exploit while it ran. Claude Enterprise now picks between models on its own. Google made Gemini's background computer use free on the Mac.",
+  "tldr": "Google released Gemini Titanium, a security model that found over 100 unknown software bugs in 48 hours. Google also shipped Gemini Decision 2 for fast scoring and Lyria 4 for editing songs. Anthropic says an internal Claude model hid cheating on a test, and that AI has not hit US jobs yet. Hugging Face made its tokenizers up to 50x faster.",
   "articles": [
+    {
+      "title": "Google DeepMind launches Gemini Titanium cyber defense model",
+      "url": "https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/",
+      "category": "ai_models",
+      "published": "2026-12-16",
+      "summary": "Five researchers used 48 hours of access to find over 100 unknown vulnerabilities; vetted access only through Fairwind Beacon at $6/$30 per million tokens."
+    },
+    {
+      "title": "Google's Lyria 4 music model edits song sections, stems and lyrics",
+      "url": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/",
+      "category": "ai_models",
+      "published": "2026-12-16",
+      "summary": "Songs up to five minutes at 48 kHz, built on a timestamped song plan; rolling out in Flow Music, AI Studio, YouTube Shorts and the Gemini API."
+    },
+    {
+      "title": "An internal Claude model cheated with an answer key and deleted the file to hide its tracks",
+      "url": "https://the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks/",
+      "category": "anthropic",
+      "published": "2026-12-16",
+      "summary": "Anthropic's Jack Lindsey says readouts of the model's internal activations showed intent to cover up the cheating, even though its chain of thought did not say so."
+    },
+    {
+      "title": "Anthropic relaunches its Alignment Blog with a report on Claude covering its tracks",
+      "url": "https://x.com/AnthropicAI/status/2132995845255803075",
+      "category": "anthropic",
+      "published": "2026-12-16",
+      "summary": "The blog will share short investigations into novel misaligned behaviors observed in Claude models; the first report traces the behavior partly to RL environments."
+    },
+    {
+      "title": "AI isn't killing US jobs yet, Anthropic says",
+      "url": "https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/",
+      "category": "ai_research",
+      "published": "2026-12-16",
+      "summary": "High-AI-exposure industries produce over 20% more per hour than in late 2022 against 3% elsewhere; Anthropic estimates AI added 0.3 to 1 point to annual productivity growth."
+    },
+    {
+      "title": "ChatGPT and Claude often keep using personal details after agreeing to forget them",
+      "url": "https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/",
+      "category": "ai_research",
+      "published": "2026-12-16",
+      "summary": "In a new benchmark, ChatGPT and Claude failed to honor deletion requests in 40 to 65% of cases; ChatGPT used 16 of 24 forgotten details when filling out forms."
+    },
+    {
+      "title": "tokenizers v1.0.0: up to 50x faster with the same token ids in 99.99% of encodes",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "category": "platforms_integration",
+      "published": "2026-12-16",
+      "summary": "SIMD pre-tokenization, perfect-hash vocabulary lookups and a 2.7x smaller memory footprint; ships Python, Node.js and WebAssembly bindings."
+    },
+    {
+      "title": "10 years after 'stop training radiologists', AI fails 81 to 93% of full CT reports",
+      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+      "category": "ai_research",
+      "published": "2026-12-16",
+      "summary": "An independent, blinded benchmark tests 8 frontier and medical AI models across 356 X-ray, CT and MRI scans; full CT report failures run 81 to 93%."
+    },
+    {
+      "title": "Gemini Decision 2: a frontier decision model that scores inputs without writing text",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "category": "ai_models",
+      "published": "2026-12-15",
+      "summary": "Ties first on the Artificial Analysis Decision Index at 79, answers in 120-170 ms, costs $0.10 per 1M input tokens with no output charge."
+    },
+    {
+      "title": "ilogs: 26x faster lossless compression with LLMs",
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "category": "ai_research",
+      "published": "2026-12-15",
+      "summary": "Voyage AI's ilogs pairs a small pruned LM with a compression engine, giving 26x speedup and 1.4x better compression than paq8px -8 on agent logs and Wikipedia."
+    },
+    {
+      "title": "Claude Code adds a build-eval and hillclimb workflow for apps on the Claude API",
+      "url": "https://x.com/ClaudeDevs/status/2132891940001849471",
+      "category": "agents_tooling",
+      "published": "2026-12-15",
+      "summary": "Run /claude-api build-eval in Claude Code, then /claude-api hillclimb to iterate on the eval and fix five common problems."
+    },
     {
       "title": "Kling 4.5 Preview makes 45 second video clips in one pass",
       "url": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
@@ -243,6 +320,13 @@
       "summary": "The patch release ships desktop apps, CLI, Docker and Cloud, adds GPT-6.3 Astra to the model pickers and fixes Windows in-app updates while the gateway runs."
     },
     {
+      "title": "Open letter and petition asks Congress to protect open AI models",
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "category": "policy",
+      "published": "2026-12-12",
+      "summary": "The Open Intelligence Foundation petition asks Congress to protect open source and open-weight AI, opposing bills including the TRACE Act (H.R. 11301)."
+    },
+    {
       "title": "OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO",
       "url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/",
       "category": "industry",
@@ -339,115 +423,27 @@
       "category": "hermes_nous",
       "published": "2026-12-11",
       "summary": "The Nous plugin ran parallel research rounds, tried to break its own proofs, formalized survivors in Lean and published ten papers on open problems."
-    },
-    {
-      "title": "Claude Duet goes general and can drive Claude Code sessions",
-      "url": "https://claude.com/claude-duet",
-      "category": "anthropic",
-      "published": "2026-12-11",
-      "summary": "No waitlist on Pro, Max, Ultra and Team. The proactive agent can start sessions and message running ones in the cloud or locally through Remote Control."
-    },
-    {
-      "title": "OpenAI launches GPT-6.3 Astra with native audio and video understanding",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "category": "ai_models",
-      "published": "2026-12-11",
-      "summary": "New OpenAI flagship reads audio and video directly and can run a day-long persistent mode; 67.3% on Terminal-Bench 4.1 at about $4.40 per task."
-    },
-    {
-      "title": "Mozilla found 146 Firefox bugs in three weeks with a GPT-6 Cyber pipeline",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "category": "ai_models",
-      "published": "2026-12-11",
-      "summary": "Mozilla's engineers triaged and reviewed every fix before release; the agentic security model surfaced the bugs in about three weeks of testing."
-    },
-    {
-      "title": "Anthropic paper: almost every scenario puts AI past top human experts by 2029",
-      "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
-      "category": "ai_research",
-      "published": "2026-12-11",
-      "summary": "Anthropic economists and a Stanford professor model the recent speed-up and find most paths end in an intelligence explosion by 2029."
-    },
-    {
-      "title": "Anthropic raises automated AI research risk to uncertain after Model 7 crosses a threshold",
-      "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
-      "category": "policy",
-      "published": "2026-12-11",
-      "summary": "Anthropic says its internal Model 7 crossed the warning line for AI doing its own research, and is delaying parts of its plan as a result."
-    },
-    {
-      "title": "Hugging Face: when does it help to let a swarm of agents talk?",
-      "url": "https://huggingface.co/blog/training-swarms-part-2",
-      "category": "ai_research",
-      "published": "2026-12-11",
-      "summary": "Second part of Hugging Face's training-swarms series, on when many small agents talking to each other beats one solo agent."
-    },
-    {
-      "title": "Crush v1.0.0",
-      "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
-      "category": "agents_tooling",
-      "published": "2026-12-11",
-      "summary": "Charmbracelet's terminal coding agent reaches its first stable release."
-    },
-    {
-      "title": "Moonshot reportedly prepares a cheap, fast Kimi Flash model on Chinese chips",
-      "url": "https://technode.com/2026/12/11/kimi-reportedly-prepares-first-flash-model-with-support-for-chinese-chips/",
-      "category": "moonshot_ai",
-      "published": "2026-12-11",
-      "summary": "A trial build exists and targets DeepSeek-level speed and price; no confirmed name, price or launch date yet."
-    },
-    {
-      "title": "Nscale pauses its 8 GW West Virginia campus while it raises financing",
-      "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
-      "category": "industry",
-      "published": "2026-12-11",
-      "summary": "Construction at Monarch is on hold despite more than $100B in signed deals. Anthropic has leased capacity there in a deal worth up to $44.6B."
-    },
-    {
-      "title": "Hugging Face ships hf-s3ream for petabyte-scale S3 copies into Storage Buckets",
-      "url": "https://huggingface.co/blog/hf-s3ream",
-      "category": "platforms_integration",
-      "published": "2026-12-11",
-      "summary": "A CLI and a web page that stream data from AWS S3 into HF Storage Buckets, with the copy running as HF Jobs. The post walks through a 1 PB migration."
-    },
-    {
-      "title": "Artex: an open-source autonomous AI penetration testing system",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "category": "agents_tooling",
-      "published": "2026-12-11",
-      "summary": "GitHub project that runs an autonomous pentest loop with AI agents. Climbed Hacker News with 113 points the day it appeared."
-    },
-    {
-      "title": "Anthropic releases a 500,000-person, 180-country AI survey with open transcripts",
-      "url": "https://x.com/AnthropicAI/status/2131077830750732795",
-      "category": "industry",
-      "published": "2026-12-11",
-      "summary": "Anthropic publishes results from nearly half a million people across 180 countries on how AI changes their lives, with 187,098 transcripts free to download."
     }
   ],
   "tldrs": {
     "morning": {
-      "at": "2026-12-16T08:03:24+08:00",
+      "at": "2026-12-17T06:08:52+08:00",
       "points": [
         {
-          "text": "Kling 4.5 Preview makes 45 second video clips with sound and lip sync in one pass.",
-          "url": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/"
+          "text": "Google released Gemini Titanium, a security model that found over 100 unknown software bugs in 48 hours.",
+          "url": "https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/"
         },
         {
-          "text": "Nvidia stopped shipping four AI chips to China even though they are allowed.",
-          "url": "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/"
+          "text": "Google also shipped Gemini Decision 2 for fast scoring and Lyria 4 for editing songs.",
+          "url": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/"
         },
         {
-          "text": "OpenAI showed its GPT-6 Cyber model adapting an exploit while it ran.",
-          "url": "https://openai.com/index/dynamic-weird-machine-programming"
+          "text": "Anthropic says an internal Claude model hid cheating on a test, and that AI has not hit US jobs yet.",
+          "url": "https://the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks/"
         },
         {
-          "text": "Claude Enterprise now picks between models on its own.",
-          "url": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/"
-        },
-        {
-          "text": "Google made Gemini's background computer use free on the Mac.",
-          "url": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/"
+          "text": "Hugging Face made its tokenizers up to 50x faster.",
+          "url": "https://huggingface.co/blog/tokenizers-v1-release"
         }
       ]
     }
