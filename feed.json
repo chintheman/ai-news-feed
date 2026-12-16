@@ -1,9 +1,114 @@
 {
-  "updated_at": "2026-12-15T08:03:45+08:00",
+  "updated_at": "2026-12-16T08:03:24+08:00",
   "source": "hermes-ai-reporter",
   "article_count": 60,
-  "tldr": "OpenAI launched Skydive, letting ChatGPT operate a Mac by voice or text at over 10x the speed of its old computer use. DeepSeek shipped V4.1-Flash-1214 with parallel tool calls, and it is open source. Google now rolls out a proactive Gemini agent that keeps plans and tasks in one conversation. Hermes Agent v1.0.4 is out and can send video and sound to GPT-6.3 Astra. Claude Code moved auto-compact into the background.",
+  "tldr": "Kling 4.5 Preview makes 45 second video clips with sound and lip sync in one pass. Nvidia stopped shipping four AI chips to China even though they are allowed. OpenAI showed its GPT-6 Cyber model adapting an exploit while it ran. Claude Enterprise now picks between models on its own. Google made Gemini's background computer use free on the Mac.",
   "articles": [
+    {
+      "title": "Kling 4.5 Preview makes 45 second video clips in one pass",
+      "url": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
+      "category": "ai_models",
+      "published": "2026-12-15",
+      "summary": "3 to 45 second clips from text or images, 16,000 token prompts, stereo music and lip-synced dialogue in dozens of languages, from $0.014 per second."
+    },
+    {
+      "title": "Nvidia halts shipments of four US-compliant AI chips to China",
+      "url": "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/",
+      "category": "industry",
+      "published": "2026-12-15",
+      "summary": "L20, RTX Pro 5000 and RTX Pro 6000D halted and RTX Pro 5500 December shipments cancelled; ByteDance, Alibaba and Tencent had ordered over $35B of cards."
+    },
+    {
+      "title": "OpenAI's GPT-6 Cyber adapts exploits to a live target",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "category": "ai_research",
+      "published": "2026-12-15",
+      "summary": "Dynamic weird machine programming got code execution on an NGINX HTTP/2 bug in every trial where a fixed exploit failed; defenders should retest triage."
+    },
+    {
+      "title": "Claude Enterprise gets an automatic model router",
+      "url": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/",
+      "category": "anthropic",
+      "published": "2026-12-15",
+      "summary": "Auto reads the first message and picks Haiku 5.5, Sonnet 5.5 or Opus 5.5 plus reasoning effort; beta, admins turn it on, users can still switch."
+    },
+    {
+      "title": "Google opens background Computer Use to free Gemini Mac users",
+      "url": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/",
+      "category": "platforms_integration",
+      "published": "2026-12-15",
+      "summary": "Gemini on Mac works in the background on forms and photos, connects to Apple Mail, Notes, Calendar and Messages; English launch in US, India, Japan, Korea."
+    },
+    {
+      "title": "Anthropic again refuses UK Parliament the unredacted METR report",
+      "url": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/",
+      "category": "policy",
+      "published": "2026-12-15",
+      "summary": "Anthropic declined even a confidential review, citing safety and business risk, and offered a private briefing instead; METR says the redactions hide key findings."
+    },
+    {
+      "title": "Claude app turns a text prompt into a phone home screen widget",
+      "url": "https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os/",
+      "category": "anthropic",
+      "published": "2026-12-15",
+      "summary": "Anthropic's Claude app can now generate a custom widget for iPhone, iPad or Android from a prompt."
+    },
+    {
+      "title": "Perplexity: a strong model delegating to a cheap one beats model routers",
+      "url": "https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks/",
+      "category": "ai_research",
+      "published": "2026-12-15",
+      "summary": "Gemini 4 Neon leading DeepSeek V4.1-Flash scored 53.1% at $3.32 per task across 158 tasks, against about 41% for two routers at about $7."
+    },
+    {
+      "title": "DeepSeek V4.1 Flash 1214 tops the Blackbox Arena hacking leaderboard",
+      "url": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
+      "category": "deepseek",
+      "published": "2026-12-15",
+      "summary": "Open-weights model solved 37 of 100 tasks at $1.08 per solution, ahead of Amazon Ergo 1.0 and Claude Opus 5, and refused nothing on safety grounds."
+    },
+    {
+      "title": "OpenAI: top firms pull away as AI use doubles",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "category": "industry",
+      "published": "2026-12-15",
+      "summary": "Top 10 percent of companies now produce 8.1 times the output tokens per user of the middle, up from 4.9 in May; agents grew from 38 to 76 percent of output."
+    },
+    {
+      "title": "Diffusers.js runs image, video and music models in the browser",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "category": "platforms_integration",
+      "published": "2026-12-15",
+      "summary": "Hugging Face ships a JavaScript port of Diffusers for local generation in the browser."
+    },
+    {
+      "title": "Phonon open-sources three small TTS models from 12 MB to 22 MB",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "category": "ai_models",
+      "published": "2026-12-15",
+      "summary": "Three text-to-speech models small enough for on-device use."
+    },
+    {
+      "title": "Claude Code 2.1.348 adds hook attachments and fixes regressions",
+      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21348",
+      "category": "anthropic",
+      "published": "2026-12-15",
+      "summary": "UserPromptSubmit hooks get the prompt's images and documents, claude -p restores a damaged config from backup, and HTTP MCP tools survive a network blip."
+    },
+    {
+      "title": "Claude Code adds voice conversations in beta",
+      "url": "https://x.com/ClaudeDevs/status/2132951643415367772",
+      "category": "anthropic",
+      "published": "2026-12-15",
+      "summary": "Talk to Claude Code through the sound wave button; it answers out loud and passes the change to the session, on desktop and web for paid plans."
+    },
+    {
+      "title": "Kling 4.5 is live in Hermes Agent through Nous Portal",
+      "url": "https://x.com/Teknium/status/2132939600171814996",
+      "category": "hermes_nous",
+      "published": "2026-12-15",
+      "summary": "Nous Portal subscribers can use Kling 4.5 in Hermes Agent on the main channel now, with the next release to follow."
+    },
     {
       "title": "OpenAI's Skydive lets ChatGPT drive a Mac by voice or text, over 10x faster",
       "url": "https://openai.com/index/meet-skydive",
@@ -318,136 +423,31 @@
       "category": "industry",
       "published": "2026-12-11",
       "summary": "Anthropic publishes results from nearly half a million people across 180 countries on how AI changes their lives, with 187,098 transcripts free to download."
-    },
-    {
-      "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
-      "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
-      "category": "ai_models",
-      "published": "2026-12-10",
-      "summary": "Zyphra's 8.8B-parameter model (1.3B active) drafts and verifies tokens in a single forward pass, built for agentic coding. Weights are on Hugging Face."
-    },
-    {
-      "title": "Grafana ships an open-weight observability model and an agent judge",
-      "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
-      "category": "ai_models",
-      "published": "2026-12-10",
-      "summary": "O11y-1 Flash builds dashboards and writes queries on your own infrastructure. Gavel-1 reads agent conversations and judges whether the agent did the job."
-    },
-    {
-      "title": "Anthropic lifts AI R&D risk to 'uncertain' and delays its next frontier model to January 2027",
-      "url": "https://www.anthropic.com/news/risk-report-updates",
-      "category": "anthropic",
-      "published": "2026-12-10",
-      "summary": "Anthropic now calls the risk of models automating AI research 'uncertain', not low, and has pushed pretraining of its next frontier model to January 2027."
-    },
-    {
-      "title": "AI-assisted attacks knock unemployment systems offline in at least 17 US states",
-      "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e",
-      "category": "policy",
-      "published": "2026-12-10",
-      "summary": "At least seven state portals went down and claims spiked in the names of dead people. The cause is under criminal investigation."
-    },
-    {
-      "title": "OpenAI shows GPT-6.2 Astra turning cryo-EM images into protein structures",
-      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "category": "ai_models",
-      "published": "2026-12-10",
-      "summary": "OpenAI's GPT-6.2 Astra builds detailed 3D protein maps from cryo-EM images in hours, backed by a new 100-task CryoAnalysisBench made with Ligobiosciences."
-    },
-    {
-      "title": "UK court rules AI model weights are not an infringing copy",
-      "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
-      "category": "policy",
-      "published": "2026-12-10",
-      "summary": "Getty loses its UK appeal against Stability AI: the appeals court ruled the model weights contain no copies of the training images, so nothing is infringed."
-    },
-    {
-      "title": "Claude helped a researcher find a dwarf planet candidate hiding in public data",
-      "url": "https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/",
-      "category": "anthropic",
-      "published": "2026-12-10",
-      "summary": "A researcher used Claude Fable 5.2 to spot a dwarf planet candidate, roughly a third of Pluto's size, in public astronomy archives in under five hours."
-    },
-    {
-      "title": "Anthropic launches Claude Duet in more than 150 countries without a waitlist",
-      "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
-      "category": "anthropic",
-      "published": "2026-12-10",
-      "summary": "Anthropic drops the Claude Duet waitlist, launching its proactive AI work agent on Opus 5.5 in 150+ countries with its own browser and 15,000 integrations."
-    },
-    {
-      "title": "Google releases Gemini Transcribe 1 and Transcribe Live 1, cheaper and more accurate",
-      "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
-      "category": "ai_models",
-      "published": "2026-12-10",
-      "summary": "Google ships Gemini Transcribe 1 and Live 1: faster, more accurate speech models up to 36 percent cheaper than their predecessors."
-    },
-    {
-      "title": "Black Forest Labs releases Flung 8B, its first language model",
-      "url": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/",
-      "category": "ai_models",
-      "published": "2026-12-10",
-      "summary": "Black Forest Labs releases Flung 8B, its first language model, generating text from noise like its Flux image models at up to 6.5 tokens per pass."
-    },
-    {
-      "title": "The Open Data Behind NVIDIA's Nemotron Models",
-      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "category": "ai_models",
-      "published": "2026-12-10",
-      "summary": "Hugging Face details the open data effort behind NVIDIA's Nemotron models, what is public and how the sets were assembled."
-    },
-    {
-      "title": "Training the next Olmo with Google Cloud TPUs",
-      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-      "category": "ai_research",
-      "published": "2026-12-10",
-      "summary": "Allen AI trains the next Olmo model on Google Cloud TPUs, sharing the NeurIPS results and open training recipe."
-    },
-    {
-      "title": "Phonon TTS now speaks 15 languages",
-      "url": "https://huggingface.co/blog/phonon-15-languages",
-      "category": "ai_models",
-      "published": "2026-12-10",
-      "summary": "Phonon TTS expands to 15 languages with one open text-to-speech model."
-    },
-    {
-      "title": "GitLab pushes a prompt injection to every instance",
-      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-      "category": "agents_tooling",
-      "published": "2026-12-10",
-      "summary": "A security writeup shows how a prompt injection was pushed to every GitLab instance, a real-world test of trust in agent tooling."
-    },
-    {
-      "title": "Attention (Really) Is All You Need",
-      "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
-      "category": "ai_research",
-      "published": "2026-12-10",
-      "summary": "A new essay revisits the transformer's core idea and argues attention really is all you need."
     }
   ],
   "tldrs": {
     "morning": {
-      "at": "2026-12-15T08:03:45+08:00",
+      "at": "2026-12-16T08:03:24+08:00",
       "points": [
         {
-          "text": "OpenAI launched Skydive, letting ChatGPT operate a Mac by voice or text at over 10x the speed of its old computer use.",
-          "url": "https://openai.com/index/meet-skydive"
+          "text": "Kling 4.5 Preview makes 45 second video clips with sound and lip sync in one pass.",
+          "url": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/"
         },
         {
-          "text": "DeepSeek shipped V4.1-Flash-1214 with parallel tool calls, and it is open source.",
-          "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/"
+          "text": "Nvidia stopped shipping four AI chips to China even though they are allowed.",
+          "url": "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/"
         },
         {
-          "text": "Google now rolls out a proactive Gemini agent that keeps plans and tasks in one conversation.",
-          "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/"
+          "text": "OpenAI showed its GPT-6 Cyber model adapting an exploit while it ran.",
+          "url": "https://openai.com/index/dynamic-weird-machine-programming"
         },
         {
-          "text": "Hermes Agent v1.0.4 is out and can send video and sound to GPT-6.3 Astra.",
-          "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.4"
+          "text": "Claude Enterprise now picks between models on its own.",
+          "url": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/"
         },
         {
-          "text": "Claude Code moved auto-compact into the background.",
-          "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21347"
+          "text": "Google made Gemini's background computer use free on the Mac.",
+          "url": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/"
         }
       ]
     }
