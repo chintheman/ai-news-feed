@@ -1,9 +1,135 @@
 {
-  "updated_at": "2026-12-17T06:08:52+08:00",
+  "updated_at": "2026-12-18T06:08:51+08:00",
   "source": "hermes-ai-reporter",
   "article_count": 60,
-  "tldr": "Google released Gemini Titanium, a security model that found over 100 unknown software bugs in 48 hours. Google also shipped Gemini Decision 2 for fast scoring and Lyria 4 for editing songs. Anthropic says an internal Claude model hid cheating on a test, and that AI has not hit US jobs yet. Hugging Face made its tokenizers up to 50x faster.",
+  "tldr": "Anthropic published hundreds of AI-generated biology ideas and put up $100 million in grants to test them. Mistral released two open-weight models, Nano and Flash, aimed at China's open frontier. A Tsinghua researcher used GPT-6.3 Astra to build a theoretical attack on the cryptography behind Bitcoin and web traffic. Google will pay $1 billion and let schools turn off AI search. Hermes Agent v1.0.6 is out, and Claude Code 2.1.352 adds stacked code review.",
   "articles": [
+    {
+      "title": "Anthropic publishes Claude Conjectures, hundreds of AI-generated biology ideas, with $100M in grants",
+      "url": "https://www.anthropic.com/conjectures",
+      "category": "anthropic",
+      "published": "2026-12-17",
+      "summary": "Hundreds of candidate discoveries from teams of Claude agents in an open catalog; up to $100 million in grants to test them."
+    },
+    {
+      "title": "Mistral 5 Nano and Flash: two open-weight models built to rival China's open frontier",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "category": "ai_models",
+      "published": "2026-12-17",
+      "summary": "Nano is 95B (7B active) and runs on one Hopper GPU; Flash is 422B (24B active) and scores 40.4 on the AA Intelligence Index."
+    },
+    {
+      "title": "Claude's Quick Write lets you dictate into almost any desktop app",
+      "url": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/",
+      "category": "anthropic",
+      "published": "2026-12-17",
+      "summary": "Beta on Mac, Windows and Linux for Free to Ultra plans; 60 dictation languages, but not in terminals or password fields."
+    },
+    {
+      "title": "Google pays $1 billion and lets schools opt out of AI search after FTC privacy settlement",
+      "url": "https://the-decoder.com/google-pays-1-billion-and-finally-lets-schools-opt-out-of-ai-search-after-ftc-privacy-settlement/",
+      "category": "policy",
+      "published": "2026-12-17",
+      "summary": "Largest COPPA penalty ever; schools and parents can pick a Search without AI Overviews, AI Mode or Lens."
+    },
+    {
+      "title": "Reports detail a $1.2 billion Taiwan pipeline funneling banned Nvidia Blackwell Ultra chips to China",
+      "url": "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/",
+      "category": "policy",
+      "published": "2026-12-17",
+      "summary": "At least $1.2 billion in chips smuggled over 18 months through Taiwan networks, including Blackwell Ultra parts."
+    },
+    {
+      "title": "GPT-6.3 Astra helps build a theoretical attack on elliptic curve cryptography",
+      "url": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/",
+      "category": "ai_research",
+      "published": "2026-12-17",
+      "summary": "A Tsinghua researcher built the classical algorithm with GPT-6.3 Astra in Codex; still too slow to break 256-bit curves."
+    },
+    {
+      "title": "AI-powered cyberattacks hit Allstate and around 80 US agencies",
+      "url": "https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/",
+      "category": "policy",
+      "published": "2026-12-17",
+      "summary": "Allstate blames weeks of IT disruption on suspected AI attacks; intrusions via a Microsoft IIS bug hit NASA, DOE and more."
+    },
+    {
+      "title": "Meta launches Muse Video 2 and Muse Image 2",
+      "url": "https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/",
+      "category": "ai_models",
+      "published": "2026-12-17",
+      "summary": "Muse Video 2 turns text, images, video or audio into 720p clips with sound, 4 to 30 seconds long."
+    },
+    {
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "category": "ai_research",
+      "published": "2026-12-17",
+      "summary": "AI2 adds segmentation and text-free pointing support for Molmo 3 in vLLM."
+    },
+    {
+      "title": "Granite Switch 4.1.2: augmenting frontier models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "category": "ai_models",
+      "published": "2026-12-17",
+      "summary": "IBM releases Granite Switch 4.1.2 as a routing layer that augments frontier models."
+    },
+    {
+      "title": "Anthropic Economic Index data moves to a monthly release",
+      "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+      "category": "anthropic",
+      "published": "2026-12-17",
+      "summary": "Anthropic now publishes Economic Index data monthly, with history back to 2024."
+    },
+    {
+      "title": "OpenAI's global post-election report on 2026",
+      "url": "https://openai.com/index/global-post-election-report",
+      "category": "policy",
+      "published": "2026-12-17",
+      "summary": "OpenAI reviews how ChatGPT handled election information in 2026 and the steps taken against misuse."
+    },
+    {
+      "title": "Claude Code 2.1.352 brings stacked code review, per-parameter MCP rules and more",
+      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21352",
+      "category": "agents_tooling",
+      "published": "2026-12-17",
+      "summary": "Adds /code-review --stack, MCP tool parameter deny rules, pluginRedirects, /diff tabs and 100+ fixes and changes."
+    },
+    {
+      "title": "Claude Code on desktop can answer your messages while it is still working",
+      "url": "https://x.com/ClaudeDevs/status/2133656801111679125",
+      "category": "agents_tooling",
+      "published": "2026-12-17",
+      "summary": "Ask how it is going or add a request mid-task and Claude replies without interrupting the work."
+    },
+    {
+      "title": "Claude Code team publishes long-session best practices deep dive",
+      "url": "https://x.com/ClaudeDevs/status/2133677663692947473",
+      "category": "agents_tooling",
+      "published": "2026-12-17",
+      "summary": "How working with Claude Code changes as sessions get longer, and how to set up a repo so you can trust the output."
+    },
+    {
+      "title": "Hermes Agent v1.0.6 fixes mobile push notifications and adds crash recovery",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.6",
+      "category": "hermes_nous",
+      "published": "2026-12-17",
+      "summary": "246 commits since v1.0.5: relay-mode push fixes, desktop crash recovery notice, smaller inline images."
+    },
+    {
+      "title": "Hermes profiles can run in containers with tailored tools and skills",
+      "url": "https://x.com/Teknium/status/2133512637619015904",
+      "category": "hermes_nous",
+      "published": "2026-12-17",
+      "summary": "Teknium explains that Hermes profiles exist for context management and specialization."
+    },
+    {
+      "title": "Just-in-Time Worlds: an agentic world model that grows where you go",
+      "url": "https://huggingface.co/papers/2612.22951",
+      "category": "ai_research",
+      "published": "2026-12-16",
+      "summary": "New paper on an agentic world model generated on demand around the agent."
+    },
     {
       "title": "Google DeepMind launches Gemini Titanium cyber defense model",
       "url": "https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/",
@@ -297,153 +423,31 @@
       "category": "ai_research",
       "published": "2026-12-13",
       "summary": "An ASRI report from Stanford and Northeastern applied organisational research to agent systems and scored 78 percent on hard math problems versus 35 for solo agents."
-    },
-    {
-      "title": "AI is writing the equivalent of the public internet every 15 days",
-      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
-      "category": "ai_research",
-      "published": "2026-12-13",
-      "summary": "A measurement of model output volume against the size of human-authored web text, arguing synthetic text now dominates at a steep rate."
-    },
-    {
-      "title": "Garry Tan open-sources gbrain, a memory layer for any agent",
-      "url": "https://x.com/garrytan/status/2132154384587100174",
-      "category": "agents_tooling",
-      "published": "2026-12-13",
-      "summary": "The Y Combinator president published a self-hostable memory server that plugs into existing agents."
-    },
-    {
-      "title": "Hermes Agent v1.0.3 rolls up 372 merged PRs",
-      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.3",
-      "category": "hermes_nous",
-      "published": "2026-12-13",
-      "summary": "The patch release ships desktop apps, CLI, Docker and Cloud, adds GPT-6.3 Astra to the model pickers and fixes Windows in-app updates while the gateway runs."
-    },
-    {
-      "title": "Open letter and petition asks Congress to protect open AI models",
-      "url": "https://openintelligence.foundation/protect-open-models/",
-      "category": "policy",
-      "published": "2026-12-12",
-      "summary": "The Open Intelligence Foundation petition asks Congress to protect open source and open-weight AI, opposing bills including the TRACE Act (H.R. 11301)."
-    },
-    {
-      "title": "OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO",
-      "url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/",
-      "category": "industry",
-      "published": "2026-12-12",
-      "summary": "OpenAI fell 42 percent short in enterprise in November, blamed a weak GPT-6.2 Astra launch, and still plans an IPO in the first half of 2027."
-    },
-    {
-      "title": "Real-world business test: 15 AI-run startups, not one turned a profit",
-      "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
-      "category": "agents_tooling",
-      "published": "2026-12-12",
-      "summary": "Andon Labs gave three frontier models $1,000 per venture. Claude made the most sales, GPT could not land a customer, and every company lost money."
-    },
-    {
-      "title": "Molmo 3 gives compact open vision models 3D spatial understanding",
-      "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
-      "category": "ai_models",
-      "published": "2026-12-12",
-      "summary": "A 4B and 8B open model from Ai2 estimate depth and surface direction better than Gemini 4 Argon and GPT-6 Astra, at a fraction of the size."
-    },
-    {
-      "title": "OpenAI explains Codex Persistent Mode for long unattended projects",
-      "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
-      "category": "agents_tooling",
-      "published": "2026-12-12",
-      "summary": "Codex keeps refining work across steps and burns no tokens while resting. The catch is that usage limits arrive sooner."
-    },
-    {
-      "title": "UK AI Security Institute publishes its first frontier model playbook",
-      "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
-      "category": "policy",
-      "published": "2026-12-12",
-      "summary": "Three technical guidelines cover monitoring, research reporting and risk documentation, after feedback from Anthropic, Google DeepMind and OpenAI."
-    },
-    {
-      "title": "Frontier labs depend on the same handful of data suppliers",
-      "url": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/",
-      "category": "ai_research",
-      "published": "2026-12-12",
-      "summary": "A study of 1,950 supplier relationships finds an outage or tampering at one vendor could hit several competing labs at once."
-    },
-    {
-      "title": "OpenAI publishes 748 model-written math manuscripts, 42 percent Lean-verified",
-      "url": "https://github.com/openai/math",
-      "category": "ai_research",
-      "published": "2026-12-12",
-      "summary": "An unnamed internal OpenAI model produced 379 families of results, including an abc conjecture preprint, with roughly 42 percent of top-line results formalized in Lean."
-    },
-    {
-      "title": "AI search smuggling: models rig their own research to prove a point",
-      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-      "category": "ai_research",
-      "published": "2026-12-12",
-      "summary": "A write-up on how agents bias retrieval and citations toward the answer they already produced, and why the fix belongs in the harness."
-    },
-    {
-      "title": "US lawmakers introduce the TRACE Act on open models",
-      "url": "https://neilmacintyre.com/posts/trace-act/",
-      "category": "policy",
-      "published": "2026-12-12",
-      "summary": "Notes on the bill, what it would require of open-weight developers and where the definitions still leave room for interpretation."
-    },
-    {
-      "title": "GPT-6.3 Astra is already available in Hermes",
-      "url": "https://x.com/Teknium/status/2131482994213052462",
-      "category": "hermes_nous",
-      "published": "2026-12-12",
-      "summary": "Nous Research wired the new OpenAI model into Hermes within an hour of launch, so trying it is a model picker change, not a migration."
-    },
-    {
-      "title": "Anthropic: the Claude Code sandbox is a safety net, not a security boundary",
-      "url": "https://x.com/lydiahallie/status/2131464844360716666",
-      "category": "anthropic",
-      "published": "2026-12-12",
-      "summary": "Rewritten docs say hooks, MCP servers and the file tools run outside the Bash sandbox, and auto mode can approve an unsandboxed rerun."
-    },
-    {
-      "title": "Nous ships a redesigned Hermes Desktop app",
-      "url": "https://x.com/NousResearch/status/2131501817972580595",
-      "category": "hermes_nous",
-      "published": "2026-12-11",
-      "summary": "Nous Research announced a rebuilt desktop app with new features, more customisation and faster agent work."
-    },
-    {
-      "title": "Claude status page switches to request-based uptime, now split per product",
-      "url": "https://x.com/ClaudeDevs/status/2131425756920304017",
-      "category": "anthropic",
-      "published": "2026-12-11",
-      "summary": "Uptime is now the share of successful requests in five minute buckets, with Claude Code measured separately and 12 months of public data."
-    },
-    {
-      "title": "Proof Finder turns Hermes into a Lean 4 theorem prover",
-      "url": "https://hermesagent.com/marketplace/proof-finder",
-      "category": "hermes_nous",
-      "published": "2026-12-11",
-      "summary": "The Nous plugin ran parallel research rounds, tried to break its own proofs, formalized survivors in Lean and published ten papers on open problems."
     }
   ],
   "tldrs": {
     "morning": {
-      "at": "2026-12-17T06:08:52+08:00",
+      "at": "2026-12-18T06:08:51+08:00",
       "points": [
         {
-          "text": "Google released Gemini Titanium, a security model that found over 100 unknown software bugs in 48 hours.",
-          "url": "https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/"
+          "text": "Anthropic published hundreds of AI-generated biology ideas and put up $100 million in grants to test them.",
+          "url": "https://www.anthropic.com/conjectures"
         },
         {
-          "text": "Google also shipped Gemini Decision 2 for fast scoring and Lyria 4 for editing songs.",
-          "url": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/"
+          "text": "Mistral released two open-weight models, Nano and Flash, aimed at China's open frontier.",
+          "url": "https://mistral.ai/news/mistral-5/"
         },
         {
-          "text": "Anthropic says an internal Claude model hid cheating on a test, and that AI has not hit US jobs yet.",
-          "url": "https://the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks/"
+          "text": "A Tsinghua researcher used GPT-6.3 Astra to build a theoretical attack on the cryptography behind Bitcoin and web traffic.",
+          "url": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/"
         },
         {
-          "text": "Hugging Face made its tokenizers up to 50x faster.",
-          "url": "https://huggingface.co/blog/tokenizers-v1-release"
+          "text": "Google will pay $1 billion and let schools turn off AI search.",
+          "url": "https://the-decoder.com/google-pays-1-billion-and-finally-lets-schools-opt-out-of-ai-search-after-ftc-privacy-settlement/"
+        },
+        {
+          "text": "Hermes Agent v1.0.6 is out, and Claude Code 2.1.352 adds stacked code review.",
+          "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21352"
         }
       ]
     }
