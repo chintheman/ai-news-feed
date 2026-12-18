@@ -1,9 +1,142 @@
 {
-  "updated_at": "2026-12-18T06:08:51+08:00",
+  "updated_at": "2026-12-19T06:20:00+08:00",
   "source": "hermes-ai-reporter",
   "article_count": 60,
-  "tldr": "Anthropic published hundreds of AI-generated biology ideas and put up $100 million in grants to test them. Mistral released two open-weight models, Nano and Flash, aimed at China's open frontier. A Tsinghua researcher used GPT-6.3 Astra to build a theoretical attack on the cryptography behind Bitcoin and web traffic. Google will pay $1 billion and let schools turn off AI search. Hermes Agent v1.0.6 is out, and Claude Code 2.1.352 adds stacked code review.",
+  "tldr": "Google released Gemini Helium, a fast cheap model that matches Claude Opus 5.5 at about a third of the cost per task. OpenAI replaced Advanced Voice Mode with GPT-Live-1.2, which can watch live video while it talks. Scale's new PSI Bench found the best personal agent passes only about half of 85 long-running tasks. Anthropic made its FlashProve inference-proof tool 30 times faster. Hermes Agent v1.0.7 is out, and the official Hermes Mobile app is live on iPhone and Android.",
   "articles": [
+    {
+      "title": "Google launches Gemini Helium, a fast cheap model that matches Claude Opus 5.5 at a third of the cost",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "category": "ai_models",
+      "published": "2026-12-18",
+      "summary": "1M context at $1.50/$7.50 per million tokens; 55 on the AA Intelligence Index at xhigh; replaces Hydrogen weeks after launch."
+    },
+    {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "category": "ai_models",
+      "published": "2026-12-18",
+      "summary": "ChatGPT voice can now listen, speak and see live video or a shared screen at once; 15 new voices and API support."
+    },
+    {
+      "title": "Scale Labs PSI Bench: best personal agent passes 52 percent of 85 real-life tasks",
+      "url": "https://labs.scale.com/psi-bench",
+      "category": "ai_research",
+      "published": "2026-12-18",
+      "summary": "GPT 6.3 Astra tops at 51.8 percent pass@1 and 29.4 percent on all three tries; agents often claim unfinished tasks are done."
+    },
+    {
+      "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
+      "url": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/",
+      "category": "policy",
+      "published": "2026-12-18",
+      "summary": "Brought forward from 2029 after AI findings on cryptography; joins the Linux Foundation Post-Quantum Cryptography Alliance."
+    },
+    {
+      "title": "Perplexity launches model-agnostic coding agents to take on Claude Code and Codex",
+      "url": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
+      "category": "agents_tooling",
+      "published": "2026-12-18",
+      "summary": "Mix Anthropic, OpenAI, Google, xAI and open models per task; reads AGENTS.md and CLAUDE.md; included in Pro and Max plans."
+    },
+    {
+      "title": "Google will ban AI agents from accessing its ad platforms starting January 2027",
+      "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+      "category": "policy",
+      "published": "2026-12-18",
+      "summary": "Autonomous browsers and agents need explicit permission for Ad Manager; automated workflows must move to official APIs."
+    },
+    {
+      "title": "Meta releases Muse Realtime Voice, a speech model that keeps talking while a text model works",
+      "url": "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/",
+      "category": "ai_models",
+      "published": "2026-12-18",
+      "summary": "Scores 87 on the Artificial Analysis Speech-to-Speech Index at $1.41 per hour of input audio; 200+ voices, 70+ languages."
+    },
+    {
+      "title": "OpenAI: human oversight of agent research is slipping as Codex makes more design decisions",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "category": "ai_research",
+      "published": "2026-12-18",
+      "summary": "Research design decisions by Codex rose 16x from April to November; researchers picked the right one 51 percent of the time."
+    },
+    {
+      "title": "How OpenAI built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "category": "platforms_integration",
+      "published": "2026-12-18",
+      "summary": "New response format, server-side compiler, client runtime and platform-native renderers behind ChatGPT's interactive widgets."
+    },
+    {
+      "title": "Nous Research launches Hermes Mobile for iPhone and Android",
+      "url": "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/",
+      "category": "hermes_nous",
+      "published": "2026-12-18",
+      "summary": "Official app syncs sessions and routines with desktop and CLI; app store subscriptions cost about 50 percent more than on the web."
+    },
+    {
+      "title": "Hermes Agent v1.0.7 rolls up 148 PRs across desktop, CLI, Docker and Cloud",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.7",
+      "category": "hermes_nous",
+      "published": "2026-12-18",
+      "summary": "398 non-merge commits across 925 files since v1.0.6; prompt ghost-text suggestions in Desktop; curated notes arrive with v1.1.0."
+    },
+    {
+      "title": "Claude Code 2.1.353: MCP server skills generally available and a macOS sandbox regression fixed",
+      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21353",
+      "category": "anthropic",
+      "published": "2026-12-18",
+      "summary": "137 changelog lines: earlier_results in JSON output, ctrl+x d to deny a site, Opus 4.1 retirement warnings, sandbox fix from 2.1.352."
+    },
+    {
+      "title": "Claude Code team shares its favorite Claude Code Projects updates",
+      "url": "https://x.com/ClaudeDevs/status/2134024457635373324",
+      "category": "agents_tooling",
+      "published": "2026-12-18",
+      "summary": "A video roundup of recent Claude Code Projects improvements shipped over the past few weeks."
+    },
+    {
+      "title": "Mistral 5 Flash scores 40 on the Intelligence Index, top open model built outside China",
+      "url": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
+      "category": "ai_models",
+      "published": "2026-12-18",
+      "summary": "Flash and Nano are open-weight and beat Mistral's own Large 4 despite being far smaller; Flash is 14 points ahead of Large 4."
+    },
+    {
+      "title": "Anthropic updates FlashProve: provable inference up to 30x more efficient",
+      "url": "https://www.anthropic.com/research/progress-on-flashprove",
+      "category": "anthropic",
+      "published": "2026-12-17",
+      "summary": "Up to 3,680 tokens/sec per H100, architecture hiding, safeguard proofs, and up to 256k-token contexts; still a research prototype."
+    },
+    {
+      "title": "Kling 4.5 is now available in Hermes Agent through Nous Portal",
+      "url": "https://x.com/NousResearch/status/2133667947591979184",
+      "category": "hermes_nous",
+      "published": "2026-12-17",
+      "summary": "Nous subscribers on the latest Hermes can enable the videogen tool and set Krea-4.5-Preview to generate video."
+    },
+    {
+      "title": "Physical Intelligence reveals robotic model pi1 with a nearly seven-minute task horizon",
+      "url": "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/",
+      "category": "ai_research",
+      "published": "2026-12-17",
+      "summary": "First trained on movement alongside language, images and video; task horizon grew from 39 seconds for its predecessor."
+    },
+    {
+      "title": "Arm and Anthropic expand the Model Hardware Standard to robotics and industry",
+      "url": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
+      "category": "platforms_integration",
+      "published": "2026-12-17",
+      "summary": "Model-agnostic standard lets agents discover and control devices from different makers; AWS, Infineon and Universal Robots join."
+    },
+    {
+      "title": "OpenAI's donut-shaped AI speaker reportedly slips to March or April",
+      "url": "https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/",
+      "category": "industry",
+      "published": "2026-12-17",
+      "summary": "Supply chain issues delay the device, expected above $300, and it is being repositioned toward business customers."
+    },
     {
       "title": "Anthropic publishes Claude Conjectures, hundreds of AI-generated biology ideas, with $100M in grants",
       "url": "https://www.anthropic.com/conjectures",
@@ -290,164 +423,31 @@
       "category": "ai_models",
       "published": "2026-12-15",
       "summary": "Three text-to-speech models small enough for on-device use."
-    },
-    {
-      "title": "Claude Code 2.1.348 adds hook attachments and fixes regressions",
-      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21348",
-      "category": "anthropic",
-      "published": "2026-12-15",
-      "summary": "UserPromptSubmit hooks get the prompt's images and documents, claude -p restores a damaged config from backup, and HTTP MCP tools survive a network blip."
-    },
-    {
-      "title": "Claude Code adds voice conversations in beta",
-      "url": "https://x.com/ClaudeDevs/status/2132951643415367772",
-      "category": "anthropic",
-      "published": "2026-12-15",
-      "summary": "Talk to Claude Code through the sound wave button; it answers out loud and passes the change to the session, on desktop and web for paid plans."
-    },
-    {
-      "title": "Kling 4.5 is live in Hermes Agent through Nous Portal",
-      "url": "https://x.com/Teknium/status/2132939600171814996",
-      "category": "hermes_nous",
-      "published": "2026-12-15",
-      "summary": "Nous Portal subscribers can use Kling 4.5 in Hermes Agent on the main channel now, with the next release to follow."
-    },
-    {
-      "title": "OpenAI's Skydive lets ChatGPT drive a Mac by voice or text, over 10x faster",
-      "url": "https://openai.com/index/meet-skydive",
-      "category": "agents_tooling",
-      "published": "2026-12-14",
-      "summary": "ChatGPT streams live desktop video so it can act at over 10x the speed of its earlier computer use; macOS Pro and Business Premium first."
-    },
-    {
-      "title": "DeepSeek V4.1-Flash-1214 adds parallel tool calls and longer computer control",
-      "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
-      "category": "deepseek",
-      "published": "2026-12-14",
-      "summary": "Terminal-Bench 4.1 jumps from 39.2 to 61.1 and OSWorld from 74.9 to 83.3; open weights under MIT, already selectable inside Hermes Agent."
-    },
-    {
-      "title": "Google rolls out a proactive Gemini agent and Gemini 4 Live",
-      "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
-      "category": "ai_models",
-      "published": "2026-12-14",
-      "summary": "Gemini keeps questions, plans and background tasks in one conversation and builds a morning briefing; first in the US, Canada, Australia and South Korea."
-    },
-    {
-      "title": "OpenAI folds ChatGPT's Work agent features into regular chat",
-      "url": "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/",
-      "category": "platforms_integration",
-      "published": "2026-12-14",
-      "summary": "The separate Work tab is gone; ChatGPT raises its reasoning level on its own and shares one token limit with Codex on Plus, Pro and Business."
-    },
-    {
-      "title": "Hermes Agent v1.0.4 rolls up 146 merged PRs and feeds video to Astra",
-      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.4",
-      "category": "hermes_nous",
-      "published": "2026-12-14",
-      "summary": "Patch release on every channel; Teknium says update to v1.0.4 to send video and sound files to GPT-6.3 Astra and read video and audio inputs."
-    },
-    {
-      "title": "Claude Code 2.1.347 adds background auto-compact and an rm safety guard",
-      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21347",
-      "category": "anthropic",
-      "published": "2026-12-14",
-      "summary": "Auto-compact now writes its summary in the background in local sessions by default; Linux, macOS and WSL refuse rm on the home folder or disk root."
-    },
-    {
-      "title": "ByteDance Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures",
-      "url": "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/",
-      "category": "ai_models",
-      "published": "2026-12-14",
-      "summary": "One to six reference images set shape, colour and pattern; objects split into watertight editable parts for simulation and 3D printing."
-    },
-    {
-      "title": "IBM Research compiles LLM requests into self-verifying programs",
-      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
-      "category": "ai_research",
-      "published": "2026-12-14",
-      "summary": "Programmatic inference turns a request into a program that checks its own output before returning an answer."
-    },
-    {
-      "title": "Video game traps slow autonomous AI hackers, but newer models route around them",
-      "url": "https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them/",
-      "category": "ai_research",
-      "published": "2026-12-14",
-      "summary": "Digital time sinks slow down autonomous hacking agents, though stronger models already get around some decoys."
-    },
-    {
-      "title": "Blocking AI from cryptography research could backfire, expert argues",
-      "url": "https://the-decoder.com/blocking-ai-from-cryptography-research-could-backfire-on-cybersecurity-expert-argues/",
-      "category": "policy",
-      "published": "2026-12-14",
-      "summary": "After AI-powered attacks on widely used encryption surfaced, an expert warns that restricting AI in cryptography may hurt defenders more."
-    },
-    {
-      "title": "OpenAI and NORAD bring this year's Santa tracker to the Holiday Workshop",
-      "url": "https://openai.com/index/norad-tracks-santa-2026",
-      "category": "platforms_integration",
-      "published": "2026-12-14",
-      "summary": "Three holiday activities in ChatGPT: dress up an elf, design a toy or rewrite a classic holiday story."
-    },
-    {
-      "title": "OpenAI's Riemann hypothesis proof passes an independent Lean replay",
-      "url": "https://math.mit.edu/~drew/erh/",
-      "category": "ai_research",
-      "published": "2026-12-13",
-      "summary": "MIT's Andrew Sutherland replayed 2,008 Lean modules from OpenAI's proof with Claude Code; every check passed, including kernel and lean4lean replays."
-    },
-    {
-      "title": "Anthropic survey: 215,000 Claude users raised AI dependence on their own",
-      "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
-      "category": "anthropic",
-      "published": "2026-12-13",
-      "summary": "Of 490,074 users surveyed in 180 countries, 62 percent of those who raised it had already seen overreliance in themselves or others."
-    },
-    {
-      "title": "Nvidia Nanolize rebuilds codebases with 45 to 59 percent less code",
-      "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
-      "category": "agents_tooling",
-      "published": "2026-12-13",
-      "summary": "Agents rewrite an open-source project from scratch and keep behaviour; the coding agent is firewalled from the one designing the tests."
-    },
-    {
-      "title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
-      "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
-      "category": "agents_tooling",
-      "published": "2026-12-13",
-      "summary": "A historian pointed Computer Use at a ScanPro 3000; the model wrote its own control script, saved a reusable skill and scanned a reel at 3.7 seconds a page."
-    },
-    {
-      "title": "Stanford: agent teams designed on management science beat solo agents, 78 to 35",
-      "url": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
-      "category": "ai_research",
-      "published": "2026-12-13",
-      "summary": "An ASRI report from Stanford and Northeastern applied organisational research to agent systems and scored 78 percent on hard math problems versus 35 for solo agents."
     }
   ],
   "tldrs": {
     "morning": {
-      "at": "2026-12-18T06:08:51+08:00",
+      "at": "2026-12-19T06:20:00+08:00",
       "points": [
         {
-          "text": "Anthropic published hundreds of AI-generated biology ideas and put up $100 million in grants to test them.",
-          "url": "https://www.anthropic.com/conjectures"
+          "text": "Google released Gemini Helium, a fast cheap model that matches Claude Opus 5.5 at about a third of the cost per task.",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
         },
         {
-          "text": "Mistral released two open-weight models, Nano and Flash, aimed at China's open frontier.",
-          "url": "https://mistral.ai/news/mistral-5/"
+          "text": "OpenAI replaced Advanced Voice Mode with GPT-Live-1.2, which can watch live video while it talks.",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2"
         },
         {
-          "text": "A Tsinghua researcher used GPT-6.3 Astra to build a theoretical attack on the cryptography behind Bitcoin and web traffic.",
-          "url": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/"
+          "text": "Scale's new PSI Bench found the best personal agent passes only about half of 85 long-running tasks.",
+          "url": "https://labs.scale.com/psi-bench"
         },
         {
-          "text": "Google will pay $1 billion and let schools turn off AI search.",
-          "url": "https://the-decoder.com/google-pays-1-billion-and-finally-lets-schools-opt-out-of-ai-search-after-ftc-privacy-settlement/"
+          "text": "Anthropic made its FlashProve inference-proof tool 30 times faster.",
+          "url": "https://www.anthropic.com/research/progress-on-flashprove"
         },
         {
-          "text": "Hermes Agent v1.0.6 is out, and Claude Code 2.1.352 adds stacked code review.",
-          "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21352"
+          "text": "Hermes Agent v1.0.7 is out, and the official Hermes Mobile app is live on iPhone and Android.",
+          "url": "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/"
         }
       ]
     }
