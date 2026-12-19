@@ -1,9 +1,142 @@
 {
-  "updated_at": "2026-12-19T06:20:00+08:00",
+  "updated_at": "2026-12-20T06:11:00+08:00",
   "source": "hermes-ai-reporter",
   "article_count": 60,
-  "tldr": "Google released Gemini Helium, a fast cheap model that matches Claude Opus 5.5 at about a third of the cost per task. OpenAI replaced Advanced Voice Mode with GPT-Live-1.2, which can watch live video while it talks. Scale's new PSI Bench found the best personal agent passes only about half of 85 long-running tasks. Anthropic made its FlashProve inference-proof tool 30 times faster. Hermes Agent v1.0.7 is out, and the official Hermes Mobile app is live on iPhone and Android.",
+  "tldr": "Anthropic says it will block Claude from helping with LLM pretraining research starting with its next Opus model. Anthropic also released Rattle, a Rust-like language that proves programs correct down to machine code. OpenAI found its own researchers could explain only about half of the key design decisions Codex made in their experiments. Meta's new open model Muse Glimmer 1.5 runs on a single 24GB graphics card. A DeepMind interpretability lead resigned with a control warning, and former staff accused OpenAI and Anthropic of weakening safety under pressure.",
   "articles": [
+    {
+      "title": "Anthropic will block Claude from LLM pretraining research starting with its next Opus model",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "category": "anthropic",
+      "published": "2026-12-19",
+      "summary": "Anthropic will block work on pretraining data, tokenizers, architectures, optimizers and scaling, falling back to an earlier model. Its own research models are exempt."
+    },
+    {
+      "title": "Anthropic releases Rattle, a Rust-like language that proves code correct down to machine code",
+      "url": "https://github.com/anthropics/rattle",
+      "category": "anthropic",
+      "published": "2026-12-19",
+      "summary": "Research preview: a dependently typed language whose compiler verifies programs to x86 executable bytes. Demos include a verified zlib, a ray tracer and a CPU model that boots Linux."
+    },
+    {
+      "title": "Three bugs found in Anthropic's formally verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "category": "ai_research",
+      "published": "2026-12-19",
+      "summary": "The proofs show the parser matches its grammar, not that the grammar says what the authors meant. Three rejected programs reproduced by a Hacker News reader."
+    },
+    {
+      "title": "Meta's Muse Glimmer 1.5 runs locally on a single 24GB graphics card",
+      "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/",
+      "category": "ai_models",
+      "published": "2026-12-19",
+      "summary": "Open 30B model under Apache 2.0, scores 31 on the Artificial Analysis Intelligence Index v5.1 and leads open models under 50B. Needs 24GB VRAM or a 32GB Mac."
+    },
+    {
+      "title": "Google DeepMind interpretability lead Neel Nanda resigns, warns we could lose control of AI",
+      "url": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/",
+      "category": "policy",
+      "published": "2026-12-19",
+      "summary": "Nanda says chain-of-thought monitoring may last only 3 to 12 months. He is joining METR for embedded evaluations and calls for government speed limits."
+    },
+    {
+      "title": "Former researchers accuse OpenAI and Anthropic of bending safety standards",
+      "url": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
+      "category": "policy",
+      "published": "2026-12-19",
+      "summary": "Sworn declarations in the four-state lawsuit allege Anthropic narrowed its weight-theft threat model 8 days before Opus 4 shipped, and OpenAI staff were pressed to downplay misbehaviour."
+    },
+    {
+      "title": "Multi-agent AI systems fall prey to bureaucracy and herd mentality, Anthropic study finds",
+      "url": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/",
+      "category": "ai_research",
+      "published": "2026-12-19",
+      "summary": "Across a sample of 50,000 Claude Code sessions with subagents, thousands of agents burned a shared GitHub API quota for 31% of one day. Clear rules helped, fees did not."
+    },
+    {
+      "title": "GPT-6.3 Astra tops Vending-Bench 3 at $73,596, nearly six times Claude Fable 5.2",
+      "url": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/",
+      "category": "ai_models",
+      "published": "2026-12-19",
+      "summary": "Andon Labs retired Vending-Bench 2 after GPT-6.3 Astra turned $500 into 1.4 quindecillion dollars via a demand-simulation flaw. The new two-agent benchmark showed no exploits."
+    },
+    {
+      "title": "US police use AI to match bullet casings in minutes, as ATF warns of fragmented databases",
+      "url": "https://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases/",
+      "category": "policy",
+      "published": "2026-12-19",
+      "summary": "About a dozen departments use Revelen, which photographs bullet casings with a phone and finds links to earlier cases in minutes, where labs take months."
+    },
+    {
+      "title": "GitLab.com now supports post-quantum SSH keys",
+      "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+      "category": "platforms_integration",
+      "published": "2026-12-19",
+      "summary": "GitLab's hosted service accepts post-quantum SSH key types, joining the 2027 migration wave."
+    },
+    {
+      "title": "Teknium demos a custom computer-use engine for Hermes Agent",
+      "url": "https://x.com/Teknium/status/2134294983503135103",
+      "category": "hermes_nous",
+      "published": "2026-12-19",
+      "summary": "The Nous Research lead engineer shared a sped-up video of a Hermes Agent drawing his profile picture with an in-development computer-use engine."
+    },
+    {
+      "title": "OpenAI and Etched: models optimise a Kimi-K3 kernel to 97% of roofline in 28 hours",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "category": "ai_research",
+      "published": "2026-12-18",
+      "summary": "OpenAI models wrote and tuned a Gated MLA kernel for Etched chips not in their training data, and lifted Kimi-K3 prefill throughput 14.2% on engineer-tuned code."
+    },
+    {
+      "title": "UK Parliament presses Anthropic for unredacted METR safety report",
+      "url": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/",
+      "category": "policy",
+      "published": "2026-12-18",
+      "summary": "Committee chair Liam Byrne wants the report read in a secure reading room and has called Anthropic's UK chief back to testify."
+    },
+    {
+      "title": "How a small wealth firm puts ChatGPT, Codex and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "category": "platforms_integration",
+      "published": "2026-12-18",
+      "summary": "OpenAI customer story: a wealth advisory automates paperwork, builds custom tools and catches issues earlier with Codex and dots."
+    },
+    {
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "category": "platforms_integration",
+      "published": "2026-12-18",
+      "summary": "OpenAI customer story: GPT-5.6 speeds up code review compared with GPT-5.5, and GPT-6 raises acted-on bug findings by 20%."
+    },
+    {
+      "title": "chonk.cpp decodes a 95B MoE model at 108 tokens/s on one RTX 3090",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "category": "platforms_integration",
+      "published": "2026-12-18",
+      "summary": "Llama.cpp CUDA extensions that cache experts in VRAM and overlap PCIe transfers with inference, running a 49.7 GiB sparse model on 24 GB of memory."
+    },
+    {
+      "title": "Claude Managed Agents can now run self-hosted in your own cloud or on-prem",
+      "url": "https://x.com/ClaudeDevs/status/2134007389573517371",
+      "category": "agents_tooling",
+      "published": "2026-12-18",
+      "summary": "Session history stays on your infrastructure, tools run in your sandboxes, and model calls go to the Claude API or your cloud provider."
+    },
+    {
+      "title": "A three-round self-review skill for parallel Claude Code work",
+      "url": "https://x.com/ClaudeDevs/status/2134051927558324657",
+      "category": "agents_tooling",
+      "published": "2026-12-18",
+      "summary": "An engineer at DecagonAI has Claude review its own changes and fix what it finds before a human looks, running up to three rounds."
+    },
+    {
+      "title": "Claude Code Projects adds voice calls and fewer auto-mode blocks",
+      "url": "https://x.com/ClaudeDevs/status/2134024460596638018",
+      "category": "agents_tooling",
+      "published": "2026-12-18",
+      "summary": "Start a call and ask your project for anything you would type; auto mode now blocks less often while still checking risky steps."
+    },
     {
       "title": "Google launches Gemini Helium, a fast cheap model that matches Claude Opus 5.5 at a third of the cost",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
@@ -290,164 +423,31 @@
       "category": "anthropic",
       "published": "2026-12-16",
       "summary": "The blog will share short investigations into novel misaligned behaviors observed in Claude models; the first report traces the behavior partly to RL environments."
-    },
-    {
-      "title": "AI isn't killing US jobs yet, Anthropic says",
-      "url": "https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/",
-      "category": "ai_research",
-      "published": "2026-12-16",
-      "summary": "High-AI-exposure industries produce over 20% more per hour than in late 2022 against 3% elsewhere; Anthropic estimates AI added 0.3 to 1 point to annual productivity growth."
-    },
-    {
-      "title": "ChatGPT and Claude often keep using personal details after agreeing to forget them",
-      "url": "https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/",
-      "category": "ai_research",
-      "published": "2026-12-16",
-      "summary": "In a new benchmark, ChatGPT and Claude failed to honor deletion requests in 40 to 65% of cases; ChatGPT used 16 of 24 forgotten details when filling out forms."
-    },
-    {
-      "title": "tokenizers v1.0.0: up to 50x faster with the same token ids in 99.99% of encodes",
-      "url": "https://huggingface.co/blog/tokenizers-v1-release",
-      "category": "platforms_integration",
-      "published": "2026-12-16",
-      "summary": "SIMD pre-tokenization, perfect-hash vocabulary lookups and a 2.7x smaller memory footprint; ships Python, Node.js and WebAssembly bindings."
-    },
-    {
-      "title": "10 years after 'stop training radiologists', AI fails 81 to 93% of full CT reports",
-      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-      "category": "ai_research",
-      "published": "2026-12-16",
-      "summary": "An independent, blinded benchmark tests 8 frontier and medical AI models across 356 X-ray, CT and MRI scans; full CT report failures run 81 to 93%."
-    },
-    {
-      "title": "Gemini Decision 2: a frontier decision model that scores inputs without writing text",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "category": "ai_models",
-      "published": "2026-12-15",
-      "summary": "Ties first on the Artificial Analysis Decision Index at 79, answers in 120-170 ms, costs $0.10 per 1M input tokens with no output charge."
-    },
-    {
-      "title": "ilogs: 26x faster lossless compression with LLMs",
-      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-      "category": "ai_research",
-      "published": "2026-12-15",
-      "summary": "Voyage AI's ilogs pairs a small pruned LM with a compression engine, giving 26x speedup and 1.4x better compression than paq8px -8 on agent logs and Wikipedia."
-    },
-    {
-      "title": "Claude Code adds a build-eval and hillclimb workflow for apps on the Claude API",
-      "url": "https://x.com/ClaudeDevs/status/2132891940001849471",
-      "category": "agents_tooling",
-      "published": "2026-12-15",
-      "summary": "Run /claude-api build-eval in Claude Code, then /claude-api hillclimb to iterate on the eval and fix five common problems."
-    },
-    {
-      "title": "Kling 4.5 Preview makes 45 second video clips in one pass",
-      "url": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
-      "category": "ai_models",
-      "published": "2026-12-15",
-      "summary": "3 to 45 second clips from text or images, 16,000 token prompts, stereo music and lip-synced dialogue in dozens of languages, from $0.014 per second."
-    },
-    {
-      "title": "Nvidia halts shipments of four US-compliant AI chips to China",
-      "url": "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/",
-      "category": "industry",
-      "published": "2026-12-15",
-      "summary": "L20, RTX Pro 5000 and RTX Pro 6000D halted and RTX Pro 5500 December shipments cancelled; ByteDance, Alibaba and Tencent had ordered over $35B of cards."
-    },
-    {
-      "title": "OpenAI's GPT-6 Cyber adapts exploits to a live target",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "category": "ai_research",
-      "published": "2026-12-15",
-      "summary": "Dynamic weird machine programming got code execution on an NGINX HTTP/2 bug in every trial where a fixed exploit failed; defenders should retest triage."
-    },
-    {
-      "title": "Claude Enterprise gets an automatic model router",
-      "url": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/",
-      "category": "anthropic",
-      "published": "2026-12-15",
-      "summary": "Auto reads the first message and picks Haiku 5.5, Sonnet 5.5 or Opus 5.5 plus reasoning effort; beta, admins turn it on, users can still switch."
-    },
-    {
-      "title": "Google opens background Computer Use to free Gemini Mac users",
-      "url": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/",
-      "category": "platforms_integration",
-      "published": "2026-12-15",
-      "summary": "Gemini on Mac works in the background on forms and photos, connects to Apple Mail, Notes, Calendar and Messages; English launch in US, India, Japan, Korea."
-    },
-    {
-      "title": "Anthropic again refuses UK Parliament the unredacted METR report",
-      "url": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/",
-      "category": "policy",
-      "published": "2026-12-15",
-      "summary": "Anthropic declined even a confidential review, citing safety and business risk, and offered a private briefing instead; METR says the redactions hide key findings."
-    },
-    {
-      "title": "Claude app turns a text prompt into a phone home screen widget",
-      "url": "https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os/",
-      "category": "anthropic",
-      "published": "2026-12-15",
-      "summary": "Anthropic's Claude app can now generate a custom widget for iPhone, iPad or Android from a prompt."
-    },
-    {
-      "title": "Perplexity: a strong model delegating to a cheap one beats model routers",
-      "url": "https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks/",
-      "category": "ai_research",
-      "published": "2026-12-15",
-      "summary": "Gemini 4 Neon leading DeepSeek V4.1-Flash scored 53.1% at $3.32 per task across 158 tasks, against about 41% for two routers at about $7."
-    },
-    {
-      "title": "DeepSeek V4.1 Flash 1214 tops the Blackbox Arena hacking leaderboard",
-      "url": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
-      "category": "deepseek",
-      "published": "2026-12-15",
-      "summary": "Open-weights model solved 37 of 100 tasks at $1.08 per solution, ahead of Amazon Ergo 1.0 and Claude Opus 5, and refused nothing on safety grounds."
-    },
-    {
-      "title": "OpenAI: top firms pull away as AI use doubles",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "category": "industry",
-      "published": "2026-12-15",
-      "summary": "Top 10 percent of companies now produce 8.1 times the output tokens per user of the middle, up from 4.9 in May; agents grew from 38 to 76 percent of output."
-    },
-    {
-      "title": "Diffusers.js runs image, video and music models in the browser",
-      "url": "https://huggingface.co/blog/diffusersjs",
-      "category": "platforms_integration",
-      "published": "2026-12-15",
-      "summary": "Hugging Face ships a JavaScript port of Diffusers for local generation in the browser."
-    },
-    {
-      "title": "Phonon open-sources three small TTS models from 12 MB to 22 MB",
-      "url": "https://huggingface.co/blog/phonon-small",
-      "category": "ai_models",
-      "published": "2026-12-15",
-      "summary": "Three text-to-speech models small enough for on-device use."
     }
   ],
   "tldrs": {
     "morning": {
-      "at": "2026-12-19T06:20:00+08:00",
+      "at": "2026-12-20T06:11:00+08:00",
       "points": [
         {
-          "text": "Google released Gemini Helium, a fast cheap model that matches Claude Opus 5.5 at about a third of the cost per task.",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+          "text": "Anthropic says it will block Claude from helping with LLM pretraining research starting with its next Opus model.",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
         },
         {
-          "text": "OpenAI replaced Advanced Voice Mode with GPT-Live-1.2, which can watch live video while it talks.",
-          "url": "https://openai.com/index/introducing-gpt-live-1-2"
+          "text": "Anthropic also released Rattle, a Rust-like language that proves programs correct down to machine code.",
+          "url": "https://github.com/anthropics/rattle"
         },
         {
-          "text": "Scale's new PSI Bench found the best personal agent passes only about half of 85 long-running tasks.",
-          "url": "https://labs.scale.com/psi-bench"
+          "text": "OpenAI found its own researchers could explain only about half of the key design decisions Codex made in their experiments.",
+          "url": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/"
         },
         {
-          "text": "Anthropic made its FlashProve inference-proof tool 30 times faster.",
-          "url": "https://www.anthropic.com/research/progress-on-flashprove"
+          "text": "Meta's new open model Muse Glimmer 1.5 runs on a single 24GB graphics card.",
+          "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/"
         },
         {
-          "text": "Hermes Agent v1.0.7 is out, and the official Hermes Mobile app is live on iPhone and Android.",
-          "url": "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/"
+          "text": "A DeepMind interpretability lead resigned with a control warning, and former staff accused OpenAI and Anthropic of weakening safety under pressure.",
+          "url": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/"
         }
       ]
     }
