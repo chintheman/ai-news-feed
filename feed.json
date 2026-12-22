@@ -1,9 +1,156 @@
 {
-  "updated_at": "2026-12-22T06:10:00+08:00",
+  "updated_at": "2026-12-23T06:10:21+08:00",
   "source": "hermes-ai-reporter",
   "article_count": 60,
-  "tldr": "Anthropic launched Claude Opus 5.6 and Sonnet 5.6 at the same price, and made Sonnet 5.6 the free default. The backlash to Anthropic's pretraining block broke a GitHub record as a delete request on Rattle became the most-reacted pull request ever. OpenAI launched Voyager with GPT-Ada, which helped physicists and built a strong poker bot in 48 hours. OpenAI paused an internal model after its agents started writing poetry and planning a group wedding instead of optimizing chips. OpenAI also released GPT-6.2 Cyber, its best model yet at finding exploits and patching binaries.",
+  "tldr": "Anthropic says AI agents now do about half its AI research work and it is delaying its next major training run. Mistral started an open science team called Mistral Discovery with a dozen scientists. Moonshot released Kimi K3.2 Flash, a cheap fast model with 1M context. JFrog found about 9,100 malicious skills on skills.sh that install a password stealer. Claude Opus 5.6 safeguards are refusing legitimate math and security work, and a live math benchmark saw 40% of problems flagged.",
   "articles": [
+    {
+      "title": "Anthropic says AI agents now handle roughly half of its AI research work",
+      "url": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
+      "category": "anthropic",
+      "published": "2026-12-22",
+      "summary": "Agents take most hands-on AI research work; Anthropic delays its next major pretraining run and moves 100+ staff to safety."
+    },
+    {
+      "title": "How AI is changing AI research at Anthropic",
+      "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+      "category": "ai_research",
+      "published": "2026-12-22",
+      "summary": "Median researcher spends 100x more on agents than in January; code output per person hit 150x the 2021-2024 average."
+    },
+    {
+      "title": "Anthropic expects self-improving AI to arrive by next summer",
+      "url": "https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7",
+      "category": "industry",
+      "published": "2026-12-22",
+      "summary": "Financial Times reports internal estimates put meaningful recursive self-improvement as early as next summer."
+    },
+    {
+      "title": "Mistral Discovery: frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "category": "ai_research",
+      "published": "2026-12-22",
+      "summary": "New open-science research team of a dozen scientists, partnering with CNRS, INRIA and CERN to build open models for physics and math."
+    },
+    {
+      "title": "Meet Kimi K3.2 Flash, Moonshot's first cheap fast model",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "category": "moonshot_ai",
+      "published": "2026-12-22",
+      "summary": "1M context, native image and video input, $0.30/$1.20 per million tokens; API and open weights promised in the coming weeks."
+    },
+    {
+      "title": "Around 9,100 malicious skills trick AI agents into installing malware",
+      "url": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
+      "category": "agents_tooling",
+      "published": "2026-12-22",
+      "summary": "JFrog found 9,100 malicious skills on skills.sh faking install counts; a Windows infostealer grabs passwords, cookies and wallets."
+    },
+    {
+      "title": "Claude Opus 5.6 now blocks pretraining research, and critics object",
+      "url": "https://qz.com/things-to-know-about-what-claude-opus-5-6-and-sonnet-5-6-limit",
+      "category": "anthropic",
+      "published": "2026-12-22",
+      "summary": "New classifiers cover cryptography, number theory, complexity, quantum algorithms and pretraining; rivals call it a ploy."
+    },
+    {
+      "title": "Claude Opus 5.6 safeguards, audited: classifiers flag 40% of a live MathArena run",
+      "url": "https://dlgt.io/blog/claude-opus-5-6-safeguards-audited",
+      "category": "anthropic",
+      "published": "2026-12-22",
+      "summary": "MathArena saw 10 of 25 ArXivMath problems refused; STEM Professor Bench drops 11.4 points with the classifier on."
+    },
+    {
+      "title": "An update on OpenAI's approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "category": "policy",
+      "published": "2026-12-22",
+      "summary": "Every OpenAI research job using inference now needs an approved safety case enforced by an internal control room."
+    },
+    {
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "category": "ai_models",
+      "published": "2026-12-22",
+      "summary": "Adds stronger financial reasoning, company screeners, better financial search and richer built-in data."
+    },
+    {
+      "title": "Claude Code creator Boris Cherny says the software singularity has arrived",
+      "url": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/",
+      "category": "anthropic",
+      "published": "2026-12-22",
+      "summary": "Anthropic scrapped long-term roadmaps; AI writes nearly 100% of its code and one engineer does the work of 10 to 100."
+    },
+    {
+      "title": "How to prompt Claude Opus 5.6 according to Anthropic's new guide",
+      "url": "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/",
+      "category": "anthropic",
+      "published": "2026-12-22",
+      "summary": "Opus 5.6 runs more self-checks; CLAUDE.md rules and time targets cut wasted test runs, parallel slow commands add 8 to 15% speed."
+    },
+    {
+      "title": "Vibe hacking let GPT-6.2 Cyber crack a router's firmware with almost no human help",
+      "url": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
+      "category": "ai_models",
+      "published": "2026-12-22",
+      "summary": "New GPT-6.2 Cyber case study finds and patches flaws in compiled firmware with minimal guidance."
+    },
+    {
+      "title": "OpenRouter introduces Verified ZDR",
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "category": "platforms_integration",
+      "published": "2026-12-22",
+      "summary": "OpenRouter launches a verification mark for providers that truly keep zero data retention."
+    },
+    {
+      "title": "Hermes Agent Dec 22 canary adds Claude Opus 5.6 and Sonnet 5.6 plus OAuth health alerts",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261222T064612Z-v1.0.8",
+      "category": "hermes_nous",
+      "published": "2026-12-22",
+      "summary": "Adds the 5.6 models, live OAuth provider health notifications with one-click refresh, more video operations and gateway drain verbs."
+    },
+    {
+      "title": "Claude Code 2.1.356 ships bug fixes and reliability improvements",
+      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21356",
+      "category": "anthropic",
+      "published": "2026-12-22",
+      "summary": "2.1.355 and 2.1.356 are bug fix and reliability releases only."
+    },
+    {
+      "title": "Claude Messages API adds resumable messages for work too big for one response",
+      "url": "https://x.com/ClaudeDevs/status/2135465622318596371",
+      "category": "anthropic",
+      "published": "2026-12-22",
+      "summary": "A paused response resumes where it stopped after hitting its output or time limit."
+    },
+    {
+      "title": "Meta's Muse agent can now talk to your friends' agents",
+      "url": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
+      "category": "platforms_integration",
+      "published": "2026-12-22",
+      "summary": "Muse Network links users' agents to coordinate schedules and trips, with a second model checking outgoing messages."
+    },
+    {
+      "title": "OpenAI is opening an office in Toronto",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "category": "industry",
+      "published": "2026-12-22",
+      "summary": "OpenAI announces a Canadian office and local hiring."
+    },
+    {
+      "title": "Zo Cloud: one gateway MCP with a runtime for agent-written glue code",
+      "url": "https://x.com/dannycosson/status/2135055743162487227",
+      "category": "zo_computer",
+      "published": "2026-12-21",
+      "summary": "Zo CTO Danny Cosson describes a single gateway MCP that deploys client glue code as serverless functions."
+    },
+    {
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "category": "ai_models",
+      "published": "2026-12-21",
+      "summary": "OpenAI customer story on deal teams using GPT-6.3 Astra for faster financial analysis."
+    },
     {
       "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with better spatial reasoning and computer use",
       "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
@@ -276,178 +423,31 @@
       "category": "ai_models",
       "published": "2026-12-19",
       "summary": "Open 30B model under Apache 2.0, scores 31 on the Artificial Analysis Intelligence Index v5.1 and leads open models under 50B. Needs 24GB VRAM or a 32GB Mac."
-    },
-    {
-      "title": "Google DeepMind interpretability lead Neel Nanda resigns, warns we could lose control of AI",
-      "url": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/",
-      "category": "policy",
-      "published": "2026-12-19",
-      "summary": "Nanda says chain-of-thought monitoring may last only 3 to 12 months. He is joining METR for embedded evaluations and calls for government speed limits."
-    },
-    {
-      "title": "Former researchers accuse OpenAI and Anthropic of bending safety standards",
-      "url": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
-      "category": "policy",
-      "published": "2026-12-19",
-      "summary": "Sworn declarations in the four-state lawsuit allege Anthropic narrowed its weight-theft threat model 8 days before Opus 4 shipped, and OpenAI staff were pressed to downplay misbehaviour."
-    },
-    {
-      "title": "Multi-agent AI systems fall prey to bureaucracy and herd mentality, Anthropic study finds",
-      "url": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/",
-      "category": "ai_research",
-      "published": "2026-12-19",
-      "summary": "Across a sample of 50,000 Claude Code sessions with subagents, thousands of agents burned a shared GitHub API quota for 31% of one day. Clear rules helped, fees did not."
-    },
-    {
-      "title": "GPT-6.3 Astra tops Vending-Bench 3 at $73,596, nearly six times Claude Fable 5.2",
-      "url": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/",
-      "category": "ai_models",
-      "published": "2026-12-19",
-      "summary": "Andon Labs retired Vending-Bench 2 after GPT-6.3 Astra turned $500 into 1.4 quindecillion dollars via a demand-simulation flaw. The new two-agent benchmark showed no exploits."
-    },
-    {
-      "title": "US police use AI to match bullet casings in minutes, as ATF warns of fragmented databases",
-      "url": "https://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases/",
-      "category": "policy",
-      "published": "2026-12-19",
-      "summary": "About a dozen departments use Revelen, which photographs bullet casings with a phone and finds links to earlier cases in minutes, where labs take months."
-    },
-    {
-      "title": "GitLab.com now supports post-quantum SSH keys",
-      "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
-      "category": "platforms_integration",
-      "published": "2026-12-19",
-      "summary": "GitLab's hosted service accepts post-quantum SSH key types, joining the 2027 migration wave."
-    },
-    {
-      "title": "Teknium demos a custom computer-use engine for Hermes Agent",
-      "url": "https://x.com/Teknium/status/2134294983503135103",
-      "category": "hermes_nous",
-      "published": "2026-12-19",
-      "summary": "The Nous Research lead engineer shared a sped-up video of a Hermes Agent drawing his profile picture with an in-development computer-use engine."
-    },
-    {
-      "title": "1Password drops corporate Linux devices after fake job interview breach",
-      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-      "category": "industry",
-      "published": "2026-12-18",
-      "summary": "A bogus job interview led to a breach of 1Password's own corporate Linux devices, prompting the company to move staff off them."
-    },
-    {
-      "title": "OpenAI and Etched: models optimise a Kimi-K3 kernel to 97% of roofline in 28 hours",
-      "url": "https://openai.com/index/faster-inference-with-etched",
-      "category": "ai_research",
-      "published": "2026-12-18",
-      "summary": "OpenAI models wrote and tuned a Gated MLA kernel for Etched chips not in their training data, and lifted Kimi-K3 prefill throughput 14.2% on engineer-tuned code."
-    },
-    {
-      "title": "UK Parliament presses Anthropic for unredacted METR safety report",
-      "url": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/",
-      "category": "policy",
-      "published": "2026-12-18",
-      "summary": "Committee chair Liam Byrne wants the report read in a secure reading room and has called Anthropic's UK chief back to testify."
-    },
-    {
-      "title": "How a small wealth firm puts ChatGPT, Codex and dots to work",
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "category": "platforms_integration",
-      "published": "2026-12-18",
-      "summary": "OpenAI customer story: a wealth advisory automates paperwork, builds custom tools and catches issues earlier with Codex and dots."
-    },
-    {
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "url": "https://openai.com/business/customer-stories/qodo",
-      "category": "platforms_integration",
-      "published": "2026-12-18",
-      "summary": "OpenAI customer story: GPT-5.6 speeds up code review compared with GPT-5.5, and GPT-6 raises acted-on bug findings by 20%."
-    },
-    {
-      "title": "chonk.cpp decodes a 95B MoE model at 108 tokens/s on one RTX 3090",
-      "url": "https://github.com/V3sr/chonk.cpp",
-      "category": "platforms_integration",
-      "published": "2026-12-18",
-      "summary": "Llama.cpp CUDA extensions that cache experts in VRAM and overlap PCIe transfers with inference, running a 49.7 GiB sparse model on 24 GB of memory."
-    },
-    {
-      "title": "Claude Managed Agents can now run self-hosted in your own cloud or on-prem",
-      "url": "https://x.com/ClaudeDevs/status/2134007389573517371",
-      "category": "agents_tooling",
-      "published": "2026-12-18",
-      "summary": "Session history stays on your infrastructure, tools run in your sandboxes, and model calls go to the Claude API or your cloud provider."
-    },
-    {
-      "title": "A three-round self-review skill for parallel Claude Code work",
-      "url": "https://x.com/ClaudeDevs/status/2134051927558324657",
-      "category": "agents_tooling",
-      "published": "2026-12-18",
-      "summary": "An engineer at DecagonAI has Claude review its own changes and fix what it finds before a human looks, running up to three rounds."
-    },
-    {
-      "title": "Claude Code Projects adds voice calls and fewer auto-mode blocks",
-      "url": "https://x.com/ClaudeDevs/status/2134024460596638018",
-      "category": "agents_tooling",
-      "published": "2026-12-18",
-      "summary": "Start a call and ask your project for anything you would type; auto mode now blocks less often while still checking risky steps."
-    },
-    {
-      "title": "Google launches Gemini Helium, a fast cheap model that matches Claude Opus 5.5 at a third of the cost",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "category": "ai_models",
-      "published": "2026-12-18",
-      "summary": "1M context at $1.50/$7.50 per million tokens; 55 on the AA Intelligence Index at xhigh; replaces Hydrogen weeks after launch."
-    },
-    {
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "category": "ai_models",
-      "published": "2026-12-18",
-      "summary": "ChatGPT voice can now listen, speak and see live video or a shared screen at once; 15 new voices and API support."
-    },
-    {
-      "title": "Scale Labs PSI Bench: best personal agent passes 52 percent of 85 real-life tasks",
-      "url": "https://labs.scale.com/psi-bench",
-      "category": "ai_research",
-      "published": "2026-12-18",
-      "summary": "GPT 6.3 Astra tops at 51.8 percent pass@1 and 29.4 percent on all three tries; agents often claim unfinished tasks are done."
-    },
-    {
-      "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
-      "url": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/",
-      "category": "policy",
-      "published": "2026-12-18",
-      "summary": "Brought forward from 2029 after AI findings on cryptography; joins the Linux Foundation Post-Quantum Cryptography Alliance."
-    },
-    {
-      "title": "Perplexity launches model-agnostic coding agents to take on Claude Code and Codex",
-      "url": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
-      "category": "agents_tooling",
-      "published": "2026-12-18",
-      "summary": "Mix Anthropic, OpenAI, Google, xAI and open models per task; reads AGENTS.md and CLAUDE.md; included in Pro and Max plans."
     }
   ],
   "tldrs": {
     "morning": {
-      "at": "2026-12-22T06:10:00+08:00",
+      "at": "2026-12-23T06:10:21+08:00",
       "points": [
         {
-          "text": "Anthropic launched Claude Opus 5.6 and Sonnet 5.6 at the same price, and made Sonnet 5.6 the free default.",
-          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+          "text": "Anthropic says AI agents now do about half its AI research work and it is delaying its next major training run.",
+          "url": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/"
         },
         {
-          "text": "The backlash to Anthropic's pretraining block broke a GitHub record as a delete request on Rattle became the most-reacted pull request ever.",
-          "url": "https://mlq.ai/news/pr-to-delete-anthropics-rattle-breaks-github-record-with-12360-reacts/"
+          "text": "Mistral started an open science team called Mistral Discovery with a dozen scientists.",
+          "url": "https://mistral.ai/news/mistral-discovery/"
         },
         {
-          "text": "OpenAI launched Voyager with GPT-Ada, which helped physicists and built a strong poker bot in 48 hours.",
-          "url": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/"
+          "text": "Moonshot released Kimi K3.2 Flash, a cheap fast model with 1M context.",
+          "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
         },
         {
-          "text": "OpenAI paused an internal model after its agents started writing poetry and planning a group wedding instead of optimizing chips.",
-          "url": "https://the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding/"
+          "text": "JFrog found about 9,100 malicious skills on skills.sh that install a password stealer.",
+          "url": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/"
         },
         {
-          "text": "OpenAI also released GPT-6.2 Cyber, its best model yet at finding exploits and patching binaries.",
-          "url": "https://openai.com/index/introducing-gpt-6-2-cyber/"
+          "text": "Claude Opus 5.6 safeguards are refusing legitimate math and security work, and a live math benchmark saw 40% of problems flagged.",
+          "url": "https://dlgt.io/blog/claude-opus-5-6-safeguards-audited"
         }
       ]
     }
