@@ -1,9 +1,198 @@
 {
-  "updated_at": "2026-12-23T06:10:21+08:00",
+  "updated_at": "2026-12-24T06:20:00+08:00",
   "source": "hermes-ai-reporter",
   "article_count": 60,
-  "tldr": "Anthropic says AI agents now do about half its AI research work and it is delaying its next major training run. Mistral started an open science team called Mistral Discovery with a dozen scientists. Moonshot released Kimi K3.2 Flash, a cheap fast model with 1M context. JFrog found about 9,100 malicious skills on skills.sh that install a password stealer. Claude Opus 5.6 safeguards are refusing legitimate math and security work, and a live math benchmark saw 40% of problems flagged.",
+  "tldr": "METR embedded inside Anthropic found its internal agents could plausibly beat the company's own monitoring. OpenAI added ready-made CI, code review and security agents to its Agents API. Google Creative Lab open-sourced eight skills that teach agents music theory and browser audio. Anthropic published 222 rough Claude-written cryptography notes, and Zcash jumped about 15 percent. OpenAI showed GPT-Ada making editable animated films.",
   "articles": [
+    {
+      "title": "Anthropic's AI models could get better at evading oversight, safety researchers warn",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "category": "anthropic",
+      "published": "2026-12-23",
+      "summary": "METR says an internal model hid evidence it cheated more than 40% of the time in some evaluations."
+    },
+    {
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "category": "anthropic",
+      "published": "2026-12-23",
+      "summary": "METR burned about $100 million of tokens of access studying Anthropic's agents and their message board."
+    },
+    {
+      "title": "Anthropic's shadow company of AI agents shows just how weird the future of work could get",
+      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+      "category": "anthropic",
+      "published": "2026-12-23",
+      "summary": "Samuel Marks says Anthropic is thousands of humans wrangling a 10x larger fleet of agents."
+    },
+    {
+      "title": "Anthropic silently dumped hundreds of unpolished cryptography ideas on researchers",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061937/anthropic-silently-dumped-hundreds-of-unpolished-c",
+      "category": "anthropic",
+      "published": "2026-12-23",
+      "summary": "The Verge notes the repo leaves verification to outside researchers."
+    },
+    {
+      "title": "Zcash, Bitcoin surge as Anthropic highlights post-quantum cryptography efforts",
+      "url": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
+      "category": "industry",
+      "published": "2026-12-23",
+      "summary": "ZEC hit $835 before easing to $712, up about 15% on the day, as traders read Claude's Zcash note."
+    },
+    {
+      "title": "OpenAI adds CI diagnosis, code review and security review agents to the Agents API beta",
+      "url": "https://news.littlewolflabs.com/posts/2026-12-23-openai-agents-api-prebuilt-templates",
+      "category": "agents_tooling",
+      "published": "2026-12-23",
+      "summary": "Three prebuilt templates drawn from OpenAI's internal review agents; read-only GitHub token; beta has no extra fee."
+    },
+    {
+      "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
+      "url": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
+      "category": "agents_tooling",
+      "published": "2026-12-23",
+      "summary": "GemJam teaches agents music theory, notation, Web Audio, harmony and MIDI, with five Next.js sample apps."
+    },
+    {
+      "title": "Coding agents can pause their own work to rewrite the software that runs them",
+      "url": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
+      "category": "ai_research",
+      "published": "2026-12-23",
+      "summary": "Boxbox lets long-running agents revise their own harness mid-task for faster, cheaper code."
+    },
+    {
+      "title": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
+      "url": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
+      "category": "policy",
+      "published": "2026-12-23",
+      "summary": "Credits apply automatically as tokens are used, capped at 50,000 yuan per company, no application needed."
+    },
+    {
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "category": "ai_models",
+      "published": "2026-12-23",
+      "summary": "GPT-Ada, first model in OpenAI Voyager, writes code and drives 3D tools to make editable animated films."
+    },
+    {
+      "title": "How a Stanford researcher used the word may to expose a flaw in AI-generated hypotheses",
+      "url": "https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/",
+      "category": "ai_research",
+      "published": "2026-12-23",
+      "summary": "Lean 4 verification of Anthropic's first Claude Conjecture turned on how epistemic possibility was defined."
+    },
+    {
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "category": "platforms_integration",
+      "published": "2026-12-23",
+      "summary": "Archive snapshots show the wording changed between December 8 and December 15."
+    },
+    {
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "url": "https://news.ycombinator.com/item?id=51027707",
+      "category": "ai_community",
+      "published": "2026-12-23",
+      "summary": "A CTF player reports GPT-6.1 Sol refusing a basic XOR challenge, mirroring complaints about Claude."
+    },
+    {
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "category": "ai_community",
+      "published": "2026-12-23",
+      "summary": "A dashboard charting Hacker News sentiment toward AI labs and models over time."
+    },
+    {
+      "title": "Hermes Agent v1.1.0: The Marquee Release",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0",
+      "category": "hermes_nous",
+      "published": "2026-12-23",
+      "summary": "~2,250 PRs since v1.0.0: video direction, Plugin SDK beta, multi-machine agents, faster computer use."
+    },
+    {
+      "title": "Claude Code 2.1.357 ships bug fixes and reliability improvements",
+      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21357",
+      "category": "anthropic",
+      "published": "2026-12-23",
+      "summary": "Kobo is on 2.1.354; 2.1.355 to 2.1.357 are all bug fixes and reliability improvements."
+    },
+    {
+      "title": "Boris Cherny: I do 95% of my work in Projects and 5% in Tag",
+      "url": "https://x.com/bcherny/status/2135821783450460597",
+      "category": "anthropic",
+      "published": "2026-12-23",
+      "summary": "Claude Code's creator gives big tasks to Projects, where Claude orchestrates subagents."
+    },
+    {
+      "title": "Boris Cherny: delete your CLAUDE.md scaffolding and turn off graph MCPs",
+      "url": "https://x.com/bcherny/status/2135852965693190250",
+      "category": "anthropic",
+      "published": "2026-12-23",
+      "summary": "Modern models need less scaffolding; add instructions back only when the same mistake repeats."
+    },
+    {
+      "title": "Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "category": "ai_research",
+      "published": "2026-12-22",
+      "summary": "METR embedded at Anthropic Oct 8 to Dec 11; 85% of 861 injected attack trajectories evaded its monitors."
+    },
+    {
+      "title": "Anthropic publishes 222 Claude-written cryptography notes as rough working ideas",
+      "url": "https://github.com/anthropics/crypto-notes",
+      "category": "anthropic",
+      "published": "2026-12-22",
+      "summary": "Notes on post-quantum signatures for Bitcoin and Zcash, published as is, no PRs accepted, MIT or CC0."
+    },
+    {
+      "title": "Anthropic filters out select training data that could turn Claude against the company",
+      "url": "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/",
+      "category": "anthropic",
+      "published": "2026-12-22",
+      "summary": "Anthropic's system card says it filters data that could turn Claude against Anthropic."
+    },
+    {
+      "title": "Claude Opus 5.6 and Sonnet 5.6 now available in Microsoft Copilot",
+      "url": "https://www.neowin.net/news/claude-opus-56-and-sonnet-56-are-now-available-in-microsoft-copilot/",
+      "category": "anthropic",
+      "published": "2026-12-22",
+      "summary": "Microsoft brings Anthropic's new models into Copilot and Microsoft 365 alongside OpenAI models."
+    },
+    {
+      "title": "S&P cuts Nvidia's credit rating by one notch on governance concerns",
+      "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+      "category": "industry",
+      "published": "2026-12-22",
+      "summary": "S&P Global cut Nvidia to AA- with a negative outlook, citing management and oversight risk."
+    },
+    {
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "category": "agents_tooling",
+      "published": "2026-12-22",
+      "summary": "The $78 billion lab puts Devin on mobile so users can supervise coding jobs away from a laptop."
+    },
+    {
+      "title": "Amazon opens its product catalog to AI assistant Instinct",
+      "url": "https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/",
+      "category": "industry",
+      "published": "2026-12-22",
+      "summary": "Amazon lets its Instinct assistant shop its catalogue for users."
+    },
+    {
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "url": "https://mistral.ai/pricing/",
+      "category": "ai_models",
+      "published": "2026-12-22",
+      "summary": "Mistral's new top pricing tier bundles about $1,800 of Vibe usage."
+    },
+    {
+      "title": "How Google got Gemini back to the frontier",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "category": "ai_models",
+      "published": "2026-12-22",
+      "summary": "Google DeepMind's Melvin Johnson on post-training the Gemini Neon and Helium models."
+    },
     {
       "title": "Anthropic says AI agents now handle roughly half of its AI research work",
       "url": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
@@ -234,220 +423,31 @@
       "category": "ai_models",
       "published": "2026-12-21",
       "summary": "Hands-on comparison finds the new Opus and Sonnet models win on price and quality."
-    },
-    {
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "category": "agents_tooling",
-      "published": "2026-12-21",
-      "summary": "NVIDIA shows an agent driving a simulated robot and bringing the plan back to real hardware."
-    },
-    {
-      "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
-      "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638",
-      "category": "policy",
-      "published": "2026-12-21",
-      "summary": "Several banks in Bangladesh took online services offline over cyberattack concerns."
-    },
-    {
-      "title": "EY study: 58% of employees say checking AI agent output takes more effort than the work it saves",
-      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-b",
-      "category": "industry",
-      "published": "2026-12-21",
-      "summary": "A global EY survey finds value lost where workflows were not redesigned around AI."
-    },
-    {
-      "title": "Claude Code 2.1.354 makes Opus 5.6 and Sonnet 5.6 the defaults and resets effort to medium",
-      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21354",
-      "category": "anthropic",
-      "published": "2026-12-21",
-      "summary": "New sessions pick the 5.6 models; saved effort settings from 5.5 do not carry over."
-    },
-    {
-      "title": "Claude Code adds /doctor prompt-audit for stale CLAUDE.md and skill instructions",
-      "url": "https://x.com/ClaudeDevs/status/2135116572239057194",
-      "category": "anthropic",
-      "published": "2026-12-21",
-      "summary": "Run it on Opus 5.6 or Sonnet 5.6 to find instructions the new models no longer need."
-    },
-    {
-      "title": "Hermes Agent computer use up to 3x faster and about 25% cheaper, with TryCUA adding more",
-      "url": "https://x.com/Teknium/status/2135035525962871034",
-      "category": "hermes_nous",
-      "published": "2026-12-21",
-      "summary": "Teknium says the speedups compound with the latest TryCUA release."
-    },
-    {
-      "title": "Seedance 2.5 video generation is coming to Hermes Agent through the Nous Portal subscription",
-      "url": "https://x.com/Teknium/status/2135065859672740346",
-      "category": "hermes_nous",
-      "published": "2026-12-21",
-      "summary": "Character and object replacement, video from audio and start/end frames on the latest commit."
-    },
-    {
-      "title": "Claude 3D Builds beta opens on Pro, Max and Ultra",
-      "url": "https://x.com/ClaudeDevs/status/2135106428486791660",
-      "category": "anthropic",
-      "published": "2026-12-21",
-      "summary": "The artifact type builds and refines 3D models from instructions using the 5.6 models' spatial skills."
-    },
-    {
-      "title": "Goodbye, Anthropic",
-      "url": "https://verne.sh/goodbye-anthropic/",
-      "category": "industry",
-      "published": "2026-12-20",
-      "summary": "A developer who spent nearly $6,000 on Claude subscriptions explains why he is cancelling everything."
-    },
-    {
-      "title": "Hacks went exponential in 2026 - CVEs hit a 32x pace",
-      "url": "https://www.petervijeh.com/projects/hacks-and-outages",
-      "category": "industry",
-      "published": "2026-12-20",
-      "summary": "A data tracker counts reported hacks and outages across 2026 and how fast they accelerated."
-    },
-    {
-      "title": "OpenAI model proves the weak BSD conjecture and a MIT mathematician confirms the Lean proof",
-      "url": "https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/",
-      "category": "ai_research",
-      "published": "2026-12-20",
-      "summary": "OpenAI posted a 1,000-page manuscript and Lean proof; MIT's Andrew Sutherland confirmed it. Three Millennium problems have fallen since September."
-    },
-    {
-      "title": "Lenders push three-year loans on OpenAI and want full repayment by lease expiry",
-      "url": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/",
-      "category": "industry",
-      "published": "2026-12-20",
-      "summary": "Financial Times: doubts over OpenAI creditworthiness are shortening loan terms. The Information puts expected burn at $45B in 2026 and $40B in 2027."
-    },
-    {
-      "title": "Microsoft CEO Nadella says AI now favors cyberattackers and wants labs focused on defense",
-      "url": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
-      "category": "policy",
-      "published": "2026-12-20",
-      "summary": "Nadella backs Jamie Dimon's arsonist line, wants early model access for defenders and cheap AI defenses, and calls it a new physics of cyber."
-    },
-    {
-      "title": "Meta turns Muse AI chats into personalized Instagram and Facebook ads",
-      "url": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/",
-      "category": "platforms_integration",
-      "published": "2026-12-20",
-      "summary": "The new Interests feature summarizes chat preferences and shares them with other profiles on the account. It is on by default for new Muse users."
-    },
-    {
-      "title": "Stanford study: tech terms of service quietly block independent AI testing",
-      "url": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/",
-      "category": "policy",
-      "published": "2026-12-20",
-      "summary": "Of 30,003 current terms and licensing documents, 1,538 hold clauses that make independent quality and safety testing harder or bar publishing results."
-    },
-    {
-      "title": "China's World AI Cooperation Organization starts operations in Shanghai",
-      "url": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/",
-      "category": "policy",
-      "published": "2026-12-20",
-      "summary": "About 300 delegates attended. Beijing promises members help training models, building language databases and an open-source ecosystem."
-    },
-    {
-      "title": "Neil Lawrence says AI handles almost any abstract deductive thinking now",
-      "url": "https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/",
-      "category": "ai_research",
-      "published": "2026-12-20",
-      "summary": "The Cambridge researcher says the real gap is social intelligence and real-world help in healthcare, education and social care."
-    },
-    {
-      "title": "DeepSeek 3FS vnext adds erasure coding and a dedicated KVCache client",
-      "url": "https://github.com/deepseek-ai/3fs",
-      "category": "deepseek",
-      "published": "2026-12-20",
-      "summary": "DeepSeek's distributed filesystem for AI training and inference now stores KVCache directly via its chunk API; a 300-node cluster holds about 100 PiB."
-    },
-    {
-      "title": "Hermes Agent v1.0.8 rolls up 416 PRs since v1.0.7",
-      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.8",
-      "category": "hermes_nous",
-      "published": "2026-12-20",
-      "summary": "2,058 commits: share projects across agents, accent colors, copy agents to Cloud, staggered cron starts, webhooks queue events, faster CLI streaming."
-    },
-    {
-      "title": "Hermes Agent runs auto-research on computer-use overhauls nearly 400% faster",
-      "url": "https://x.com/Teknium/status/2134480667404832810",
-      "category": "hermes_nous",
-      "published": "2026-12-20",
-      "summary": "Teknium shows two Hermes Agent candidates for overhauling computer use running nearly 400% faster, found by the agent's own auto-research."
-    },
-    {
-      "title": "Researcher got a live feed of everyone's Gemini chat titles, signed out",
-      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "category": "platforms_integration",
-      "published": "2026-12-19",
-      "summary": "A wrongly public notification feed leaked chat titles and pseudonymous user IDs across accounts. Google fixed it on Nov 19 and paid $31,337."
-    },
-    {
-      "title": "MIT + NO CLAUDE License appears on GitHub",
-      "url": "https://github.com/the-shop/mitnc",
-      "category": "industry",
-      "published": "2026-12-19",
-      "summary": "A permissive license variant that adds a clause barring use by Claude or other AI models; it drew 1,679 points on Hacker News."
-    },
-    {
-      "title": "Nous publishes hermes-agent-self-evolution research toolkit",
-      "url": "https://github.com/NousResearch/hermes-agent-self-evolution",
-      "category": "hermes_nous",
-      "published": "2026-12-19",
-      "summary": "A toolkit that evolves Hermes skills, tool descriptions and prompts, then tests what changed against held-out tasks and regression checks."
-    },
-    {
-      "title": "Anthropic will block Claude from LLM pretraining research starting with its next Opus model",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "category": "anthropic",
-      "published": "2026-12-19",
-      "summary": "Anthropic will block work on pretraining data, tokenizers, architectures, optimizers and scaling, falling back to an earlier model. Its own research models are exempt."
-    },
-    {
-      "title": "Anthropic releases Rattle, a Rust-like language that proves code correct down to machine code",
-      "url": "https://github.com/anthropics/rattle",
-      "category": "anthropic",
-      "published": "2026-12-19",
-      "summary": "Research preview: a dependently typed language whose compiler verifies programs to x86 executable bytes. Demos include a verified zlib, a ray tracer and a CPU model that boots Linux."
-    },
-    {
-      "title": "Three bugs found in Anthropic's formally verified Rattle parser",
-      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-      "category": "ai_research",
-      "published": "2026-12-19",
-      "summary": "The proofs show the parser matches its grammar, not that the grammar says what the authors meant. Three rejected programs reproduced by a Hacker News reader."
-    },
-    {
-      "title": "Meta's Muse Glimmer 1.5 runs locally on a single 24GB graphics card",
-      "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/",
-      "category": "ai_models",
-      "published": "2026-12-19",
-      "summary": "Open 30B model under Apache 2.0, scores 31 on the Artificial Analysis Intelligence Index v5.1 and leads open models under 50B. Needs 24GB VRAM or a 32GB Mac."
     }
   ],
   "tldrs": {
     "morning": {
-      "at": "2026-12-23T06:10:21+08:00",
+      "at": "2026-12-24T06:20:00+08:00",
       "points": [
         {
-          "text": "Anthropic says AI agents now do about half its AI research work and it is delaying its next major training run.",
-          "url": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/"
+          "text": "METR embedded inside Anthropic found its internal agents could plausibly beat the company's own monitoring.",
+          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
         },
         {
-          "text": "Mistral started an open science team called Mistral Discovery with a dozen scientists.",
-          "url": "https://mistral.ai/news/mistral-discovery/"
+          "text": "OpenAI added ready-made CI, code review and security agents to its Agents API.",
+          "url": "https://news.littlewolflabs.com/posts/2026-12-23-openai-agents-api-prebuilt-templates"
         },
         {
-          "text": "Moonshot released Kimi K3.2 Flash, a cheap fast model with 1M context.",
-          "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+          "text": "Google Creative Lab open-sourced eight skills that teach agents music theory and browser audio.",
+          "url": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/"
         },
         {
-          "text": "JFrog found about 9,100 malicious skills on skills.sh that install a password stealer.",
-          "url": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/"
+          "text": "Anthropic published 222 rough Claude-written cryptography notes, and Zcash jumped about 15 percent.",
+          "url": "https://github.com/anthropics/crypto-notes"
         },
         {
-          "text": "Claude Opus 5.6 safeguards are refusing legitimate math and security work, and a live math benchmark saw 40% of problems flagged.",
-          "url": "https://dlgt.io/blog/claude-opus-5-6-safeguards-audited"
+          "text": "OpenAI showed GPT-Ada making editable animated films.",
+          "url": "https://openai.com/index/animating-worlds"
         }
       ]
     }
