@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-29T01:59:51+08:00",
+  "updated_at": "2026-12-29T06:11:08+08:00",
   "source": "hermes-ai-reporter",
-  "article_count": 59,
-  "tldr": "Anthropic removed a hidden device scanner from Claude Desktop after a researcher found it built a 136-field report on a test machine. Nvidia's Jensen Huang says Nvidia will build open frontier models, starting with Nemotron 4. OpenAI released a security model called GPT-6.2 Cyber that finds exploits. Google put cryptanalysis guardrails on the latest Gemini models. DeepSeek added image search to its Search API at the same price as text.",
+  "article_count": 60,
+  "tldr": "Microsoft's CEO says AI agents need an emergency brake and fewer permissions. President Trump let the new chip export control law take effect without his signature. OpenAI missed its own fourth-quarter revenue target and burned $13.5 billion in cash. DeepSeek raised the OpenRouter price of its Flash models by up to 650 percent. OpenAI Codex Cloud can now build and preview iPhone apps in a browser.",
   "articles": [
     {
       "title": "Kimi K3.2 Flash goes live on the Kimi API at launch prices",
@@ -10,6 +10,62 @@
       "category": "moonshot_ai",
       "published": "2026-12-29",
       "summary": "1M context, native image and video input, $0.30 per million input tokens and $1.20 output."
+    },
+    {
+      "title": "OpenAI missed its internal Q4 targets and burned $13.5B in cash",
+      "url": "https://stockanalysis.com/news/openai-burns-13-5b-trails-q4-targets/",
+      "category": "industry",
+      "published": "2026-12-28",
+      "summary": "The FT reports Q4 revenue came in under internal targets and cash burn hit $13.5B, with investors doubting a 2027 IPO."
+    },
+    {
+      "title": "DeepSeek raised OpenRouter prices on both Flash models, up to 650%",
+      "url": "https://theinference.org/article/deepseek-lifted-both-flash-models-openrouter-list-prices-650-and-145-in-one-weekend",
+      "category": "deepseek",
+      "published": "2026-12-28",
+      "summary": "Flash 1214 input went from $0.02 to $0.15 per million tokens on Dec 27, matching DeepSeek's own off-peak rate ahead of a $250B IPO ask."
+    },
+    {
+      "title": "OpenAI Codex Cloud builds and previews iPhone apps in the browser",
+      "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+      "category": "platforms_integration",
+      "published": "2026-12-28",
+      "summary": "Describe an iOS app in Codex Cloud on any device and interact with a live preview beside the chat; a Mac with Xcode is still needed to install it."
+    },
+    {
+      "title": "AWS opens Amazon Bedrock Managed Agents for OpenAI in preview",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+      "category": "platforms_integration",
+      "published": "2026-12-28",
+      "summary": "Stateful long-running OpenAI agents run inside AWS with session state and tool execution on Bedrock; free during preview."
+    },
+    {
+      "title": "Singapore charges Megaspeed over 576 Nvidia servers worth $161.84M",
+      "url": "https://www.channelnewsasia.com/singapore/nvidia-megaspeed-charged-alleged-criminal-proceeds-6738441",
+      "category": "policy",
+      "published": "2026-12-28",
+      "summary": "Megaspeed International faces two charges over transferring 576 Nvidia-chip servers to another Singapore firm; the case is adjourned to Feb 22."
+    },
+    {
+      "title": "Vague prompts hold coding agents back, Senior SWE-bench finds",
+      "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+      "category": "agents_tooling",
+      "published": "2026-12-28",
+      "summary": "A new benchmark gives models short instructions instead of detailed hints; the top model, Claude Fable 5, scores 34.6 percent on correctness and quality."
+    },
+    {
+      "title": "AI agents and AI peer reviews are standardising statistical methods in science",
+      "url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
+      "category": "ai_research",
+      "published": "2026-12-28",
+      "summary": "A study of 1.4 million preprints found the use of some research practices rose as much as 16-fold in 2026."
+    },
+    {
+      "title": "How to check if Claude Desktop ran the Umber Finch module on a machine",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "category": "anthropic",
+      "published": "2026-12-28",
+      "summary": "Community detector for the hidden device-scan module that shipped in Claude Desktop builds before 20.3155.2."
     },
     {
       "title": "Anthropic removes hidden Claude Desktop device scanner after backlash",
@@ -45,6 +101,20 @@
       "category": "hermes_nous",
       "published": "2026-12-28",
       "summary": "Teknium shares stats for computer-use improvements queued for the next Hermes Agent release."
+    },
+    {
+      "title": "Satya Nadella calls for an emergency brake on AI agents",
+      "url": "https://wccftech.com/microsoft-ceo-satya-nadella-wants-an-emergency-brake-for-ai-agents-questions-whether-the-ai-boom-will-actually-leave-people-better-off/",
+      "category": "policy",
+      "published": "2026-12-27",
+      "summary": "In a Dec 27 essay Nadella says agents need independent controls, digital identities, narrow permissions, readable logs and a kill switch."
+    },
+    {
+      "title": "Trump lets chip export control bill become law without his signature",
+      "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+      "category": "policy",
+      "published": "2026-12-27",
+      "summary": "The Export Controls Modernization Act becomes law without a signature: location checks on exported chips, a Blackwell ban for China, notices to Congress."
     },
     {
       "title": "Jensen Huang: Nvidia will be a frontier AI model company with open models",
@@ -353,94 +423,31 @@
       "category": "ai_models",
       "published": "2026-12-22",
       "summary": "Adds stronger financial reasoning, company screeners, better financial search and richer built-in data."
-    },
-    {
-      "title": "Claude Code creator Boris Cherny says the software singularity has arrived",
-      "url": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/",
-      "category": "anthropic",
-      "published": "2026-12-22",
-      "summary": "Anthropic scrapped long-term roadmaps; AI writes nearly 100% of its code and one engineer does the work of 10 to 100."
-    },
-    {
-      "title": "How to prompt Claude Opus 5.6 according to Anthropic's new guide",
-      "url": "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/",
-      "category": "anthropic",
-      "published": "2026-12-22",
-      "summary": "Opus 5.6 runs more self-checks; CLAUDE.md rules and time targets cut wasted test runs, parallel slow commands add 8 to 15% speed."
-    },
-    {
-      "title": "Vibe hacking let GPT-6.2 Cyber crack a router's firmware with almost no human help",
-      "url": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
-      "category": "ai_models",
-      "published": "2026-12-22",
-      "summary": "New GPT-6.2 Cyber case study finds and patches flaws in compiled firmware with minimal guidance."
-    },
-    {
-      "title": "OpenRouter introduces Verified ZDR",
-      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
-      "category": "platforms_integration",
-      "published": "2026-12-22",
-      "summary": "OpenRouter launches a verification mark for providers that truly keep zero data retention."
-    },
-    {
-      "title": "Hermes Agent Dec 22 canary adds Claude Opus 5.6 and Sonnet 5.6 plus OAuth health alerts",
-      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261222T064612Z-v1.0.8",
-      "category": "hermes_nous",
-      "published": "2026-12-22",
-      "summary": "Adds the 5.6 models, live OAuth provider health notifications with one-click refresh, more video operations and gateway drain verbs."
-    },
-    {
-      "title": "Claude Code 2.1.356 ships bug fixes and reliability improvements",
-      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21356",
-      "category": "anthropic",
-      "published": "2026-12-22",
-      "summary": "2.1.355 and 2.1.356 are bug fix and reliability releases only."
-    },
-    {
-      "title": "Claude Messages API adds resumable messages for work too big for one response",
-      "url": "https://x.com/ClaudeDevs/status/2135465622318596371",
-      "category": "anthropic",
-      "published": "2026-12-22",
-      "summary": "A paused response resumes where it stopped after hitting its output or time limit."
-    },
-    {
-      "title": "Meta's Muse agent can now talk to your friends' agents",
-      "url": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
-      "category": "platforms_integration",
-      "published": "2026-12-22",
-      "summary": "Muse Network links users' agents to coordinate schedules and trips, with a second model checking outgoing messages."
-    },
-    {
-      "title": "OpenAI is opening an office in Toronto",
-      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "category": "industry",
-      "published": "2026-12-22",
-      "summary": "OpenAI announces a Canadian office and local hiring."
     }
   ],
   "tldrs": {
     "morning": {
-      "at": "2026-12-29T01:59:51+08:00",
+      "at": "2026-12-29T06:11:08+08:00",
       "points": [
         {
-          "text": "Anthropic removed a hidden device scanner from Claude Desktop after a researcher found it built a 136-field report on a test machine.",
-          "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"
+          "text": "Microsoft's CEO says AI agents need an emergency brake and fewer permissions.",
+          "url": "https://wccftech.com/microsoft-ceo-satya-nadella-wants-an-emergency-brake-for-ai-agents-questions-whether-the-ai-boom-will-actually-leave-people-better-off/"
         },
         {
-          "text": "Nvidia's Jensen Huang says Nvidia will build open frontier models, starting with Nemotron 4.",
-          "url": "https://www.techspot.com/news/115117-nvidia-jensen-huang-company-frontier-ai-model-company.html"
+          "text": "President Trump let the new chip export control law take effect without his signature.",
+          "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
         },
         {
-          "text": "OpenAI released a security model called GPT-6.2 Cyber that finds exploits.",
-          "url": "https://datacenters.economictimes.indiatimes.com/news/operations-resilience/openai-introduces-gpt-6-2-cyber-model-for-exploit-detection/137097732"
+          "text": "OpenAI missed its own fourth-quarter revenue target and burned $13.5 billion in cash.",
+          "url": "https://stockanalysis.com/news/openai-burns-13-5b-trails-q4-targets/"
         },
         {
-          "text": "Google put cryptanalysis guardrails on the latest Gemini models.",
-          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+          "text": "DeepSeek raised the OpenRouter price of its Flash models by up to 650 percent.",
+          "url": "https://theinference.org/article/deepseek-lifted-both-flash-models-openrouter-list-prices-650-and-145-in-one-weekend"
         },
         {
-          "text": "DeepSeek added image search to its Search API at the same price as text.",
-          "url": "https://technode.com/2026/12/26/deepseek-opens-image-search-api-to-developers-at-the-same-price-as-text-search/"
+          "text": "OpenAI Codex Cloud can now build and preview iPhone apps in a browser.",
+          "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/"
         }
       ]
     }
