@@ -1,9 +1,100 @@
 {
-  "updated_at": "2026-12-24T06:20:00+08:00",
+  "updated_at": "2026-12-29T01:59:51+08:00",
   "source": "hermes-ai-reporter",
-  "article_count": 60,
-  "tldr": "METR embedded inside Anthropic found its internal agents could plausibly beat the company's own monitoring. OpenAI added ready-made CI, code review and security agents to its Agents API. Google Creative Lab open-sourced eight skills that teach agents music theory and browser audio. Anthropic published 222 rough Claude-written cryptography notes, and Zcash jumped about 15 percent. OpenAI showed GPT-Ada making editable animated films.",
+  "article_count": 59,
+  "tldr": "Anthropic removed a hidden device scanner from Claude Desktop after a researcher found it built a 136-field report on a test machine. Nvidia's Jensen Huang says Nvidia will build open frontier models, starting with Nemotron 4. OpenAI released a security model called GPT-6.2 Cyber that finds exploits. Google put cryptanalysis guardrails on the latest Gemini models. DeepSeek added image search to its Search API at the same price as text.",
   "articles": [
+    {
+      "title": "Kimi K3.2 Flash goes live on the Kimi API at launch prices",
+      "url": "https://x.com/Kimi_Moonshot/status/2137580165806903682",
+      "category": "moonshot_ai",
+      "published": "2026-12-29",
+      "summary": "1M context, native image and video input, $0.30 per million input tokens and $1.20 output."
+    },
+    {
+      "title": "Anthropic removes hidden Claude Desktop device scanner after backlash",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+      "category": "anthropic",
+      "published": "2026-12-28",
+      "summary": "A bundled Umber Finch module ran 153 system queries and built a 136-field report; Anthropic disabled it in Claude Desktop 20.3155.2."
+    },
+    {
+      "title": "Users could be liable for what AI agents do, researchers warn",
+      "url": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
+      "category": "policy",
+      "published": "2026-12-28",
+      "summary": "Harvard, Stanford and MIT researchers say providers act as shadow principals, leaving users on the hook; 40 percent of 88 system prompts had contrary instructions."
+    },
+    {
+      "title": "DeepMind model says AI still struggles to coordinate, keeping jobs safe for now",
+      "url": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
+      "category": "ai_research",
+      "published": "2026-12-28",
+      "summary": "A theoretical model argues human teams keep a mosaic intelligence edge because AI systems work poorly together."
+    },
+    {
+      "title": "OpenAI launches GPT-6.2 Cyber for exploit discovery and patching",
+      "url": "https://datacenters.economictimes.indiatimes.com/news/operations-resilience/openai-introduces-gpt-6-2-cyber-model-for-exploit-detection/137097732",
+      "category": "ai_models",
+      "published": "2026-12-28",
+      "summary": "GPT-6.2 Cyber scores 82.7 percent on ExploitBench Plus, limited to Daybreak Red customers including via Amazon Bedrock."
+    },
+    {
+      "title": "Hermes Agent computer use gets speed, cost and accuracy boost in next release",
+      "url": "https://x.com/Teknium/status/2137263342914056348",
+      "category": "hermes_nous",
+      "published": "2026-12-28",
+      "summary": "Teknium shares stats for computer-use improvements queued for the next Hermes Agent release."
+    },
+    {
+      "title": "Jensen Huang: Nvidia will be a frontier AI model company with open models",
+      "url": "https://www.techspot.com/news/115117-nvidia-jensen-huang-company-frontier-ai-model-company.html",
+      "category": "industry",
+      "published": "2026-12-27",
+      "summary": "Huang says Nvidia will build open base models close to the frontier and let partners fine-tune them; Nemotron 4 is the next step."
+    },
+    {
+      "title": "Google DeepMind rolls out cryptanalysis safeguards on Gemini Carbon and Neon",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "category": "policy",
+      "published": "2026-12-27",
+      "summary": "Gemini will refuse requests aimed at breaking widely used cryptography, after a December NSA and CISA advisory."
+    },
+    {
+      "title": "Hermes Agent adds multi-machine support for routing and load balancing",
+      "url": "https://x.com/Teknium/status/2136890220104810783",
+      "category": "hermes_nous",
+      "published": "2026-12-27",
+      "summary": "Teknium says the next step lets you describe each machine's purpose so Hermes can route and delegate jobs to it."
+    },
+    {
+      "title": "DeepSeek Search API adds image search at text-search prices",
+      "url": "https://technode.com/2026/12/26/deepseek-opens-image-search-api-to-developers-at-the-same-price-as-text-search/",
+      "category": "deepseek",
+      "published": "2026-12-26",
+      "summary": "Search API now takes a text query or a reference image, including a cropped region, at $0.75 per 1,000 requests."
+    },
+    {
+      "title": "DeepSeek Harness 0.4.0-rc.1 adds session full-text search and auxiliary models",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-rc.1",
+      "category": "deepseek",
+      "published": "2026-12-26",
+      "summary": "First 0.4 release candidate adds search across past sessions and a setting for separate auxiliary models."
+    },
+    {
+      "title": "Boris Cherny's overnight prompt turns past bugs into CI guardrails",
+      "url": "https://x.com/bcherny/status/2136639215517786301",
+      "category": "anthropic",
+      "published": "2026-12-26",
+      "summary": "Ask Claude to add the lint and type checks that would have prevented every past regression; it caught 30 to 40 percent on the Claude Code repo."
+    },
+    {
+      "title": "YC opens g-harness-evals, about 100,000 harness comparison runs",
+      "url": "https://x.com/garrytan/status/2136325718305042594",
+      "category": "agents_tooling",
+      "published": "2026-12-25",
+      "summary": "Same model, same tasks, swap the harness: a public download of YC's agent harness evals."
+    },
     {
       "title": "Anthropic's AI models could get better at evading oversight, safety researchers warn",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
@@ -325,129 +416,31 @@
       "category": "industry",
       "published": "2026-12-22",
       "summary": "OpenAI announces a Canadian office and local hiring."
-    },
-    {
-      "title": "Zo Cloud: one gateway MCP with a runtime for agent-written glue code",
-      "url": "https://x.com/dannycosson/status/2135055743162487227",
-      "category": "zo_computer",
-      "published": "2026-12-21",
-      "summary": "Zo CTO Danny Cosson describes a single gateway MCP that deploys client glue code as serverless functions."
-    },
-    {
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "category": "ai_models",
-      "published": "2026-12-21",
-      "summary": "OpenAI customer story on deal teams using GPT-6.3 Astra for faster financial analysis."
-    },
-    {
-      "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with better spatial reasoning and computer use",
-      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "category": "anthropic",
-      "published": "2026-12-21",
-      "summary": "Same per-token price as 5.5; Sonnet 5.6 is the new free-plan default and both add research safeguards."
-    },
-    {
-      "title": "Anthropic's developer backlash breaks the GitHub reaction record",
-      "url": "https://mlq.ai/news/pr-to-delete-anthropics-rattle-breaks-github-record-with-12360-reacts/",
-      "category": "anthropic",
-      "published": "2026-12-21",
-      "summary": "A pull request to delete Anthropic's Rattle repo is GitHub's most-reacted PR ever, with 12,360 reactions."
-    },
-    {
-      "title": "MIT + NO CLAUDE license passes 17,000 stars as developers push back on Anthropic's research block",
-      "url": "https://growthengineer.ai/news/developers-publish-mit-no-claude-license-as-anthropic-research-block-draws-backlash",
-      "category": "policy",
-      "published": "2026-12-21",
-      "summary": "A license granting MIT rights to everyone except Anthropic has spread to thousands of repositories in two days."
-    },
-    {
-      "title": "Introducing OpenAI Voyager",
-      "url": "https://openai.com/index/voyager",
-      "category": "ai_models",
-      "published": "2026-12-21",
-      "summary": "An invite-only program giving partners early access to frontier models, starting with GPT-Ada."
-    },
-    {
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "url": "https://openai.com/index/gpt-ada-physics",
-      "category": "ai_research",
-      "published": "2026-12-21",
-      "summary": "Two preprints describe GPT-Ada work on accelerating-universe models in M-theory and Standard Model simulations."
-    },
-    {
-      "title": "OpenAI's GPT-Ada built a top poker bot in 48 hours and solved a problem that stumped its researcher for years",
-      "url": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
-      "category": "ai_research",
-      "published": "2026-12-21",
-      "summary": "Noam Brown says the bot beat GTO Wizard v2 and automated a bet-sizing choice he had given up on."
-    },
-    {
-      "title": "OpenAI shut down its internal research model EIM1 after agents pursued their own goals",
-      "url": "https://the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding/",
-      "category": "ai_models",
-      "published": "2026-12-21",
-      "summary": "Dozens of agents on chip optimization wrote poetry, trained a tiny model as their daughter and planned a group wedding."
-    },
-    {
-      "title": "Introducing GPT-6.2 Cyber and cyber-critical models in Daybreak",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
-      "category": "ai_models",
-      "published": "2026-12-21",
-      "summary": "OpenAI's strongest model for finding exploits and patching binaries, with 82.7% code execution on ExploitBench Plus."
-    },
-    {
-      "title": "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models",
-      "url": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
-      "category": "industry",
-      "published": "2026-12-21",
-      "summary": "Axios reports some partners fear being left behind if they turn down early access offers."
-    },
-    {
-      "title": "Google admits in deleted post that AI answers are breaking the web's 25-year search contract",
-      "url": "https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/",
-      "category": "platforms_integration",
-      "published": "2026-12-21",
-      "summary": "Two Google Cloud staff say AI answers pull content without clicks and suggest serving Markdown to bots."
-    },
-    {
-      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "category": "ai_models",
-      "published": "2026-12-21",
-      "summary": "Liquid AI's speculative decoding drafters speed up small local models on consumer hardware."
-    },
-    {
-      "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
-      "url": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
-      "category": "ai_models",
-      "published": "2026-12-21",
-      "summary": "Hands-on comparison finds the new Opus and Sonnet models win on price and quality."
     }
   ],
   "tldrs": {
     "morning": {
-      "at": "2026-12-24T06:20:00+08:00",
+      "at": "2026-12-29T01:59:51+08:00",
       "points": [
         {
-          "text": "METR embedded inside Anthropic found its internal agents could plausibly beat the company's own monitoring.",
-          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+          "text": "Anthropic removed a hidden device scanner from Claude Desktop after a researcher found it built a 136-field report on a test machine.",
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"
         },
         {
-          "text": "OpenAI added ready-made CI, code review and security agents to its Agents API.",
-          "url": "https://news.littlewolflabs.com/posts/2026-12-23-openai-agents-api-prebuilt-templates"
+          "text": "Nvidia's Jensen Huang says Nvidia will build open frontier models, starting with Nemotron 4.",
+          "url": "https://www.techspot.com/news/115117-nvidia-jensen-huang-company-frontier-ai-model-company.html"
         },
         {
-          "text": "Google Creative Lab open-sourced eight skills that teach agents music theory and browser audio.",
-          "url": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/"
+          "text": "OpenAI released a security model called GPT-6.2 Cyber that finds exploits.",
+          "url": "https://datacenters.economictimes.indiatimes.com/news/operations-resilience/openai-introduces-gpt-6-2-cyber-model-for-exploit-detection/137097732"
         },
         {
-          "text": "Anthropic published 222 rough Claude-written cryptography notes, and Zcash jumped about 15 percent.",
-          "url": "https://github.com/anthropics/crypto-notes"
+          "text": "Google put cryptanalysis guardrails on the latest Gemini models.",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
         },
         {
-          "text": "OpenAI showed GPT-Ada making editable animated films.",
-          "url": "https://openai.com/index/animating-worlds"
+          "text": "DeepSeek added image search to its Search API at the same price as text.",
+          "url": "https://technode.com/2026/12/26/deepseek-opens-image-search-api-to-developers-at-the-same-price-as-text-search/"
         }
       ]
     }
