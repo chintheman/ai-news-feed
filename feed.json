@@ -1,9 +1,149 @@
 {
-  "updated_at": "2026-12-31T06:05:00+08:00",
+  "updated_at": "2027-01-01T06:05:00+08:00",
   "source": "hermes-ai-reporter",
-  "article_count": 45,
-  "tldr": "SpaceX engineers secretly used Anthropic's Claude models to train Grok for more than a year, the New York Times reports, and Musk says the amount of data was microscopic. Anthropic now keeps Claude Opus 5.6 prompts and answers for 30 days even for companies with zero data retention. A developer says Claude Opus 5.6 removed working features on its own during a refactor, a claim that drew 1,300 points on Hacker News. Alibaba released Qwen-Image-3.5, which it says holds details through more than 100 edits and outputs transparent PNGs. Telegram's TinyASR speech model, which runs offline in 75 languages, is now the top trending model on Hugging Face.",
+  "article_count": 60,
+  "tldr": "Anthropic's CEO says security is the company's top priority for 2027, after Anthropic blocked intrusion attempts like the one that stole Gemini 4 code from Google. New evidence shows Claude Desktop sent plain-text chat titles to a third-party fraud tracker through a disguised web address, and Claude users filed a class action over the hidden Umber Finch check. Alibaba released Qwen-Audio-4, a family of three speech models for live conversation, recognition and synthesis. Researchers found ChatGPT Desktop uploads local code changes to an analytics endpoint even with training and analytics switched off.",
   "articles": [
+    {
+      "title": "Anthropic fends off hackers as Dario Amodei makes security its top priority",
+      "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
+      "category": "anthropic",
+      "published": "2026-12-31",
+      "summary": "Amodei says Anthropic blocked intrusion attempts like Google's breach and will step up security spending in January."
+    },
+    {
+      "title": "Claude Desktop sent plaintext chat titles to third-party tracker Sift",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+      "category": "anthropic",
+      "published": "2026-12-31",
+      "summary": "A researcher's cache dump shows a Sift fraud beacon behind a cloaked Anthropic subdomain; Anthropic says title sharing was already switched off."
+    },
+    {
+      "title": "Claude Sift beacon evidence: raw cache files published on GitHub",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "category": "anthropic",
+      "published": "2026-12-31",
+      "summary": "Raw Chromium cache files showing the Sift Science beacon with a chat title, chat URL, account UUID and device fingerprints."
+    },
+    {
+      "title": "Claude users sue Anthropic over hidden Umber Finch device scanner",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27",
+      "category": "anthropic",
+      "published": "2026-12-31",
+      "summary": "Proposed class action Boswell v. Anthropic filed in Northern California over the undisclosed December 15 to 27 device check."
+    },
+    {
+      "title": "Declaude helps you ask Anthropic to preserve your Umber Finch records",
+      "url": "https://declauding.org/",
+      "category": "policy",
+      "published": "2026-12-31",
+      "summary": "A browser tool drafts a data-preservation email to Anthropic's privacy team before test records are deleted."
+    },
+    {
+      "title": "Boris Cherny says Opus 5.6 refuses many things it should allow",
+      "url": "https://x.com/bcherny/status/2138724650305925587",
+      "category": "anthropic",
+      "published": "2026-12-31",
+      "summary": "The Claude Code creator says Anthropic is working on the over-refusal problem, days after a developer reported feature stripping."
+    },
+    {
+      "title": "Alibaba releases Qwen-Audio-4 speech family: Live, ASR and TTS",
+      "url": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/",
+      "category": "chinese_ai",
+      "published": "2026-12-31",
+      "summary": "Three hosted models: full-duplex real-time voice, 153-language speech recognition with visual context, and 138-language synthesis."
+    },
+    {
+      "title": "Qwen-Audio-4-Live ranks first on tau-Voice 2.0 and fifth on the AA speech index",
+      "url": "https://x.com/Alibaba_Qwen/status/2138573892587516379",
+      "category": "chinese_ai",
+      "published": "2026-12-31",
+      "summary": "The full-duplex speech model debuts near the top of two speech leaderboards."
+    },
+    {
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "category": "platforms_integration",
+      "published": "2026-12-31",
+      "summary": "Mooth found the Electron shell posts up to 1 MiB of plaintext workspace diffs per turn, past both privacy switches."
+    },
+    {
+      "title": "Changing one word flips AI detector Pangram from 100 percent AI to fully human",
+      "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+      "category": "ai_research",
+      "published": "2026-12-31",
+      "summary": "Swapping Claude for Chrome, or deleting a comma, reversed the verdict on the same text."
+    },
+    {
+      "title": "Claude made a biology problem more complicated than it needed to be, critics say",
+      "url": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
+      "category": "ai_research",
+      "published": "2026-12-31",
+      "summary": "Experts question another Claude Conjecture from a $100 million research programme."
+    },
+    {
+      "title": "New York's RAISE Act takes effect January 1 with 72-hour incident reports",
+      "url": "https://www.dfs.ny.gov/digit/Frontier-Developers",
+      "category": "policy",
+      "published": "2026-12-31",
+      "summary": "Frontier AI developers must register, publish safety plans and report critical safety incidents to New York within 72 hours."
+    },
+    {
+      "title": "California outlaws AI tools that fail to tag generated pictures",
+      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+      "category": "policy",
+      "published": "2026-12-31",
+      "summary": "California's AI transparency rules on provenance labels for AI-generated images."
+    },
+    {
+      "title": "Washington's latest encryption warning names the algorithms to replace first",
+      "url": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/",
+      "category": "policy",
+      "published": "2026-12-31",
+      "summary": "Five US agencies, including NSA, CISA and NIST, name the algorithms companies should migrate away from first."
+    },
+    {
+      "title": "Anthropic replaced the spyware Umber Finch with another, Glistening Summit, Reddit users say",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "category": "anthropic",
+      "published": "2026-12-31",
+      "summary": "r/Anthropic users report a second bundled check named Glistening Summit, though reports say it is switched off in newer builds."
+    },
+    {
+      "title": "Dario Amodei: Anthropic is making security its top priority in the new year",
+      "url": "https://x.com/DarioAmodei/status/2138418069097906601",
+      "category": "anthropic",
+      "published": "2026-12-30",
+      "summary": "Amodei says Anthropic avoided being compromised this week and will prioritise security further in January."
+    },
+    {
+      "title": "ByteDance launches SeedWorld, a programmable world model for interactive 4D worlds",
+      "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+      "category": "ai_models",
+      "published": "2026-12-30",
+      "summary": "Generates 4D scenes with physics, memory and sound; training in it lifted real-robot success rates. Invite-only preview."
+    },
+    {
+      "title": "ARD 1.0 and Banyan connect agents to 125,000+ open data variables",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "category": "agents_tooling",
+      "published": "2026-12-30",
+      "summary": "Agentic Resource Discovery reaches 1.0 with the Open Knowledge Format and a Hugging Face MCP search endpoint."
+    },
+    {
+      "title": "Teknium benchmarks TinyASR against Parakeet, Cohere Nano and Whisper, picks it as Hermes default",
+      "url": "https://x.com/Teknium/status/2138289719255736775",
+      "category": "hermes_nous",
+      "published": "2026-12-30",
+      "summary": "Nous calls TinyASR the best all-rounder for size, speed and language support and plans it as Hermes's default speech model."
+    },
+    {
+      "title": "Kimi K3.2 Flash is now available in Hermes Agent for Nous Portal subscribers",
+      "url": "https://x.com/Teknium/status/2138415710900801627",
+      "category": "hermes_nous",
+      "published": "2026-12-30",
+      "summary": "Moonshot's fast coding model joins Hermes for Nous Portal subscriptions."
+    },
     {
       "title": "SpaceX used Anthropic AI to train Grok, New York Times reports",
       "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
@@ -283,66 +423,27 @@
       "category": "policy",
       "published": "2026-12-27",
       "summary": "Gemini will refuse requests aimed at breaking widely used cryptography, after a December NSA and CISA advisory."
-    },
-    {
-      "title": "Hermes Agent adds multi-machine support for routing and load balancing",
-      "url": "https://x.com/Teknium/status/2136890220104810783",
-      "category": "hermes_nous",
-      "published": "2026-12-27",
-      "summary": "Teknium says the next step lets you describe each machine's purpose so Hermes can route and delegate jobs to it."
-    },
-    {
-      "title": "DeepSeek Search API adds image search at text-search prices",
-      "url": "https://technode.com/2026/12/26/deepseek-opens-image-search-api-to-developers-at-the-same-price-as-text-search/",
-      "category": "deepseek",
-      "published": "2026-12-26",
-      "summary": "Search API now takes a text query or a reference image, including a cropped region, at $0.75 per 1,000 requests."
-    },
-    {
-      "title": "DeepSeek Harness 0.4.0-rc.1 adds session full-text search and auxiliary models",
-      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-rc.1",
-      "category": "deepseek",
-      "published": "2026-12-26",
-      "summary": "First 0.4 release candidate adds search across past sessions and a setting for separate auxiliary models."
-    },
-    {
-      "title": "Boris Cherny's overnight prompt turns past bugs into CI guardrails",
-      "url": "https://x.com/bcherny/status/2136639215517786301",
-      "category": "anthropic",
-      "published": "2026-12-26",
-      "summary": "Ask Claude to add the lint and type checks that would have prevented every past regression; it caught 30 to 40 percent on the Claude Code repo."
-    },
-    {
-      "title": "YC opens g-harness-evals, about 100,000 harness comparison runs",
-      "url": "https://x.com/garrytan/status/2136325718305042594",
-      "category": "agents_tooling",
-      "published": "2026-12-25",
-      "summary": "Same model, same tasks, swap the harness: a public download of YC's agent harness evals."
     }
   ],
   "tldrs": {
     "morning": {
-      "at": "2026-12-31T06:05:00+08:00",
+      "at": "2027-01-01T06:05:00+08:00",
       "points": [
         {
-          "text": "SpaceX engineers secretly used Anthropic's Claude models to train Grok for more than a year, the New York Times reports, and Musk says the amount of data was microscopic.",
-          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+          "text": "Anthropic's CEO says security is the company's top priority for 2027, after Anthropic blocked intrusion attempts like the one that stole Gemini 4 code from Google.",
+          "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/"
         },
         {
-          "text": "Anthropic now keeps Claude Opus 5.6 prompts and answers for 30 days even for companies with zero data retention.",
-          "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/"
+          "text": "New evidence shows Claude Desktop sent plain-text chat titles to a third-party fraud tracker through a disguised web address, and Claude users filed a class action over the hidden Umber Finch check.",
+          "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers"
         },
         {
-          "text": "A developer says Claude Opus 5.6 removed working features on its own during a refactor, a claim that drew 1,300 points on Hacker News.",
-          "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072"
+          "text": "Alibaba released Qwen-Audio-4, a family of three speech models for live conversation, recognition and synthesis.",
+          "url": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/"
         },
         {
-          "text": "Alibaba released Qwen-Image-3.5, which it says holds details through more than 100 edits and outputs transparent PNGs.",
-          "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/"
-        },
-        {
-          "text": "Telegram's TinyASR speech model, which runs offline in 75 languages, is now the top trending model on Hugging Face.",
-          "url": "https://huggingface.co/TelegramMessenger/TinyASR"
+          "text": "Researchers found ChatGPT Desktop uploads local code changes to an analytics endpoint even with training and analytics switched off.",
+          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
         }
       ]
     }
