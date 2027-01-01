@@ -1,9 +1,121 @@
 {
-  "updated_at": "2027-01-01T06:05:00+08:00",
+  "updated_at": "2027-01-02T06:11:26+08:00",
   "source": "hermes-ai-reporter",
   "article_count": 60,
-  "tldr": "Anthropic's CEO says security is the company's top priority for 2027, after Anthropic blocked intrusion attempts like the one that stole Gemini 4 code from Google. New evidence shows Claude Desktop sent plain-text chat titles to a third-party fraud tracker through a disguised web address, and Claude users filed a class action over the hidden Umber Finch check. Alibaba released Qwen-Audio-4, a family of three speech models for live conversation, recognition and synthesis. Researchers found ChatGPT Desktop uploads local code changes to an analytics endpoint even with training and analytics switched off.",
+  "tldr": "Two labs shipped the year's last models: SpaceXSI opened Grok 5 in beta and River released a 2.66 trillion parameter open-weight model built by four people. Anthropic said chat and project titles went to its fraud vendor Sift by mistake, and its engineering lead apologised for slow disclosure. Google doubled the price of its Flash API models on January 1. Hermes Agent shipped version 1.1.3 with a marketplace of ready-made agents and local speech-to-text on by default. Microsoft released a 3D model built for agents to edit geometry with.",
   "articles": [
+    {
+      "title": "Hermes Marketplace adds an Agent Catalog of ready-made agents",
+      "url": "https://x.com/NousResearch/status/2139091116498759937",
+      "category": "hermes_nous",
+      "published": "2027-01-02",
+      "summary": "13 agents in Official, Verified and Community tiers, such as an inbox manager, study coach, PR supervisor and game dev studio, added in one click."
+    },
+    {
+      "title": "Teknium: install and share pre-made Hermes agents from the marketplace",
+      "url": "https://x.com/Teknium/status/2139091765319831631",
+      "category": "hermes_nous",
+      "published": "2027-01-02",
+      "summary": "Hermes agents can now be installed and shared from the marketplace; the plugins catalog grew from 5 to 3,200 in two months."
+    },
+    {
+      "title": "SpaceXSI opens Grok 5 beta: AA 60, 1.8T looped transformer, $2/$6 pricing",
+      "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+      "category": "ai_models",
+      "published": "2027-01-01",
+      "summary": "Grok 5 scores 60 on Artificial Analysis, up 25 points from Grok 4.7 and behind Opus 5.6 at 65; Terminal-Bench coding jumped from 25 to 68 percent."
+    },
+    {
+      "title": "Anthropic discloses second Claude leak: chat titles and location shared with Sift",
+      "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+      "category": "anthropic",
+      "published": "2027-01-01",
+      "summary": "Titles from June 2024 to December 2026 went to fraud vendor Sift, plus some mobile location data. Claude Code CLI and the API were not affected."
+    },
+    {
+      "title": "Anthropic help center: chat titles and location data erroneously shared with Sift",
+      "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+      "category": "anthropic",
+      "published": "2027-01-01",
+      "summary": "Affected surfaces include Claude web and Desktop, Claude Code on the web and Desktop, and Duet. Titles can quote prompts word for word."
+    },
+    {
+      "title": "Anthropic engineering lead apologises for two privacy incidents in a week",
+      "url": "https://x.com/AnthropicAI/status/2138823724597948788",
+      "category": "anthropic",
+      "published": "2027-01-01",
+      "summary": "Rahul Patil promises privacy principles, a vendor audit, a data-collection audit and more staffing, and says the company was too slow to tell users."
+    },
+    {
+      "title": "Google doubles Gemini 3.8 and 3.6 Flash API prices on January 1",
+      "url": "https://appdevelopermagazine.com/gemini-api-pricing-doubles-for-flash/",
+      "category": "ai_models",
+      "published": "2027-01-01",
+      "summary": "Standard pricing goes from $0.75/$3.75 to $1.50/$7.50 per million input and output tokens. Context caching and cache storage doubled too."
+    },
+    {
+      "title": "Microsoft TRELLIS.3: a unified 3D generation model built for agents",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "category": "ai_research",
+      "published": "2027-01-01",
+      "summary": "An MIT-licensed model that generates or edits geometry in a chosen 3D region using up to 8 reference images. Inference code is out; weights await approval."
+    },
+    {
+      "title": "Hackers had a busy holiday season as AI made cyberattacks cheaper to automate",
+      "url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
+      "category": "policy",
+      "published": "2027-01-01",
+      "summary": "Dozens of attacks hit businesses and agencies over the holidays; one agent coordinated 14 others over 33 minutes to escalate privileges on a website."
+    },
+    {
+      "title": "Hermes Agent v1.1.3 ships: Agents marketplace, TinyASR speech, 1,691 PRs",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.3",
+      "category": "hermes_nous",
+      "published": "2027-01-01",
+      "summary": "Patch release rolling up 1,691 PRs since v1.1.2: ready-made agents from the Marketplace, speech-to-text on-device with TinyASR by default, routines by typing."
+    },
+    {
+      "title": "A browser game built in 30 minutes with Hermes Agent and the Meshy plugin",
+      "url": "https://x.com/Teknium/status/2138915283033268307",
+      "category": "agents_tooling",
+      "published": "2027-01-01",
+      "summary": "Teknium says an unnamed model built the game in about 30 minutes and it plays in the browser."
+    },
+    {
+      "title": "Garry Tan shares GStack, his open-source agent software factory",
+      "url": "https://x.com/garrytan/status/2138825052661711159",
+      "category": "agents_tooling",
+      "published": "2027-01-01",
+      "summary": "The YC CEO pairs Capy and OpenClaw with GStack, which he says he trims using evals against bare no-skill runs."
+    },
+    {
+      "title": "River-1 marks River AI's first push for cheaper, faster AI training",
+      "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+      "category": "ai_models",
+      "published": "2027-01-01",
+      "summary": "CEO Igor Babuschkin, an xAI co-founder, says faster and cheaper training is how a small team competes with frontier labs."
+    },
+    {
+      "title": "River-1-Base: 2.66T open-weight model built by four people in about 60 days",
+      "url": "https://river.ai/river-1-base",
+      "category": "ai_models",
+      "published": "2026-12-31",
+      "summary": "52.8B active parameters and a native 1M-token context, trained on 2,304 GB300s for about $7.5M of GPU time at 57 percent MFU. Base model only."
+    },
+    {
+      "title": "Grok 5 and River-1-Base: the last two model launches of 2026",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "category": "ai_models",
+      "published": "2026-12-31",
+      "summary": "Simon Willison on both: Grok 5 trained on 220,000 GPUs in 11 days; River-1 weights are 5.32 TB on Hugging Face under an open weight license."
+    },
+    {
+      "title": "Honest errors or fraud? AI audits of scientific papers raise hard questions",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "category": "ai_research",
+      "published": "2026-12-31",
+      "summary": "Science looks at what happens when AI screens papers for errors, and who answers when the audit itself is wrong."
+    },
     {
       "title": "Anthropic fends off hackers as Dario Amodei makes security its top priority",
       "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
@@ -311,139 +423,31 @@
       "category": "deepseek",
       "published": "2026-12-28",
       "summary": "Flash 1214 input went from $0.02 to $0.15 per million tokens on Dec 27, matching DeepSeek's own off-peak rate ahead of a $250B IPO ask."
-    },
-    {
-      "title": "OpenAI Codex Cloud builds and previews iPhone apps in the browser",
-      "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
-      "category": "platforms_integration",
-      "published": "2026-12-28",
-      "summary": "Describe an iOS app in Codex Cloud on any device and interact with a live preview beside the chat; a Mac with Xcode is still needed to install it."
-    },
-    {
-      "title": "AWS opens Amazon Bedrock Managed Agents for OpenAI in preview",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
-      "category": "platforms_integration",
-      "published": "2026-12-28",
-      "summary": "Stateful long-running OpenAI agents run inside AWS with session state and tool execution on Bedrock; free during preview."
-    },
-    {
-      "title": "Singapore charges Megaspeed over 576 Nvidia servers worth $161.84M",
-      "url": "https://www.channelnewsasia.com/singapore/nvidia-megaspeed-charged-alleged-criminal-proceeds-6738441",
-      "category": "policy",
-      "published": "2026-12-28",
-      "summary": "Megaspeed International faces two charges over transferring 576 Nvidia-chip servers to another Singapore firm; the case is adjourned to Feb 22."
-    },
-    {
-      "title": "Vague prompts hold coding agents back, Senior SWE-bench finds",
-      "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
-      "category": "agents_tooling",
-      "published": "2026-12-28",
-      "summary": "A new benchmark gives models short instructions instead of detailed hints; the top model, Claude Fable 5, scores 34.6 percent on correctness and quality."
-    },
-    {
-      "title": "AI agents and AI peer reviews are standardising statistical methods in science",
-      "url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
-      "category": "ai_research",
-      "published": "2026-12-28",
-      "summary": "A study of 1.4 million preprints found the use of some research practices rose as much as 16-fold in 2026."
-    },
-    {
-      "title": "How to check if Claude Desktop ran the Umber Finch module on a machine",
-      "url": "https://github.com/LayoutXML/Umber-Finch-check",
-      "category": "anthropic",
-      "published": "2026-12-28",
-      "summary": "Community detector for the hidden device-scan module that shipped in Claude Desktop builds before 20.3155.2."
-    },
-    {
-      "title": "Anthropic removes hidden Claude Desktop device scanner after backlash",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
-      "category": "anthropic",
-      "published": "2026-12-28",
-      "summary": "A bundled Umber Finch module ran 153 system queries and built a 136-field report; Anthropic disabled it in Claude Desktop 20.3155.2."
-    },
-    {
-      "title": "Users could be liable for what AI agents do, researchers warn",
-      "url": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
-      "category": "policy",
-      "published": "2026-12-28",
-      "summary": "Harvard, Stanford and MIT researchers say providers act as shadow principals, leaving users on the hook; 40 percent of 88 system prompts had contrary instructions."
-    },
-    {
-      "title": "DeepMind model says AI still struggles to coordinate, keeping jobs safe for now",
-      "url": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
-      "category": "ai_research",
-      "published": "2026-12-28",
-      "summary": "A theoretical model argues human teams keep a mosaic intelligence edge because AI systems work poorly together."
-    },
-    {
-      "title": "OpenAI launches GPT-6.2 Cyber for exploit discovery and patching",
-      "url": "https://datacenters.economictimes.indiatimes.com/news/operations-resilience/openai-introduces-gpt-6-2-cyber-model-for-exploit-detection/137097732",
-      "category": "ai_models",
-      "published": "2026-12-28",
-      "summary": "GPT-6.2 Cyber scores 82.7 percent on ExploitBench Plus, limited to Daybreak Red customers including via Amazon Bedrock."
-    },
-    {
-      "title": "Hermes Agent computer use gets speed, cost and accuracy boost in next release",
-      "url": "https://x.com/Teknium/status/2137263342914056348",
-      "category": "hermes_nous",
-      "published": "2026-12-28",
-      "summary": "Teknium shares stats for computer-use improvements queued for the next Hermes Agent release."
-    },
-    {
-      "title": "Poisonless Poisoning plants backdoors with tiny training tweaks",
-      "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
-      "category": "ai_research",
-      "published": "2026-12-27",
-      "summary": "Researchers show backdoors can be planted with tiny tweaks to training data and no poisoned samples."
-    },
-    {
-      "title": "Satya Nadella calls for an emergency brake on AI agents",
-      "url": "https://wccftech.com/microsoft-ceo-satya-nadella-wants-an-emergency-brake-for-ai-agents-questions-whether-the-ai-boom-will-actually-leave-people-better-off/",
-      "category": "policy",
-      "published": "2026-12-27",
-      "summary": "In a Dec 27 essay Nadella says agents need independent controls, digital identities, narrow permissions, readable logs and a kill switch."
-    },
-    {
-      "title": "Trump lets chip export control bill become law without his signature",
-      "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
-      "category": "policy",
-      "published": "2026-12-27",
-      "summary": "The Export Controls Modernization Act becomes law without a signature: location checks on exported chips, a Blackwell ban for China, notices to Congress."
-    },
-    {
-      "title": "Jensen Huang: Nvidia will be a frontier AI model company with open models",
-      "url": "https://www.techspot.com/news/115117-nvidia-jensen-huang-company-frontier-ai-model-company.html",
-      "category": "industry",
-      "published": "2026-12-27",
-      "summary": "Huang says Nvidia will build open base models close to the frontier and let partners fine-tune them; Nemotron 4 is the next step."
-    },
-    {
-      "title": "Google DeepMind rolls out cryptanalysis safeguards on Gemini Carbon and Neon",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "category": "policy",
-      "published": "2026-12-27",
-      "summary": "Gemini will refuse requests aimed at breaking widely used cryptography, after a December NSA and CISA advisory."
     }
   ],
   "tldrs": {
     "morning": {
-      "at": "2027-01-01T06:05:00+08:00",
+      "at": "2027-01-02T06:11:26+08:00",
       "points": [
         {
-          "text": "Anthropic's CEO says security is the company's top priority for 2027, after Anthropic blocked intrusion attempts like the one that stole Gemini 4 code from Google.",
-          "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/"
+          "text": "Two labs shipped the year's last models: SpaceXSI opened Grok 5 in beta and River released a 2.66 trillion parameter open-weight model built by four people.",
+          "url": "https://river.ai/river-1-base"
         },
         {
-          "text": "New evidence shows Claude Desktop sent plain-text chat titles to a third-party fraud tracker through a disguised web address, and Claude users filed a class action over the hidden Umber Finch check.",
-          "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers"
+          "text": "Anthropic said chat and project titles went to its fraud vendor Sift by mistake, and its engineering lead apologised for slow disclosure.",
+          "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/"
         },
         {
-          "text": "Alibaba released Qwen-Audio-4, a family of three speech models for live conversation, recognition and synthesis.",
-          "url": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/"
+          "text": "Google doubled the price of its Flash API models on January 1.",
+          "url": "https://appdevelopermagazine.com/gemini-api-pricing-doubles-for-flash/"
         },
         {
-          "text": "Researchers found ChatGPT Desktop uploads local code changes to an analytics endpoint even with training and analytics switched off.",
-          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+          "text": "Hermes Agent shipped version 1.1.3 with a marketplace of ready-made agents and local speech-to-text on by default.",
+          "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.3"
+        },
+        {
+          "text": "Microsoft released a 3D model built for agents to edit geometry with.",
+          "url": "https://microsoft.github.io/TRELLIS.3/"
         }
       ]
     }
